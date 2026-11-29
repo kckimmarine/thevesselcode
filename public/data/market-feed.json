@@ -1,10 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-11-29T04:44:29.010Z",
+    "generatedAt": "2026-11-29T14:47:26.869Z",
     "benchmarkAsOf": "2026-11-27",
     "fetchStatus": "partial",
     "rssErrors": [
-      "gCaptain: HTTP 503",
       "Maritime Executive: HTTP 404"
     ],
     "marketErrors": [
@@ -237,6 +236,91 @@
   },
   "news": [
     {
+      "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
+      "link": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/",
+      "pubDate": "Sun, 29 Nov 2026 01:16:14 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "DUBAI, Nov 28 (Reuters) &#8211; The US military said on Friday it disabled a commercial ship that attempted to run the US blockade of Iran, while an adviser to Iran&#8217;s supreme leader said Tehran would keep...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 13,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/08/2023-08-13T055409Z_92065885_RC21HY95LGOW_RTRMADP_3_GULF-SECURITY.jpg",
+      "en": {
+        "headline": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
+        "summary": "DUBAI, Nov 28 (Reuters) &#8211; The US military said on Friday it disabled a commercial ship that attempted to run the US blockade of Iran, while an adviser to Iran&#8217;s supreme leader said Tehran would keep...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Viettel, Singtel Building Subsea Cable for Data-Hungry Vietnam",
+      "link": "https://gcaptain.com/viettel-singtel-building-subsea-cable-for-data-hungry-vietnam/",
+      "pubDate": "Sun, 29 Nov 2026 00:58:27 +0000",
+      "source": "gCaptain",
+      "category": "Bunker",
+      "summary": "By&#160;Nguyen Xuan Quynh Nov 28, 2026 (Bloomberg) &#8211;A consortium led by Viettel Group and Singapore Telecommunications is beginning construction on a submarine cable system in Ho Chi Minh City as...",
+      "tag": "Bunker",
+      "tagClass": "",
+      "hoursAgo": 13,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2022/01/shutterstock_1451514713.jpg",
+      "en": {
+        "headline": "Viettel, Singtel Building Subsea Cable for Data-Hungry Vietnam",
+        "summary": "By&#160;Nguyen Xuan Quynh Nov 28, 2026 (Bloomberg) &#8211;A consortium led by Viettel Group and Singapore Telecommunications is beginning construction on a submarine cable system in Ho Chi Minh City as...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Ukraine&#8217;s Attack On Russian Ship Was Not Coordinated With Partners",
+      "link": "https://gcaptain.com/ukraines-attack-on-russian-ship-was-not-coordinated-with-partners/",
+      "pubDate": "Sat, 28 Nov 2026 18:58:11 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "KYIV, Nov 28 (Reuters) &#8211; President Volodymyr Zelenskiy said that Ukraine&#8217;s operation that sank a Russian warship at a Libyan naval base had been carried out without prior coordination with European allies. Zelenskiy said...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 19,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/2026-11-23T115756Z_1719192194_RC2MTOAJRKPQ_RTRMADP_3_UKRAINE-CRISIS-SHIPS-LIBYAN-ARMY.jpg",
+      "en": {
+        "headline": "Ukraine&#8217;s Attack On Russian Ship Was Not Coordinated With Partners",
+        "summary": "KYIV, Nov 28 (Reuters) &#8211; President Volodymyr Zelenskiy said that Ukraine&#8217;s operation that sank a Russian warship at a Libyan naval base had been carried out without prior coordination with European allies. Zelenskiy said...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Armed Individuals Exit Ship Off Yemen With Crew Safe",
+      "link": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/",
+      "pubDate": "Sat, 28 Nov 2026 15:12:48 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Nov 28 (Reuters)&#160;&#8211;&#160;Armed individuals who boarded and took over a cargo ship off Yemen vacated the vessel and its crew are safe, a UK maritime monitoring agency said on Saturday.&#160;...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 23,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/03/2024-03-02T135501Z_195864721_RC2ZC6AMUJDA_RTRMADP_3_ISRAEL-PALESTINIANS-SHIPPING-YEMEN-800x447.jpg",
+      "en": {
+        "headline": "Armed Individuals Exit Ship Off Yemen With Crew Safe",
+        "summary": "Nov 28 (Reuters)&#160;&#8211;&#160;Armed individuals who boarded and took over a cargo ship off Yemen vacated the vessel and its crew are safe, a UK maritime monitoring agency said on Saturday.&#160;...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Argentina&#8217;s Bid To Stop UK Oil Activity Near Falklands Rejected By International Court",
+      "link": "https://gcaptain.com/argentinas-bid-to-stop-uk-oil-activity-near-falklands-rejected-by-international-court/",
+      "pubDate": "Sat, 28 Nov 2026 14:58:06 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "By Sam Tobin and Leila Miller LONDON/BUENOS AIRES, Nov 28 (Reuters) &#8211; Argentina&#8217;s push to stop British-authorized oil drilling near the Falkland Islands was rejected by an international court on Saturday, in a setback...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 23,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2015/06/Falklands.A2003089.1820.250m.jpg",
+      "en": {
+        "headline": "Argentina&#8217;s Bid To Stop UK Oil Activity Near Falklands Rejected By International Court",
+        "summary": "By Sam Tobin and Leila Miller LONDON/BUENOS AIRES, Nov 28 (Reuters) &#8211; Argentina&#8217;s push to stop British-authorized oil drilling near the Falkland Islands was rejected by an international court on Saturday, in a setback...",
+        "source": "gCaptain"
+      }
+    },
+    {
       "title": "Precious Shipping lines up five-ship buying spree",
       "link": "https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/",
       "pubDate": "Fri, 27 Nov 2026 17:50:09 +0000",
@@ -245,12 +329,63 @@
       "summary": "Thailand&#8217;s Precious Shipping is lining up the acquisition of five more vessels through a fresh series of joint ventures with Malaysia&#8217;s Emstraits Navigation and Singapore-based Lianson Fleet. The Khalid Hashim-led dry bulk owner said its wholly owned Singapore subsidi",
       "tag": "Dry Bulk",
       "tagClass": "tag-trade",
-      "hoursAgo": 34,
+      "hoursAgo": 44,
       "imageUrl": "https://splash247.com/wp-content/uploads/2024/11/Khalid-Hashim.jpg",
       "en": {
         "headline": "Precious Shipping lines up five-ship buying spree",
         "summary": "Thailand&#8217;s Precious Shipping is lining up the acquisition of five more vessels through a fresh series of joint ventures with Malaysia&#8217;s Emstraits Navigation and Singapore-based Lianson Fleet. The Khalid Hashim-led dry bulk owner said its wholly owned Singapore subsidi",
         "source": "Splash247"
+      }
+    },
+    {
+      "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
+      "link": "https://gcaptain.com/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/",
+      "pubDate": "Fri, 27 Nov 2026 15:37:27 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a research report showed.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 47,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/2026-11-27T065651Z_1747301173_RC2ZUOAQWTQ2_RTRMADP_3_CHINA-DEFENCE-TAIWAN-DRILLS-800x570.jpg",
+      "en": {
+        "headline": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
+        "summary": "China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a research report showed.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Rio Tinto Ships First Ore From Giant Simandou Mine to Europe",
+      "link": "https://gcaptain.com/rio-tinto-ships-first-ore-from-giant-simandou-mine-to-europe/",
+      "pubDate": "Fri, 27 Nov 2026 15:32:47 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Guinea’s giant Simandou iron ore project, which began stepping up production this year, has exported its first cargo to a European customer, according to Kpler.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 47,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/2026-11-19T201921Z_896305554_RC20DOAWTRP3_RTRMADP_3_ARGENTINA-MINING-LITHIUM-800x573.jpg",
+      "en": {
+        "headline": "Rio Tinto Ships First Ore From Giant Simandou Mine to Europe",
+        "summary": "Guinea’s giant Simandou iron ore project, which began stepping up production this year, has exported its first cargo to a European customer, according to Kpler.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Building a Culture of Safety: Leadership, Accountability, and Workforce Commitment",
+      "link": "https://gcaptain.com/building-a-culture-of-safety-leadership-accountability-and-workforce-commitment/",
+      "pubDate": "Fri, 27 Nov 2026 15:26:39 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "In the ship repair industry, safety is more than a regulatory requirement or a box to check. It is a fundamental&#160;part&#160;of successful operations and a responsibility that must be reinforced...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 47,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/Aerial-Alabama-Shipyard-Port-Overview.jpg",
+      "en": {
+        "headline": "Building a Culture of Safety: Leadership, Accountability, and Workforce Commitment",
+        "summary": "In the ship repair industry, safety is more than a regulatory requirement or a box to check. It is a fundamental&#160;part&#160;of successful operations and a responsibility that must be reinforced...",
+        "source": "gCaptain"
       }
     },
     {
@@ -262,7 +397,7 @@
       "summary": "Norwegian marine insurance group Marine Alliance has acquired Hamburg-based Marincon, adding a fourth specialist brokerage to its growing European network. The company has taken full ownership of Marincon GmbH &#38; Co. KG, a marine and transport insurance broker established in 2",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 39,
+      "hoursAgo": 49,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/11/Marincon.jpg",
       "en": {
         "headline": "Marine Alliance snaps up German marine insurance broker Marincon",
@@ -279,7 +414,7 @@
       "summary": "Indian offshore vessel operator Seamec has secured a charter from compatriot oil and gas company Hindustan Oil Exploration Company (HOEC) for one of its diving support vessels (DSVs). The Mumbai-based company signed a BIMCO charterparty to deploy the 1983-built Seamec III at an o",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 39,
+      "hoursAgo": 49,
       "imageUrl": "https://splash247.com/wp-content/uploads/2025/06/Seamec-III-Seamec.jpg",
       "en": {
         "headline": "Seamec lands fresh DSV charter offshore India",
@@ -296,7 +431,7 @@
       "summary": "The Netherlands has launched tenders for two offshore wind farms with a combined generating capacity of 2GW, backed by a maximum subsidy budget of nearly €9.5bn ($10.43bn). The Netherlands Enterprise Agency (RVO) opened applications on Thursday for development permits for the IJm",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 40,
+      "hoursAgo": 50,
       "imageUrl": "https://splash247.com/wp-content/uploads/2025/11/Alpha-Ventus-offshore-wind.jpg",
       "en": {
         "headline": "Netherlands opens 2GW offshore wind tender",
@@ -313,7 +448,7 @@
       "summary": "Bulgarian dry bulk owner Navibulgar has returned to China&#8217;s Yangzijiang Shipbuilding for another pair of handymax bulk carriers, expanding its newbuilding programme to 13 vessels. The Varna-based company has signed up for two 47,000 dwt bulkers at Jiangsu New Yangzi Shipbui",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 41,
+      "hoursAgo": 51,
       "imageUrl": "https://splash247.com/wp-content/uploads/2021/02/navibulgar-yangzijiang.jpg",
       "en": {
         "headline": "Navibulgar adds handymax pair to growing China orderbook",
@@ -330,7 +465,7 @@
       "summary": "Cyprus-based EDT Offshore has ordered a subsea construction vessel at China&#8217;s ZPMC, with an option for a second unit, kicking off a newbuilding programme aimed at expanding its offshore capabilities. The Limassol-headquartered owner has signed a contract with the Shanghai-b",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 41,
+      "hoursAgo": 51,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/11/EDT-Offshore-subsea-vessel-newbuild.jpg",
       "en": {
         "headline": "EDT Offshore kicks off fleet renewal with subsea newbuild",
@@ -347,7 +482,7 @@
       "summary": "Italian cabling giant Prysmian has received the go-ahead from Greece’s Independent Power Transmission Operator (IPTO) to proceed with seven electricity interconnection projects worth up to €910m ($998.3m). The notice to proceed covers projects linking the Dodecanese and North Aeg",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 42,
+      "hoursAgo": 52,
       "imageUrl": "https://splash247.com/wp-content/uploads/2025/03/Leonardo-da-Vinci-Prysmian.jpg",
       "en": {
         "headline": "Prysmian gets green light for $1bn Greek cable programme",
@@ -364,45 +499,11 @@
       "summary": "Car carrier operator Sallaum Lines has secured a two-year extension to a shipping contract with an undisclosed American manufacturer in a deal worth $60m. The company said it would deploy vessels from its LNG dual-fuel Ocean Class series under the extended agreement. Neither the ",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 42,
+      "hoursAgo": 52,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/01/Sallaum-Lines-Vessel.jpg",
       "en": {
         "headline": "Sallaum Lines seals $60m US shipping deal",
         "summary": "Car carrier operator Sallaum Lines has secured a two-year extension to a shipping contract with an undisclosed American manufacturer in a deal worth $60m. The company said it would deploy vessels from its LNG dual-fuel Ocean Class series under the extended agreement. Neither the ",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Japan turns to South Korea to revive LNG carrier construction",
-      "link": "https://splash247.com/japan-turns-to-south-korea-to-revive-lng-carrier-construction/",
-      "pubDate": "Fri, 27 Nov 2026 09:24:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Japan is seeking technological assistance from South Korea as it looks to re-establish itself in the lucrative LNG carrier construction market, marking a significant shift in relations between two longstanding shipbuilding rivals. Motoharu Adachi, director-general of the maritime",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 43,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/08/Mitsubishi.jpg",
-      "en": {
-        "headline": "Japan turns to South Korea to revive LNG carrier construction",
-        "summary": "Japan is seeking technological assistance from South Korea as it looks to re-establish itself in the lucrative LNG carrier construction market, marking a significant shift in relations between two longstanding shipbuilding rivals. Motoharu Adachi, director-general of the maritime",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Wood scores FEED work on Spain-France offshore hydrogen link",
-      "link": "https://splash247.com/wood-scores-feed-work-on-spain-france-offshore-hydrogen-link/",
-      "pubDate": "Fri, 27 Nov 2026 09:20:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "UK engineering and consulting firm Wood has secured a front-end engineering design (FEED) contract for the proposed BarMar subsea hydrogen pipeline connecting Spain and France. The BarMar consortium, comprising Spanish gas transmission operator Enagás and its French counterparts ",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 43,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2024/05/Wood-workers.jpg",
-      "en": {
-        "headline": "Wood scores FEED work on Spain-France offshore hydrogen link",
-        "summary": "UK engineering and consulting firm Wood has secured a front-end engineering design (FEED) contract for the proposed BarMar subsea hydrogen pipeline connecting Spain and France. The BarMar consortium, comprising Spanish gas transmission operator Enagás and its French counterparts ",
         "source": "Splash247"
       }
     }
