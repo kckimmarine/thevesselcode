@@ -1,11 +1,10 @@
 {
   "meta": {
-    "generatedAt": "2026-11-30T05:18:03.081Z",
-    "benchmarkAsOf": "2026-11-27",
+    "generatedAt": "2026-11-30T17:52:07.141Z",
+    "benchmarkAsOf": "2026-11-30",
     "fetchStatus": "partial",
     "rssErrors": [
-      "Maritime Executive: HTTP 404",
-      "Splash247: HTTP 415"
+      "Maritime Executive: HTTP 404"
     ],
     "marketErrors": [
       "MGO_05S_KRPUS_USD: HTTP 400",
@@ -17,8 +16,8 @@
       "bunker": "OilPriceAPI · market_reporting",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Market as of 2026-11-27",
-    "updatedLabelKo": "2026-11-27 기준 시장가"
+    "updatedLabelEn": "Market as of 2026-11-30",
+    "updatedLabelKo": "2026-11-30 기준 시장가"
   },
   "bunker": {
     "hubs": [
@@ -206,25 +205,25 @@
   },
   "indices": {
     "bdi": {
-      "value": 3137,
-      "deltaPct": 0,
+      "value": 3079,
+      "deltaPct": -1.85,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-11-27T15:15:24.597Z"
+      "asOf": "2026-11-30T16:33:15.383Z"
     },
     "capesizeTc": {
-      "value": 5023,
-      "deltaPct": 0,
+      "value": 4846,
+      "deltaPct": -3.52,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-11-27T15:15:24.671Z"
+      "asOf": "2026-11-30T16:33:15.482Z"
     },
     "panamaxTc": {
-      "value": 2315,
-      "deltaPct": 0,
+      "value": 2345,
+      "deltaPct": 1.3,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-11-27T22:15:27.480Z"
+      "asOf": "2026-11-30T16:33:15.497Z"
     },
     "bdti": {
       "value": 1185,
@@ -237,207 +236,275 @@
   },
   "news": [
     {
-      "title": "Satellites Show Saudi Oil Loadings In Gulf Pick Up After Lull",
-      "link": "https://gcaptain.com/satellites-show-saudi-oil-loadings-in-gulf-pick-up-after-lull/",
-      "pubDate": "Mon, 30 Nov 2026 03:10:50 +0000",
+      "title": "Shipping Coalition Calls for Alternative Global Climate Framework as IMO Talks Open",
+      "link": "https://gcaptain.com/shipping-coalition-calls-for-alternative-global-climate-framework-as-imo-talks-open/",
+      "pubDate": "Mon, 30 Nov 2026 16:57:37 +0000",
+      "source": "gCaptain",
+      "category": "Carbon",
+      "summary": "A coalition of 107 shipping organizations is urging governments to break the deadlock over international shipping’s decarbonization rules, calling for a pragmatic alternative global framework as the International Maritime Organization...",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 1,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2021/11/shutterstock_1443851123.jpg",
+      "en": {
+        "headline": "Shipping Coalition Calls for Alternative Global Climate Framework as IMO Talks Open",
+        "summary": "A coalition of 107 shipping organizations is urging governments to break the deadlock over international shipping’s decarbonization rules, calling for a pragmatic alternative global framework as the International Maritime Organization...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz",
+      "link": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz/",
+      "pubDate": "Mon, 30 Nov 2026 16:42:32 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "By&#160;Julian Lee Nov 29, 2026 (Bloomberg) &#8211;Three oil tankers appeared to load crude at Saudi Arabia’s main export installations inside the Persian Gulf, a sign that activity might be set...",
+      "summary": "U.S. forces destroyed an Iranian unmanned surface vessel attempting to lay naval mines in the Strait of Hormuz on Sunday, offering fresh evidence that Tehran continues to actively seek to...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/US-Destroys-Iranian-mine-laying-drone.jpg",
+      "en": {
+        "headline": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz",
+        "summary": "U.S. forces destroyed an Iranian unmanned surface vessel attempting to lay naval mines in the Strait of Hormuz on Sunday, offering fresh evidence that Tehran continues to actively seek to...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "MSC Baltic III Wreck Removal Nears Completion in Newfoundland",
+      "link": "https://gcaptain.com/msc-baltic-iii-wreck-removal-nears-completion-in-newfoundland/",
+      "pubDate": "Mon, 30 Nov 2026 16:07:50 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The lengthy salvage operation involving the grounded containership MSC Baltic III has reached a major milestone, with the final portion of the wreck now pulled ashore nearly 22 months after...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/MSC-Baltic-III-wreck-removal-final-section-800x450.jpg",
+      "en": {
+        "headline": "MSC Baltic III Wreck Removal Nears Completion in Newfoundland",
+        "summary": "The lengthy salvage operation involving the grounded containership MSC Baltic III has reached a major milestone, with the final portion of the wreck now pulled ashore nearly 22 months after...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Damen and TUFFSEA join forces to bring Damen-designed HDPE workboats to the US market",
+      "link": "https://gcaptain.com/damen-and-tuffsea-join-forces-to-bring-damen-designed-hdpe-workboats-to-the-us-market/",
+      "pubDate": "Mon, 30 Nov 2026 15:34:12 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Damen Shipyards Group and TUFFSEA have announced a partnership to bring Damen-designed HDPE workboats to the US market. Combining Damen’s established designs and engineering expertise with TUFFSEA’s construction capabilities, the...",
       "tag": "Trade",
       "tagClass": "tag-trade",
       "hoursAgo": 2,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/2026-11-27T125359Z_1805026801_RC2CUOACXX8I_RTRMADP_3_IRAN-CRISIS-SAUDI-HOUTHI-SATELLITE-800x508.jpg",
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/HDPE-workboat.jpg",
       "en": {
-        "headline": "Satellites Show Saudi Oil Loadings In Gulf Pick Up After Lull",
-        "summary": "By&#160;Julian Lee Nov 29, 2026 (Bloomberg) &#8211;Three oil tankers appeared to load crude at Saudi Arabia’s main export installations inside the Persian Gulf, a sign that activity might be set...",
+        "headline": "Damen and TUFFSEA join forces to bring Damen-designed HDPE workboats to the US market",
+        "summary": "Damen Shipyards Group and TUFFSEA have announced a partnership to bring Damen-designed HDPE workboats to the US market. Combining Damen’s established designs and engineering expertise with TUFFSEA’s construction capabilities, the...",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Houthis Threaten Saudi Red Sea Ports As Coalition Mounts &#8216;Military Response&#8217;",
-      "link": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/",
-      "pubDate": "Sun, 29 Nov 2026 15:08:11 +0000",
+      "title": "A Growing, Aging Global Fleet Faces a New Era of Shipping Disruption",
+      "link": "https://gcaptain.com/a-growing-aging-global-fleet-faces-a-new-era-of-shipping-disruption/",
+      "pubDate": "Mon, 30 Nov 2026 15:21:07 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "By Eman Abouhassira and Ahmed Tolba Nov 29 (Reuters) &#8211; Yemen&#8217;s Iran-aligned Houthis threatened on Sunday to strike Saudi Arabia&#8217;s Red Sea ports, including Jeddah, in retaliation for what they said was a...",
+      "summary": "The world’s merchant fleet is expanding faster than demand for maritime transport, even as ships continue to age and geopolitical disruptions mask the risk of excess capacity, according to UN...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 14,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2022/07/2022-07-21T080838Z_836914176_RC27GV9N88TS_RTRMADP_3_EGYPT-ISRAEL-PEACEKEEPERS.jpg",
+      "hoursAgo": 2,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/10/shutterstock_721476064.jpg",
       "en": {
-        "headline": "Houthis Threaten Saudi Red Sea Ports As Coalition Mounts &#8216;Military Response&#8217;",
-        "summary": "By Eman Abouhassira and Ahmed Tolba Nov 29 (Reuters) &#8211; Yemen&#8217;s Iran-aligned Houthis threatened on Sunday to strike Saudi Arabia&#8217;s Red Sea ports, including Jeddah, in retaliation for what they said was a...",
+        "headline": "A Growing, Aging Global Fleet Faces a New Era of Shipping Disruption",
+        "summary": "The world’s merchant fleet is expanding faster than demand for maritime transport, even as ships continue to age and geopolitical disruptions mask the risk of excess capacity, according to UN...",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Greece Faces &#8216;Most Difficult&#8217; Migrant Influx As 1,700 Rescued Or Arrive Near Crete",
-      "link": "https://gcaptain.com/greece-faces-most-difficult-migrant-influx-as-1700-rescued-or-arrive-near-crete/",
-      "pubDate": "Sun, 29 Nov 2026 14:36:57 +0000",
+      "title": "IMO Faces Pivotal Week on Global Shipping Carbon Rules",
+      "link": "https://gcaptain.com/imo-faces-pivotal-week-on-global-shipping-carbon-rules/",
+      "pubDate": "Mon, 30 Nov 2026 15:02:56 +0000",
+      "source": "gCaptain",
+      "category": "Carbon",
+      "summary": "Governments gathered at the International Maritime Organization (IMO) in London on Monday for a pivotal week of negotiations over the future of global shipping emissions regulations, with the fate of...",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 2,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/04/5926187197_9f54d6b30e_b.jpg",
+      "en": {
+        "headline": "IMO Faces Pivotal Week on Global Shipping Carbon Rules",
+        "summary": "Governments gathered at the International Maritime Organization (IMO) in London on Monday for a pivotal week of negotiations over the future of global shipping emissions regulations, with the fate of...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "UNCTAD Forecasts Zero Growth in Global Maritime Trade in 2026",
+      "link": "https://gcaptain.com/unctad-forecasts-zero-growth-in-global-maritime-trade-in-2026/",
+      "pubDate": "Mon, 30 Nov 2026 14:56:36 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "ATHENS, Nov 29 (Reuters) &#8211; Greece said on Sunday that the past 48 hours have been &#8220;the most difficult&#8221; of the year for migrant arrivals after about 1,000 people were rescued from...",
+      "summary": "Global maritime trade is expected to record zero growth in 2026 as the war in the Middle East, disruptions to major shipping routes and mounting trade uncertainty weigh on the...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 14,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/06/2023-06-14T201700Z_576872706_RC25J1A030OK_RTRMADP_3_EUROPE-MIGRANTS-GREECE-SHIPWRECK.jpg",
+      "hoursAgo": 2,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/11/shutterstock_2340123783.jpg",
       "en": {
-        "headline": "Greece Faces &#8216;Most Difficult&#8217; Migrant Influx As 1,700 Rescued Or Arrive Near Crete",
-        "summary": "ATHENS, Nov 29 (Reuters) &#8211; Greece said on Sunday that the past 48 hours have been &#8220;the most difficult&#8221; of the year for migrant arrivals after about 1,000 people were rescued from...",
+        "headline": "UNCTAD Forecasts Zero Growth in Global Maritime Trade in 2026",
+        "summary": "Global maritime trade is expected to record zero growth in 2026 as the war in the Middle East, disruptions to major shipping routes and mounting trade uncertainty weigh on the...",
         "source": "gCaptain"
       }
     },
     {
-      "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
-      "link": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/",
-      "pubDate": "Sun, 29 Nov 2026 01:16:14 +0000",
+      "title": "Yang Ming sets sights on 24,000 teu club",
+      "link": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/",
+      "pubDate": "Mon, 30 Nov 2026 12:46:49 +0000",
+      "source": "Splash247",
+      "category": "Carbon",
+      "summary": "Taiwanese liner Yang Ming is making its first move into the 24,000 teu containership segment, approving plans for six LNG dual-fuel newbuildings that would add 144,000 teu to its fleet. The Taipei-listed carrier said its board had signed off on the programme on Monday, clearing t",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2025/07/Yang-Ming-Boxship.jpg",
+      "en": {
+        "headline": "Yang Ming sets sights on 24,000 teu club",
+        "summary": "Taiwanese liner Yang Ming is making its first move into the 24,000 teu containership segment, approving plans for six LNG dual-fuel newbuildings that would add 144,000 teu to its fleet. The Taipei-listed carrier said its board had signed off on the programme on Monday, clearing t",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Seamec awards fresh subsea work to Adsun",
+      "link": "https://splash247.com/seamec-awards-fresh-subsea-work-to-adsun/",
+      "pubDate": "Mon, 30 Nov 2026 12:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Indian offshore services provider Seamec has awarded a contract to compatriot Adsun Offshore Diving Contractors for subsea work on an offshore pipeline replacement project. The agreement covers diving services aboard the Seamec Princess for state-owned Oil and Natural Gas Corpora",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/11/Seamec-Princess-MarineTraffic-Satveer-Singh.jpg",
+      "en": {
+        "headline": "Seamec awards fresh subsea work to Adsun",
+        "summary": "Indian offshore services provider Seamec has awarded a contract to compatriot Adsun Offshore Diving Contractors for subsea work on an offshore pipeline replacement project. The agreement covers diving services aboard the Seamec Princess for state-owned Oil and Natural Gas Corpora",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Russia Sets New Ambitious NSR Shipping Targets Despite Stagnant Traffic and Shipbuilding Delays",
+      "link": "https://gcaptain.com/russia-sets-new-ambitious-nsr-shipping-targets-despite-stagnant-traffic-and-shipbuilding-delays/",
+      "pubDate": "Mon, 30 Nov 2026 11:36:49 +0000",
+      "source": "gCaptain",
+      "category": "Carbon",
+      "summary": "Russia has again set ambitious new cargo targets for the Northern Sea Route (NSR), aiming to increase annual shipments to as much as 150.6 million tonnes by 2035, despite years of stagnant traffic and persistent delays in building specialized Arctic vessels.",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 6,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/2026-11-27T180037Z_299196201_RC2HWOA6IZN4_RTRMADP_3_RUSSIA-NAVY-800x522.jpg",
+      "en": {
+        "headline": "Russia Sets New Ambitious NSR Shipping Targets Despite Stagnant Traffic and Shipbuilding Delays",
+        "summary": "Russia has again set ambitious new cargo targets for the Northern Sea Route (NSR), aiming to increase annual shipments to as much as 150.6 million tonnes by 2035, despite years of stagnant traffic and persistent delays in building specialized Arctic vessels.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Trade at Rest: West Coast Rail Delays Hit Holiday Replenishment",
+      "link": "https://gcaptain.com/trade-at-rest-west-coast-rail-delays-hit-holiday-replenishment/",
+      "pubDate": "Mon, 30 Nov 2026 11:24:11 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "DUBAI, Nov 28 (Reuters) &#8211; The US military said on Friday it disabled a commercial ship that attempted to run the US blockade of Iran, while an adviser to Iran&#8217;s supreme leader said Tehran would keep...",
+      "summary": "Delays on the rails at ports could affect the arrival of holiday replenishment goods, and pressure on intermodal, the movement of containers by rail, is mounting.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 28,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/08/2023-08-13T055409Z_92065885_RC21HY95LGOW_RTRMADP_3_GULF-SECURITY.jpg",
+      "hoursAgo": 6,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/04/2023-03-14T160439Z_1243167578_RC2CTZ9PZHNN_RTRMADP_3_USA-TRANSPORTATION-SHIPPING.jpg",
       "en": {
-        "headline": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
-        "summary": "DUBAI, Nov 28 (Reuters) &#8211; The US military said on Friday it disabled a commercial ship that attempted to run the US blockade of Iran, while an adviser to Iran&#8217;s supreme leader said Tehran would keep...",
+        "headline": "Trade at Rest: West Coast Rail Delays Hit Holiday Replenishment",
+        "summary": "Delays on the rails at ports could affect the arrival of holiday replenishment goods, and pressure on intermodal, the movement of containers by rail, is mounting.",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Viettel, Singtel Building Subsea Cable for Data-Hungry Vietnam",
-      "link": "https://gcaptain.com/viettel-singtel-building-subsea-cable-for-data-hungry-vietnam/",
-      "pubDate": "Sun, 29 Nov 2026 00:58:27 +0000",
-      "source": "gCaptain",
-      "category": "Bunker",
-      "summary": "By&#160;Nguyen Xuan Quynh Nov 28, 2026 (Bloomberg) &#8211;A consortium led by Viettel Group and Singapore Telecommunications is beginning construction on a submarine cable system in Ho Chi Minh City as...",
-      "tag": "Bunker",
-      "tagClass": "",
-      "hoursAgo": 28,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2022/01/shutterstock_1451514713.jpg",
-      "en": {
-        "headline": "Viettel, Singtel Building Subsea Cable for Data-Hungry Vietnam",
-        "summary": "By&#160;Nguyen Xuan Quynh Nov 28, 2026 (Bloomberg) &#8211;A consortium led by Viettel Group and Singapore Telecommunications is beginning construction on a submarine cable system in Ho Chi Minh City as...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Ukraine&#8217;s Attack On Russian Ship Was Not Coordinated With Partners",
-      "link": "https://gcaptain.com/ukraines-attack-on-russian-ship-was-not-coordinated-with-partners/",
-      "pubDate": "Sat, 28 Nov 2026 18:58:11 +0000",
+      "title": "Taiwan Condemns Post-election Chinese Coast Guard Patrol",
+      "link": "https://gcaptain.com/taiwan-condemns-post-election-chinese-coast-guard-patrol/",
+      "pubDate": "Mon, 30 Nov 2026 11:10:42 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "KYIV, Nov 28 (Reuters) &#8211; President Volodymyr Zelenskiy said that Ukraine&#8217;s operation that sank a Russian warship at a Libyan naval base had been carried out without prior coordination with European allies. Zelenskiy said...",
+      "summary": "Taiwan's government on Monday condemned China's latest coast guard patrol off the island's east coast as a violation of international law that would not shake Taipei's commitment to democracy despite coming shortly after key local elections.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 34,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/2026-11-23T115756Z_1719192194_RC2MTOAJRKPQ_RTRMADP_3_UKRAINE-CRISIS-SHIPS-LIBYAN-ARMY.jpg",
+      "hoursAgo": 6,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/2026-11-13T000024Z_2000158976_RC2SQIAE46LJ_RTRMADP_3_CHINA-TAIWAN-DRILLS-800x534.jpg",
       "en": {
-        "headline": "Ukraine&#8217;s Attack On Russian Ship Was Not Coordinated With Partners",
-        "summary": "KYIV, Nov 28 (Reuters) &#8211; President Volodymyr Zelenskiy said that Ukraine&#8217;s operation that sank a Russian warship at a Libyan naval base had been carried out without prior coordination with European allies. Zelenskiy said...",
+        "headline": "Taiwan Condemns Post-election Chinese Coast Guard Patrol",
+        "summary": "Taiwan's government on Monday condemned China's latest coast guard patrol off the island's east coast as a violation of international law that would not shake Taipei's commitment to democracy despite coming shortly after key local elections.",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Armed Individuals Exit Ship Off Yemen With Crew Safe",
-      "link": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/",
-      "pubDate": "Sat, 28 Nov 2026 15:12:48 +0000",
+      "title": "UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles",
+      "link": "https://gcaptain.com/uae-agrees-to-help-japan-replenish-its-depleted-crude-stockpiles/",
+      "pubDate": "Mon, 30 Nov 2026 11:07:37 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "Nov 28 (Reuters)&#160;&#8211;&#160;Armed individuals who boarded and took over a cargo ship off Yemen vacated the vessel and its crew are safe, a UK maritime monitoring agency said on Saturday.&#160;...",
+      "summary": "The United Arab Emirates agreed to help Japan replenish depleted crude stockpiles and expand its own oil storage capacity in the country, following a similar deal between the Asian nation and Saudi Arabia.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 38,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/03/2024-03-02T135501Z_195864721_RC2ZC6AMUJDA_RTRMADP_3_ISRAEL-PALESTINIANS-SHIPPING-YEMEN-800x447.jpg",
-      "en": {
-        "headline": "Armed Individuals Exit Ship Off Yemen With Crew Safe",
-        "summary": "Nov 28 (Reuters)&#160;&#8211;&#160;Armed individuals who boarded and took over a cargo ship off Yemen vacated the vessel and its crew are safe, a UK maritime monitoring agency said on Saturday.&#160;...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Argentina&#8217;s Bid To Stop UK Oil Activity Near Falklands Rejected By International Court",
-      "link": "https://gcaptain.com/argentinas-bid-to-stop-uk-oil-activity-near-falklands-rejected-by-international-court/",
-      "pubDate": "Sat, 28 Nov 2026 14:58:06 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "By Sam Tobin and Leila Miller LONDON/BUENOS AIRES, Nov 28 (Reuters) &#8211; Argentina&#8217;s push to stop British-authorized oil drilling near the Falkland Islands was rejected by an international court on Saturday, in a setback...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 38,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2015/06/Falklands.A2003089.1820.250m.jpg",
-      "en": {
-        "headline": "Argentina&#8217;s Bid To Stop UK Oil Activity Near Falklands Rejected By International Court",
-        "summary": "By Sam Tobin and Leila Miller LONDON/BUENOS AIRES, Nov 28 (Reuters) &#8211; Argentina&#8217;s push to stop British-authorized oil drilling near the Falkland Islands was rejected by an international court on Saturday, in a setback...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
-      "link": "https://gcaptain.com/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/",
-      "pubDate": "Fri, 27 Nov 2026 15:37:27 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a research report showed.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 61,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/2026-11-27T065651Z_1747301173_RC2ZUOAQWTQ2_RTRMADP_3_CHINA-DEFENCE-TAIWAN-DRILLS-800x570.jpg",
-      "en": {
-        "headline": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
-        "summary": "China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a research report showed.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Rio Tinto Ships First Ore From Giant Simandou Mine to Europe",
-      "link": "https://gcaptain.com/rio-tinto-ships-first-ore-from-giant-simandou-mine-to-europe/",
-      "pubDate": "Fri, 27 Nov 2026 15:32:47 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Guinea’s giant Simandou iron ore project, which began stepping up production this year, has exported its first cargo to a European customer, according to Kpler.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 61,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/2026-11-19T201921Z_896305554_RC20DOAWTRP3_RTRMADP_3_ARGENTINA-MINING-LITHIUM-800x573.jpg",
-      "en": {
-        "headline": "Rio Tinto Ships First Ore From Giant Simandou Mine to Europe",
-        "summary": "Guinea’s giant Simandou iron ore project, which began stepping up production this year, has exported its first cargo to a European customer, according to Kpler.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Building a Culture of Safety: Leadership, Accountability, and Workforce Commitment",
-      "link": "https://gcaptain.com/building-a-culture-of-safety-leadership-accountability-and-workforce-commitment/",
-      "pubDate": "Fri, 27 Nov 2026 15:26:39 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "In the ship repair industry, safety is more than a regulatory requirement or a box to check. It is a fundamental&#160;part&#160;of successful operations and a responsibility that must be reinforced...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 61,
+      "hoursAgo": 6,
       "imageUrl": "https://images.unsplash.com/photo-1494412574643-7cec40c5a2bf?auto=format&fit=crop&w=800&q=80",
       "en": {
-        "headline": "Building a Culture of Safety: Leadership, Accountability, and Workforce Commitment",
-        "summary": "In the ship repair industry, safety is more than a regulatory requirement or a box to check. It is a fundamental&#160;part&#160;of successful operations and a responsibility that must be reinforced...",
+        "headline": "UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles",
+        "summary": "The United Arab Emirates agreed to help Japan replenish depleted crude stockpiles and expand its own oil storage capacity in the country, following a similar deal between the Asian nation and Saudi Arabia.",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Hormuz Tanker Traffic Rises This Month Even as Attacks Increase",
-      "link": "https://gcaptain.com/hormuz-tanker-traffic-rises-this-month-even-as-attacks-increase/",
-      "pubDate": "Thu, 26 Nov 2026 14:48:04 +0000",
-      "source": "gCaptain",
+      "title": "Timor-Leste offshore oil project moves ahead with $583m investment",
+      "link": "https://splash247.com/timor-leste-offshore-oil-project-moves-ahead-with-583m-investment/",
+      "pubDate": "Mon, 30 Nov 2026 11:00:00 +0000",
+      "source": "Splash247",
       "category": "Trade",
-      "summary": "Tanker traffic through the Strait of Hormuz has risen this month, according to data from Vortexa, even as attacks on vessels in the contested waterway have increased.",
+      "summary": "Australia’s Finder Energy and Timor-Leste’s national oil company, Timor GAP, have made the final investment decision on the $583m Kuda Tasi and Jahal (KTJ) offshore oil development. The investment decision comes following approval of the development work programme and budget by T",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 86,
-      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2025/12/Petrojarl-I-FPSO.jpg",
       "en": {
-        "headline": "Hormuz Tanker Traffic Rises This Month Even as Attacks Increase",
-        "summary": "Tanker traffic through the Strait of Hormuz has risen this month, according to data from Vortexa, even as attacks on vessels in the contested waterway have increased.",
-        "source": "gCaptain"
+        "headline": "Timor-Leste offshore oil project moves ahead with $583m investment",
+        "summary": "Australia’s Finder Energy and Timor-Leste’s national oil company, Timor GAP, have made the final investment decision on the $583m Kuda Tasi and Jahal (KTJ) offshore oil development. The investment decision comes following approval of the development work programme and budget by T",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "OceanSTAR Elite and Weihua strike FPSO hull deal",
+      "link": "https://splash247.com/oceanstar-elite-and-weihua-strike-fpso-hull-deal/",
+      "pubDate": "Mon, 30 Nov 2026 10:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Singapore-based offshore engineering specialist OceanSTAR Elite has signed an agreement with China’s Weihua Group to build standardised floating production hulls. The agreement, signed at Jiangsu Weihua Marine Heavy Industry, covers the construction of hulls based on OceanSTAR’s ",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 7,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/11/OceanSTAR-Elite-FPSO.jpg",
+      "en": {
+        "headline": "OceanSTAR Elite and Weihua strike FPSO hull deal",
+        "summary": "Singapore-based offshore engineering specialist OceanSTAR Elite has signed an agreement with China’s Weihua Group to build standardised floating production hulls. The agreement, signed at Jiangsu Weihua Marine Heavy Industry, covers the construction of hulls based on OceanSTAR’s ",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Capital Tankers snaps up 14 newbuilds in $1.6bn deal",
+      "link": "https://splash247.com/capital-tankers-snaps-up-14-newbuilds-in-1-6bn-deal/",
+      "pubDate": "Mon, 30 Nov 2026 09:35:38 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Evangelos Marinakis-backed Capital Tankers has committed $1.61bn to acquire 14 tanker newbuildings from affiliated Capital Maritime &#38; Trading, expanding its fleet to 47 ships in one of the biggest tanker transactions of the year. The Oslo-listed owner has exercised all 13 pur",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 8,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/02/Evangelos-Marinakis-Capital-Group.jpg",
+      "en": {
+        "headline": "Capital Tankers snaps up 14 newbuilds in $1.6bn deal",
+        "summary": "Evangelos Marinakis-backed Capital Tankers has committed $1.61bn to acquire 14 tanker newbuildings from affiliated Capital Maritime &#38; Trading, expanding its fleet to 47 ships in one of the biggest tanker transactions of the year. The Oslo-listed owner has exercised all 13 pur",
+        "source": "Splash247"
       }
     }
   ]
