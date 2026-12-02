@@ -247,6 +247,13 @@
             }
             return;
         }
+        if (inquiry === 'diving') {
+            if (typeSelect) typeSelect.value = 'engineering';
+            if (message && !String(message.value || '').trim()) {
+                message.value = 'Requesting Underwater Survey / Hull Cleaning / Underwater Inspection quote (TVC & Seaward Commercial Diving). Port: [Busan / Ulsan / Yeosu], ETA: [ ], Vessel Name / IMO: ';
+            }
+            return;
+        }
         if (inquiry === 'engineering' || inquiry === 'services') {
             if (typeSelect) typeSelect.value = 'engineering';
             if (message && !String(message.value || '').trim()) {

@@ -708,6 +708,8 @@ function buildStoreItemHtml(item, { origin } = {}) {
           <a href="${escapeHtml(`${base}/ship-repair-chandler-korea`)}">Ship Repair &amp; Chandler — Korea</a>
           <span aria-hidden="true"> · </span>
           <a href="${escapeHtml(`${base}/toolkit`)}">Maritime Toolkit (IMPA catalog)</a>
+          <span aria-hidden="true"> · </span>
+          <a href="${escapeHtml(`${base}/underwater-services`)}">🤿 Underwater Survey &amp; Hull Cleaning Korea (Busan · Ulsan · Yeosu)</a>
         </nav>
         <p class="store-pillar-crosslink"><a href="${escapeHtml(`${base}/ship-repair-chandler-korea`)}">⚓ Ship Repair, Ship Chandler &amp; Ship Supply — all Korea ports (Busan · Ulsan · Yeosu · Pohang · Daesan · Pyeongtaek · Incheon · Donghae)</a></p>
         <p class="store-pillar-crosslink"><a href="${escapeHtml(`${base}/services#ship-repair-korea`)}">🛠️ Ship Repair in Korea (Busan · Ulsan · Yeosu focus)</a></p>

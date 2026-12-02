@@ -230,6 +230,12 @@ check('core sitemap has home', coreSitemap.includes('<loc>https://www.thevesselc
 check('core sitemap has toolkit', coreSitemap.includes('<loc>https://www.thevesselcode.com/toolkit</loc>'));
 check('core sitemap has contact-us', coreSitemap.includes('<loc>https://www.thevesselcode.com/contact-us</loc>'));
 check('core sitemap has services hub', coreSitemap.includes('<loc>https://www.thevesselcode.com/services</loc>'));
+check('core sitemap has underwater services', coreSitemap.includes('<loc>https://www.thevesselcode.com/underwater-services</loc>'));
+check(
+    'core sitemap underwater services priority',
+    coreSitemap.includes('<loc>https://www.thevesselcode.com/underwater-services</loc>')
+        && coreSitemap.split('<loc>https://www.thevesselcode.com/underwater-services</loc>')[1]?.split('</url>')[0]?.includes('<priority>0.90</priority>'),
+);
 check('core sitemap no legacy ship-repair-korea url', !coreSitemap.includes('<loc>https://www.thevesselcode.com/ship-repair-korea</loc>'));
 check('core sitemap has ship-repair-chandler-korea', coreSitemap.includes('<loc>https://www.thevesselcode.com/ship-repair-chandler-korea</loc>'));
 check('core sitemap chandler hub priority', coreSitemap.includes('/ship-repair-chandler-korea</loc>') && coreSitemap.includes('<priority>0.9</priority>'));
@@ -288,6 +294,7 @@ const home = readFileSync(join(root, 'home', 'index.html'), 'utf8');
 check('home high-intent impa grid', home.includes('class="high-intent-impa-grid"'));
 check('home store spec index link', home.includes('<a href="/store/812101">Marine Store Spec Index (IMPA 812101)</a>'));
 check('home ship repair korea pillar link', home.includes('href="/services#ship-repair-korea"') && home.includes('Ship Repair in Korea'));
+check('home underwater services pillar link', home.includes('href="/underwater-services"'));
 GSC_HUB_CODES.forEach((code) => {
     check(`home links /store/${code}`, home.includes(`href="/store/${code}"`));
 });
@@ -326,17 +333,96 @@ check(
     html.includes('href="https://www.thevesselcode.com/services#ship-repair-korea"')
         && html.includes('Ship Repair in Korea'),
 );
+check(
+    'store page underwater services footer link',
+    html.includes('href="https://www.thevesselcode.com/underwater-services"')
+        && html.includes('Underwater Survey &amp; Hull Cleaning Korea (Busan · Ulsan · Yeosu)'),
+);
+
+const underwaterPage = readFileSync(join(root, 'underwater-services', 'index.html'), 'utf8');
+const underwaterMirror = readFileSync(join(root, 'public', 'underwater-services', 'index.html'), 'utf8');
+check('underwater page public mirror matches source', underwaterPage === underwaterMirror);
+check(
+    'underwater page metadata and canonical',
+    underwaterPage.includes('<title>Underwater Survey, Hull Cleaning &amp; Underwater Inspection Korea | THE VESSEL CODE</title>')
+        && underwaterPage.includes('name="description" content="24/7 Class-approved Underwater Survey (UWILD), Hull Cleaning, Underwater Inspection, and Propeller Polishing across Busan, Ulsan, and Yeosu.')
+        && underwaterPage.includes('name="keywords"')
+        && underwaterPage.includes('rel="canonical" href="https://www.thevesselcode.com/underwater-services"')
+        && underwaterPage.includes('property="og:title"')
+        && underwaterPage.includes('name="twitter:title"'),
+);
+check(
+    'underwater page technical and port tables',
+    underwaterPage.includes('Underwater Technical Scope &amp; Class Compliance')
+        && underwaterPage.includes('IACS class attendance coordination')
+        && underwaterPage.includes('Rupert Scale Grade A/B')
+        && underwaterPage.includes('South Korea Port Coverage &amp; Mobilization')
+        && underwaterPage.includes('SEAWARD COMMERCIAL DIVING CO., LTD.'),
+);
+const underwaterJsonLd = [...underwaterPage.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+    .map((match) => JSON.parse(match[1]));
+const underwaterServiceSchema = underwaterJsonLd.find((schema) => schema['@type'] === 'Service');
+const underwaterFaqSchema = underwaterJsonLd.find((schema) => schema['@type'] === 'FAQPage');
+check(
+    'underwater Service JSON-LD',
+    underwaterServiceSchema?.provider?.name === 'THE VESSEL CODE'
+        && underwaterServiceSchema?.additionalProperty?.value === 'SEAWARD COMMERCIAL DIVING CO., LTD.'
+        && ['Underwater Survey', 'Hull Cleaning', 'Underwater Inspection', 'Underwater Cleaning', 'UWILD Survey', 'Propeller Polishing']
+            .every((service) => underwaterServiceSchema.serviceType?.includes(service))
+        && ['Busan', 'Ulsan', 'Yeosu', 'Gwangyang', 'South Korea']
+            .every((area) => underwaterServiceSchema.areaServed?.includes(area)),
+);
+const faqQuestions = [
+    'How do I arrange a Class-approved underwater survey (UWILD) in Busan, Ulsan, or Yeosu?',
+    'What are the benefits and methods of underwater hull cleaning and propeller polishing in South Korea?',
+    'Can underwater inspection and CCTV reporting be completed during short cargo operations or anchorage calls?',
+    'Who executes the commercial diving operations for THE VESSEL CODE in Korean ports?',
+    'Can underwater cleaning or inspection be bundled with IMPA marine stores and ship repair?',
+    'What vessel data is required to get a fast quote for underwater cleaning or inspection?',
+];
+check(
+    'underwater FAQPage JSON-LD and semantic FAQ',
+    underwaterFaqSchema?.mainEntity?.length === 6
+        && faqQuestions.every((question) => underwaterFaqSchema.mainEntity.some((faq) => faq.name === question)
+            && underwaterPage.includes(`<summary>${question}</summary>`)
+            && underwaterPage.includes(underwaterFaqSchema.mainEntity.find((faq) => faq.name === question).acceptedAnswer.text)),
+);
+check(
+    'underwater quote CTA and route registration',
+    underwaterPage.includes('href="/contact-us?inquiry=diving"')
+        && readFileSync(join(root, 'vercel.json'), 'utf8').includes('"/underwater-services"')
+        && readFileSync(join(root, 'scripts', 'generate-hosting-routes.mjs'), 'utf8').includes('/underwater-services /underwater-services/index.html 200'),
+);
+check(
+    'shared marketing footer links underwater services',
+    readFileSync(join(root, 'js', 'marketing-shell.js'), 'utf8').includes("{ href: '/underwater-services', i18n: 'nav.underwater' }")
+        && readFileSync(join(root, 'js', 'marketing-i18n.js'), 'utf8').includes("'nav.underwater'"),
+);
+check(
+    'diving inquiry contact prefill',
+    readFileSync(join(root, 'js', 'about-contact.js'), 'utf8').includes("inquiry === 'diving'")
+        && readFileSync(join(root, 'js', 'about-contact.js'), 'utf8').includes('Requesting Underwater Survey / Hull Cleaning / Underwater Inspection quote (TVC & Seaward Commercial Diving). Port: [Busan / Ulsan / Yeosu], ETA: [ ], Vessel Name / IMO: '),
+);
+check(
+    'Bluehost about-contact redirect preserves query and hash',
+    readFileSync(join(root, 'bluehost', 'about-contact', 'index.html'), 'utf8')
+        .includes('window.location.search}${window.location.hash}'),
+);
 
 const servicesPage = readFileSync(join(root, 'services', 'index.html'), 'utf8');
 check('services page ship repair section', servicesPage.includes('id="ship-repair-korea"') && servicesPage.includes('Turnkey Ship Repair &amp; Technical Husbandry in South Korea'));
 check('services page meta description ship repair', servicesPage.includes('24/7 ship repair in Korea'));
 check('services page port table', servicesPage.includes('srk-port-table') && servicesPage.includes('Busan') && servicesPage.includes('Yeosu'));
+check('services page underwater cross-link', servicesPage.includes('href="/underwater-services"'));
 check('services page json-ld professional service', servicesPage.includes('"@type": "ProfessionalService"'));
 check('services page nationwide banner', servicesPage.includes('srk-nationwide-banner') && servicesPage.includes('/ship-repair-chandler-korea'));
 check('services page superintendent cards', servicesPage.includes('id="superintendent-offerings"') && servicesPage.includes('TVC-SM Fleet Integration'));
-check('ship repair korea redirect stub', readFileSync(join(root, 'ship-repair-korea', 'index.html'), 'utf8').includes('/services') && readFileSync(join(root, 'ship-repair-korea', 'index.html'), 'utf8').includes('#ship-repair-korea'));
+const shipRepairRedirect = readFileSync(join(root, 'ship-repair-korea', 'index.html'), 'utf8');
+check('ship repair korea redirect stub', shipRepairRedirect.includes('/services') && shipRepairRedirect.includes('#ship-repair-korea'));
+check('ship repair korea redirect stub underwater link', shipRepairRedirect.includes('href="/underwater-services"'));
 
 const srckPage = readFileSync(join(root, 'ship-repair-chandler-korea', 'index.html'), 'utf8');
+check('ship repair/chandler hub links underwater services', srckPage.includes('href="/underwater-services"'));
 check('korea chandler hub title', srckPage.includes('Ship Repair &amp; Ship Chandler in Korea'));
 check('korea chandler hub h1', srckPage.includes('Ship Repair, Ship Chandler &amp; Technical Supply Across South Korea'));
 check('korea chandler hub 8 ports table', srckPage.includes('Pohang') && srckPage.includes('Donghae') && srckPage.includes('srk-port-table--nationwide'));

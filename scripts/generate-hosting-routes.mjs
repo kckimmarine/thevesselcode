@@ -44,6 +44,7 @@ const redirects = [
     '# Clean URLs',
     '/services /services/index.html 200',
     '/services/korea-ports-hub /services/korea-ports-hub/index.html 200',
+    '/underwater-services /underwater-services/index.html 200',
     '/ship-repair-chandler-korea /ship-repair-chandler-korea/index.html 200',
     '/ship-chandler-korea /ship-repair-chandler-korea/index.html 200',
     '/korea-ship-services /ship-repair-chandler-korea/index.html 200',

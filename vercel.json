@@ -44,6 +44,7 @@
     },
     { "source": "/services", "destination": "/services/index.html" },
     { "source": "/services/korea-ports-hub", "destination": "/services/korea-ports-hub/index.html" },
+    { "source": "/underwater-services", "destination": "/underwater-services/index.html" },
     { "source": "/ship-repair-chandler-korea", "destination": "/ship-repair-chandler-korea/index.html" },
     { "source": "/ship-chandler-korea", "destination": "/ship-repair-chandler-korea/index.html" },
     { "source": "/korea-ship-services", "destination": "/ship-repair-chandler-korea/index.html" },
@@ -58,7 +59,7 @@
     { "source": "/mro/tools", "destination": "/mro/tools/index.html" },
     { "source": "/store/:code", "destination": "/api/store/:code" },
     {
-      "source": "/((?!vendor|js|css|icons|data|public|admin|downloads|bluehost|api|manifest.json|manifest-sm.json|sw.js|service-worker.js|package.json|app.html|toolkit.html|store-public.html|home|services|ship-repair-korea|ship-repair-chandler-korea|sm|contact-us|forum|insights|mro|store|sitemap|robots\\.txt).+)",
+      "source": "/((?!vendor|js|css|icons|data|public|admin|downloads|bluehost|api|manifest.json|manifest-sm.json|sw.js|service-worker.js|package.json|app.html|toolkit.html|store-public.html|home|services|underwater-services|ship-repair-korea|ship-repair-chandler-korea|sm|contact-us|forum|insights|mro|store|sitemap|robots\\.txt).+)",
       "has": [{ "type": "host", "value": "app.thevesselcode.com" }],
       "destination": "/app.html"
     }

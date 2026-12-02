@@ -22,6 +22,7 @@
         { href: '/sm', i18n: 'nav.sm' },
         { href: '/contact-us', i18n: 'nav.contact' },
         { href: '/services', i18n: 'nav.services' },
+        { href: '/underwater-services', i18n: 'nav.underwater' },
     ];
 
     const LOGO = '/icons/company-logo.png?v=20260804-logo-no-ring';

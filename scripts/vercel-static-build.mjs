@@ -15,6 +15,7 @@ const isCfPages =
 const STATIC_PATHS = [
   'home',
   'services',
+  'underwater-services',
   'mro',
   'ship-repair-korea',
   'ship-repair-chandler-korea',

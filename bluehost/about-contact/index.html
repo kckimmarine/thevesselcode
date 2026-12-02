@@ -5,11 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Redirecting… | THE VESSEL CODE</title>
     <!-- Bluehost legacy path: public_html/about-contact/ → canonical contact page -->
-    <meta http-equiv="refresh" content="0; url=https://thevesselcode.com/contact-us">
-    <link rel="canonical" href="https://thevesselcode.com/contact-us">
-    <script>location.replace('https://thevesselcode.com/contact-us');</script>
+    <link rel="canonical" href="https://www.thevesselcode.com/contact-us">
+    <script>
+        location.replace(`https://www.thevesselcode.com/contact-us${window.location.search}${window.location.hash}`);
+    </script>
 </head>
 <body>
-    <p><a href="https://thevesselcode.com/contact-us">Continue to Contact Us</a></p>
+    <p><a href="https://www.thevesselcode.com/contact-us">Continue to Contact Us</a></p>
 </body>
 </html>
