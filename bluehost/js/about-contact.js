@@ -1,10 +1,6 @@
 /* THE VESSEL CODE — About & Contact form handler */
 (function () {
-    const CONTACT_RECIPIENTS = [
-        'ktechship@gmail.com',
-        ['kckim', 'marine', 'gmail', 'com'].join('.').replace('.marine.', '.marine@'),
-    ];
-    const CONTACT_DISPLAY = CONTACT_RECIPIENTS[0];
+    const CONTACT_EMAIL = 'info@thevesselcode.com';
 
     function qs(sel) {
         return document.querySelector(sel);
@@ -45,7 +41,7 @@
                 data.message,
             ].join('\n')
         );
-        const to = CONTACT_RECIPIENTS.map(encodeURIComponent).join(',');
+        const to = encodeURIComponent(CONTACT_EMAIL);
         return `mailto:${to}?subject=${subject}&body=${body}`;
     }
 
@@ -105,8 +101,8 @@
 
         const emailLink = qs('#acContactEmail');
         if (emailLink) {
-            emailLink.textContent = CONTACT_DISPLAY;
-            emailLink.href = `mailto:${CONTACT_RECIPIENTS.join(',')}`;
+            emailLink.textContent = CONTACT_EMAIL;
+            emailLink.href = `mailto:${CONTACT_EMAIL}`;
         }
 
         const form = qs('#acContactForm');

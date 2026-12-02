@@ -45,9 +45,7 @@ function contactRecipients() {
     if (fromEnv) {
         return fromEnv.split(',').map(s => s.trim()).filter(Boolean);
     }
-    // Default inbox until thevesselcode.com is verified in Resend.
-    // With onboarding@resend.dev, Resend only allows the account signup email.
-    return ['ktechship@gmail.com'];
+    return ['info@thevesselcode.com'];
 }
 
 function contactFromAddress() {
@@ -92,7 +90,8 @@ function sandboxSafeRecipients(fromAddress, recipients) {
     const from = String(fromAddress || '').toLowerCase();
     if (!from.includes('@resend.dev')) return recipients;
 
-    const signupInbox = String(process.env.RESEND_ACCOUNT_EMAIL || 'ktechship@gmail.com').trim().toLowerCase();
+    // Resend's onboarding sender can only deliver to the account email.
+    const signupInbox = String(process.env.RESEND_ACCOUNT_EMAIL || 'info@thevesselcode.com').trim().toLowerCase();
     const allowed = recipients.filter((addr) => String(addr).trim().toLowerCase() === signupInbox);
     return allowed.length ? allowed : [signupInbox];
 }
