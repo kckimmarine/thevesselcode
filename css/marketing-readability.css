@@ -3197,6 +3197,13 @@ body.tvc-marketing-body .tvc-service-network-map .leaflet-control-attribution a 
     line-height: 1.4;
 }
 
+.uw-page section h2,
+.uw-page section h3,
+.uw-page .uw-photo-card h2,
+.uw-page .uw-photo-card h3 {
+    color: #ffffff !important;
+}
+
 @media (max-width: 768px) {
     .tvc-eca-map-canvas {
         min-height: 300px;
