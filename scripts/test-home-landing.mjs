@@ -50,9 +50,15 @@ check('home uses relative marketing css', /href="\.\.\/css\/marketing-theme\.css
 check('home uses relative marketing js', /src="\.\.\/js\/marketing-shell\.js/.test(home));
 check('hero benefit headline', home.includes('THE VESSEL CODE (TVC-SM)') && home.includes('data-i18n="home.headline"'));
 check('hero subheadline', home.includes('home.subheadline') && home.includes('Maritime AX'));
-check('home core capabilities section', home.includes('id="core-capabilities"') && home.includes('home.capabilities.title'));
-check('home pricing section', home.includes('id="pricing-plans"') && home.includes('home.pricing.title'));
-check('home domain authority section', home.includes('id="domain-authority"') && home.includes('home.authority.title'));
+check(
+    'home removes marked TVC-SM sections',
+    !home.includes('id="core-capabilities"')
+        && !home.includes('id="what-you-can-do"')
+        && !home.includes('id="pricing-plans"')
+        && !home.includes('id="domain-authority"')
+        && !home.includes('id="product-showcase"'),
+);
+check('home has no removed-section anchor or helper', !home.includes('#core-capabilities') && !home.includes('homeSections.js'));
 check('hero headline i18n key', home.includes('data-i18n="home.headline"'));
 check('marketing i18n persistence key', readFileSync(join(ROOT, 'js/marketing-i18n.js'), 'utf8').includes("STORAGE_KEY = 'tvc-mkt-lang'"));
 check('hero search form', home.includes('id="homeHeroSearchForm"') && home.includes('homeHeroSearchInput'));
@@ -60,8 +66,6 @@ check('unified search copy', home.includes('home.search.subtitle') && home.inclu
 check('hero utility badges', home.includes('home-utility-badge') && home.includes('/toolkit?tool=bunker') && home.includes('tool=compliance'));
 check('hero brain chip', home.includes('data-home-route="brain"'));
 check('unified search script', home.includes('home-hero-search.js'));
-check('home benefits grid', home.includes('home-benefits-section') && home.includes('home-grid-4'));
-check('home product showcase', home.includes('home-showcase-section') && home.includes('/toolkit') && home.includes('Launch Free Toolkit'));
 check(
     'home impa card strip',
     home.includes('high-intent-impa-grid') && home.includes('href="/store/812101"'),
@@ -267,8 +271,6 @@ check('sm active nav', sm.includes('data-mkt-active="sm"'));
 check('sm launch app CTA', sm.includes('Launch TVC-SM') && sm.includes('href="https://app.thevesselcode.com"'));
 check('sm fleet demo CTA', sm.includes('Request Fleet Demo') && sm.includes('href="/contact-us'));
 check('sm essentials section', sm.includes('smEssentials') && sm.includes('mkt-trio-grid') && !sm.includes('Automated RFQ workflows'));
-check('home explore sm internal', home.includes('href="/sm"') && home.includes('Test TVC-SM Fleet OS'));
-
 check('pms marketing page removed', !existsSync(join(ROOT, 'pms/index.html')));
 
 const contact = readFileSync(join(ROOT, 'contact-us/index.html'), 'utf8');
