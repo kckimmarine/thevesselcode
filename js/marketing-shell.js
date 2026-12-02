@@ -11,7 +11,18 @@
         { id: 'toolkit', href: '/toolkit', i18n: 'nav.toolkit' },
         { id: 'insights', href: '/insights', i18n: 'nav.insights' },
         { id: 'sm', href: '/sm', i18n: 'nav.sm' },
-        { id: 'services', href: '/services', i18n: 'nav.services' },
+        {
+            id: 'services',
+            href: '/services',
+            i18n: 'nav.services',
+            submenu: [
+                { href: '/services', i18n: 'nav.services.all' },
+                { href: '/services#ship-repair-korea', i18n: 'nav.services.repair' },
+                { href: '/underwater-services', i18n: 'nav.services.underwater' },
+                { href: '/sm', i18n: 'nav.services.tvcSm' },
+                { href: '/services/korea-ports-hub', i18n: 'nav.services.globalHubs' },
+            ],
+        },
         { id: 'contact', href: '/contact-us', i18n: 'nav.contact' },
     ];
 
@@ -139,6 +150,19 @@
         const nav = NAV.map((item) => {
             const current = item.id === active ? ' aria-current="page"' : '';
             const ext = item.external ? ' target="_blank" rel="noopener noreferrer"' : '';
+            if (item.submenu) {
+                const submenu = item.submenu.map((child) =>
+                    `<a href="${child.href}" data-i18n="${child.i18n}">${navLabel(child)}</a>`
+                ).join('\n                    ');
+                return `<div class="mkt-nav-item mkt-nav-item--dropdown">
+                    <button class="mkt-nav-link mkt-nav-dropdown-toggle" type="button" data-nav="${item.id}" aria-expanded="false" aria-controls="mktServicesSubnav"${current}>
+                        <span data-i18n="${item.i18n}">${navLabel(item)}</span><span class="mkt-nav-chevron" aria-hidden="true">⌄</span>
+                    </button>
+                    <div class="mkt-subnav" id="mktServicesSubnav" aria-label="${navLabel(item)}">
+                        ${submenu}
+                    </div>
+                </div>`;
+            }
             return `<a href="${item.href}" data-nav="${item.id}" data-i18n="${item.i18n}"${current}${ext}>${navLabel(item)}</a>`;
         }).join('\n                ');
 
@@ -196,13 +220,44 @@
                 const open = nav.classList.toggle('is-open');
                 toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
             });
+
+            nav.querySelectorAll('.mkt-nav-dropdown-toggle').forEach((button) => {
+                button.addEventListener('click', () => {
+                    const item = button.closest('.mkt-nav-item--dropdown');
+                    const open = !item.classList.contains('is-open');
+                    closeServiceDropdowns(nav);
+                    item.classList.toggle('is-open', open);
+                    button.setAttribute('aria-expanded', open ? 'true' : 'false');
+                });
+            });
+
             nav.querySelectorAll('a').forEach((a) => {
                 a.addEventListener('click', () => {
+                    closeServiceDropdowns(nav);
                     nav.classList.remove('is-open');
                     toggle.setAttribute('aria-expanded', 'false');
                 });
             });
+
+            nav.addEventListener('keydown', (event) => {
+                if (event.key === 'Escape') {
+                    closeServiceDropdowns(nav);
+                    nav.querySelector('.mkt-nav-dropdown-toggle')?.focus();
+                }
+            });
         }
+
+        function closeServiceDropdowns(nav) {
+            nav.querySelectorAll('.mkt-nav-item--dropdown.is-open').forEach((item) => {
+                item.classList.remove('is-open');
+                item.querySelector('.mkt-nav-dropdown-toggle')?.setAttribute('aria-expanded', 'false');
+            });
+        }
+
+        document.addEventListener('click', (event) => {
+            const nav = document.getElementById('mktPrimaryNav');
+            if (nav && !nav.contains(event.target)) closeServiceDropdowns(nav);
+        });
 
         document.querySelectorAll('.mkt-lang-btn').forEach((btn) => {
             btn.addEventListener('click', () => {

@@ -218,6 +218,25 @@ check('sync-public-assets script exists', existsSync(join(ROOT, 'scripts/sync-pu
 check('home hero eyebrow removed', !home.includes('Former C/E') && !home.includes('home-eyebrow'));
 check('services link in marketing shell', shell.includes("href: '/services'"));
 check('services in primary nav', shell.includes("id: 'services'") && shell.includes("i18n: 'nav.services'"));
+check(
+    'services dropdown includes main service pillars',
+    shell.includes("i18n: 'nav.services.repair'")
+        && shell.includes("i18n: 'nav.services.underwater'")
+        && shell.includes("i18n: 'nav.services.tvcSm'")
+        && shell.includes("i18n: 'nav.services.globalHubs'"),
+);
+check(
+    'services dropdown is an accessible click toggle',
+    shell.includes('mkt-nav-dropdown-toggle')
+        && shell.includes('aria-expanded="false"')
+        && shell.includes("button.addEventListener('click'"),
+);
+const marketingShellCss = readFileSync(join(ROOT, 'css/marketing-shell.css'), 'utf8');
+check(
+    'services dropdown has mobile and desktop styles',
+    marketingShellCss.includes('.mkt-nav-item--dropdown.is-open .mkt-subnav')
+        && marketingShellCss.includes('#marketing-topbar .mkt-nav-dropdown-toggle'),
+);
 check('sm nav internal route', shell.includes("href: '/sm'") && shell.includes("id: 'sm'"));
 check('contact us link in marketing footer', shell.includes("href: '/contact-us'"));
 check('no inline services section on home', !home.includes('id="service-superintendent"'));
