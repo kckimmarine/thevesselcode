@@ -135,6 +135,16 @@ Allow: /sm
 Allow: /contact-us
 
 ${sitemapDirectiveLines.join('\n')}
+
+User-agent: OAI-SearchBot
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: ClaudeBot
+User-agent: Bingbot
+Allow: /
+Sitemap: ${origin}/sitemap.xml
 `;
 writeFileSync(join(publicDir, 'robots.txt'), robots);
 console.log('OK public/robots.txt', `(${chunkFiles.length} store sitemap directives)`);

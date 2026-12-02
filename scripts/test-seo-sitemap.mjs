@@ -283,7 +283,46 @@ storeChunks.forEach((fileName) => {
   check(`robots sitemap ${fileName}`, robotsTxt.includes(`Sitemap: https://www.thevesselcode.com/${fileName}`));
 });
 check('robots references sitemap core', robotsTxt.includes('Sitemap: https://www.thevesselcode.com/sitemap-core.xml'));
-check('robots sitemap count matches index', (robotsTxt.match(/^Sitemap: /gm) || []).length === storeChunks.length + 2);
+check('robots sitemap count matches index and AI crawler group', (robotsTxt.match(/^Sitemap: /gm) || []).length === storeChunks.length + 3);
+const aiCrawlers = [
+    'OAI-SearchBot',
+    'GPTBot',
+    'ChatGPT-User',
+    'PerplexityBot',
+    'Google-Extended',
+    'ClaudeBot',
+    'Bingbot',
+];
+const aiCrawlerRules = robotsTxt.split('User-agent: OAI-SearchBot')[1] || '';
+check(
+    'robots explicitly allows AI search and assistant crawlers',
+    robotsTxt.includes('User-agent: OAI-SearchBot')
+        && aiCrawlers.slice(1).every((crawler) => aiCrawlerRules.includes(`User-agent: ${crawler}`))
+        && aiCrawlerRules.includes('Allow: /')
+        && aiCrawlerRules.includes('Sitemap: https://www.thevesselcode.com/sitemap.xml'),
+);
+const llmsPath = join(root, 'public', 'llms.txt');
+check('public llms.txt exists', existsSync(llmsPath));
+const llmsTxt = existsSync(llmsPath) ? readFileSync(llmsPath, 'utf8') : '';
+check(
+    'llms.txt lists core services and canonical URLs',
+    [
+        'https://www.thevesselcode.com/underwater-services',
+        'https://www.thevesselcode.com/ship-repair-korea',
+        'https://www.thevesselcode.com/china-port-services',
+        'https://www.thevesselcode.com/toolkit',
+        'https://www.thevesselcode.com/sm',
+        'https://www.thevesselcode.com/store/{impa_code}',
+        'SEAWARD COMMERCIAL DIVING CO., LTD.',
+        'info@thevesselcode.com',
+    ].every((fact) => llmsTxt.includes(fact)),
+);
+check(
+    'static build publishes llms.txt',
+    readFileSync(join(root, 'scripts', 'vercel-static-build.mjs'), 'utf8').includes("'robots.txt', 'llms.txt', 'sitemap.xml'")
+        && readFileSync(join(root, 'vercel.json'), 'utf8').includes('"source": "/llms.txt"')
+        && readFileSync(join(root, 'vercel.json'), 'utf8').includes('sitemap|robots\\\\.txt|llms\\\\.txt'),
+);
 
 const GSC_HUB_CODES = [
     '812101', '614576', '231016', '790228', '790455', '232436', '611735',

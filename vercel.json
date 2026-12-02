@@ -59,7 +59,7 @@
     { "source": "/mro/tools", "destination": "/mro/tools/index.html" },
     { "source": "/store/:code", "destination": "/api/store/:code" },
     {
-      "source": "/((?!vendor|js|css|icons|data|public|admin|downloads|bluehost|api|manifest.json|manifest-sm.json|sw.js|service-worker.js|package.json|app.html|toolkit.html|store-public.html|home|services|underwater-services|ship-repair-korea|ship-repair-chandler-korea|sm|contact-us|forum|insights|mro|store|sitemap|robots\\.txt).+)",
+      "source": "/((?!vendor|js|css|icons|data|public|admin|downloads|bluehost|api|manifest.json|manifest-sm.json|sw.js|service-worker.js|package.json|app.html|toolkit.html|store-public.html|home|services|underwater-services|ship-repair-korea|ship-repair-chandler-korea|sm|contact-us|forum|insights|mro|store|sitemap|robots\\.txt|llms\\.txt).+)",
       "has": [{ "type": "host", "value": "app.thevesselcode.com" }],
       "destination": "/app.html"
     }
@@ -90,6 +90,10 @@
           "value": "frame-ancestors 'self' https://thevesselcode.com https://www.thevesselcode.com https://*.thevesselcode.com"
         }
       ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }]
     },
     {
       "source": "/service-worker.js",

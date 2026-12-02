@@ -22,3 +22,13 @@ Sitemap: https://www.thevesselcode.com/sitemap-store-3.xml
 Sitemap: https://www.thevesselcode.com/sitemap-store-4.xml
 Sitemap: https://www.thevesselcode.com/sitemap-store-5.xml
 Sitemap: https://www.thevesselcode.com/sitemap-store-6.xml
+
+User-agent: OAI-SearchBot
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: ClaudeBot
+User-agent: Bingbot
+Allow: /
+Sitemap: https://www.thevesselcode.com/sitemap.xml
