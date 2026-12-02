@@ -212,7 +212,14 @@ check('toolkit engineering modules', toolkitHtml.includes('mkt-engineering-modul
 check('toolkit hero condensed (no top search)', toolkitHtml.includes('toolkit-hero-desc') && !toolkitHtml.includes('mktEngSearchInput'));
 check('footer engineer signature', shell.includes('footer-engineer-signature') && shell.includes('1st Class Marine Engineer License'));
 check('home no abstract trio grid', !home.includes('mkt-trio-grid') && !home.includes('home-edge-section'));
-check('nav four core tabs only', shell.includes("id: 'toolkit'") && shell.includes("id: 'sm'") && !shell.includes("id: 'forum'"));
+const primaryNav = shell.split('const NAV = [')[1]?.split('const FOOTER_LINKS =')[0] || '';
+check(
+    'primary nav omits insights and TVC-SM',
+    primaryNav.includes("id: 'toolkit'")
+        && !primaryNav.includes("id: 'insights'")
+        && !primaryNav.includes("id: 'sm'"),
+);
+check('TVC-SM remains available under Services', primaryNav.includes("i18n: 'nav.services.tvcSm'"));
 check('home hero no photo background', !home.includes('mkt-hero-smart-vessel') && !home.includes('home-hero-variant-picker'));
 check('sync-public-assets script exists', existsSync(join(ROOT, 'scripts/sync-public-assets.mjs')));
 check('home hero eyebrow removed', !home.includes('Former C/E') && !home.includes('home-eyebrow'));
@@ -237,7 +244,10 @@ check(
     marketingShellCss.includes('.mkt-nav-item--dropdown.is-open .mkt-subnav')
         && marketingShellCss.includes('#marketing-topbar .mkt-nav-dropdown-toggle'),
 );
-check('sm nav internal route', shell.includes("href: '/sm'") && shell.includes("id: 'sm'"));
+check(
+    'sm nav internal route',
+    primaryNav.includes("href: '/sm'") && primaryNav.includes("i18n: 'nav.services.tvcSm'"),
+);
 check('contact us link in marketing footer', shell.includes("href: '/contact-us'"));
 check('no inline services section on home', !home.includes('id="service-superintendent"'));
 check('canonical root www', home.includes('https://www.thevesselcode.com/'));

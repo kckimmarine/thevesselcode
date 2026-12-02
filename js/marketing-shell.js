@@ -9,8 +9,6 @@
     const NAV = [
         { id: 'home', href: '/', i18n: 'nav.home' },
         { id: 'toolkit', href: '/toolkit', i18n: 'nav.toolkit' },
-        { id: 'insights', href: '/insights', i18n: 'nav.insights' },
-        { id: 'sm', href: '/sm', i18n: 'nav.sm' },
         {
             id: 'services',
             href: '/services',
