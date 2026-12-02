@@ -240,6 +240,45 @@ body.tvc-marketing-body #marketing-topbar .home-topnav a[aria-current="page"] {
     color: #0284c7 !important;
 }
 
+@media (min-width: 1024px) {
+    body.tvc-marketing-body #marketing-topbar .mkt-single-row-header {
+        flex-wrap: nowrap;
+        gap: 16px;
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    body.tvc-marketing-body #marketing-topbar .mkt-single-row-header .home-brand {
+        flex: 0 1 270px;
+        min-width: 220px;
+    }
+
+    body.tvc-marketing-body #marketing-topbar .mkt-single-row-header .mkt-topbar-actions {
+        flex: 0 0 auto;
+        gap: 16px;
+        margin-left: 0;
+        white-space: nowrap;
+    }
+
+    body.tvc-marketing-body #marketing-topbar .mkt-single-row-header .home-topnav {
+        display: flex;
+        flex: 1 1 auto;
+        flex-wrap: nowrap;
+        justify-content: flex-end;
+        gap: 16px;
+        width: auto;
+        min-width: 0;
+        white-space: nowrap;
+    }
+
+    body.tvc-marketing-body #marketing-topbar .mkt-single-row-header .home-topnav a {
+        flex: 0 0 auto;
+        padding: 4px 0;
+        font-size: 14px;
+        white-space: nowrap;
+    }
+}
+
 /* ── Maritime brand emblem (replaces generic logo mark in marketing nav) ── */
 .mkt-brand-emblem {
     display: inline-flex;

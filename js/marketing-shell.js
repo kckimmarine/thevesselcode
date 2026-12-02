@@ -145,7 +145,7 @@
         return `
         <div class="mkt-commercial-stack">
             <div id="mktBunkerTickerHost" aria-live="polite"></div>
-            <header class="home-topbar mkt-topbar mkt-marketing-header" role="banner">
+            <header class="home-topbar mkt-topbar mkt-marketing-header mkt-single-row-header" role="banner">
             <a class="home-brand" href="/"${active === 'home' ? ' aria-current="page"' : ''}>
                 <img src="${LOGO}" alt="" width="44" height="44" draggable="false">
                 <span class="home-brand-text">
