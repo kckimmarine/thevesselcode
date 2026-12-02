@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="../css/home.css?v=20260915-enterprise">
     <link rel="stylesheet" href="../css/marketing-shell.css?v=20261202-services-submenu">
     <link rel="stylesheet" href="../css/marketing-theme.css?v=20260915-enterprise">
-    <link rel="stylesheet" href="../css/marketing-readability.css?v=20261202-underwater-heading-contrast-2">
+    <link rel="stylesheet" href="../css/marketing-readability.css?v=20261202-underwater-quick-rfq">
     <style>
         .uw-page {
             --uw-ink: #e8eef8;
@@ -63,10 +63,10 @@
             text-transform: uppercase;
         }
         .uw-page h1, .uw-page h2, .uw-page h3 { color: #f8fafc; }
-        body.tvc-marketing-body.uw-page .uw-main .uw-section > h2,
-        body.tvc-marketing-body.uw-page .uw-main .uw-section > h3,
-        body.tvc-marketing-body.uw-page .uw-main .uw-photo-card > h2,
-        body.tvc-marketing-body.uw-page .uw-main .uw-photo-card > h3 {
+        body.tvc-marketing-body.uw-page .uw-main .uw-section h2,
+        body.tvc-marketing-body.uw-page .uw-main .uw-section h3,
+        body.tvc-marketing-body.uw-page .uw-main .uw-photo-card h2,
+        body.tvc-marketing-body.uw-page .uw-main .uw-photo-card h3 {
             color: #ffffff !important;
         }
         .uw-page .uw-hero h1,
@@ -313,6 +313,47 @@
                 </article>
             </section>
 
+            <section class="uw-quick-rfq" aria-labelledby="uw-rfq-title">
+                <h2 id="uw-rfq-title">Get Fast Berth / Anchorage Diving Quote (Busan · Ulsan · Yeosu)</h2>
+                <p class="uw-quick-rfq-subtitle">Direct technical review by 1st Class Chief Engineer &amp; Seaward Commercial Diving dispatch team within 2 hours.</p>
+                <form id="uwQuickRfqForm" class="uw-quick-rfq-form">
+                    <label>
+                        Port
+                        <select name="port" required>
+                            <option value="" selected disabled>Select port</option>
+                            <option>Busan</option>
+                            <option>Ulsan / Onsan</option>
+                            <option>Yeosu / Gwangyang</option>
+                            <option>Other Korea Port</option>
+                        </select>
+                    </label>
+                    <label>
+                        Scope
+                        <select name="scope" required>
+                            <option value="" selected disabled>Select scope</option>
+                            <option>UWILD Class Survey</option>
+                            <option>Hull Cleaning</option>
+                            <option>Propeller Polishing</option>
+                            <option>Underwater CCTV Inspection</option>
+                            <option>Sea Chest / Afloat Repair</option>
+                        </select>
+                    </label>
+                    <label>
+                        Vessel Name / IMO &amp; ETA
+                        <input name="vesselEta" type="text" maxlength="180" placeholder="Vessel / IMO / ETA" required>
+                    </label>
+                    <label>
+                        Superintendent Email or WhatsApp
+                        <input name="contactMethod" type="text" maxlength="254" autocomplete="email" placeholder="Email address or WhatsApp number" required>
+                    </label>
+                    <div class="uw-quick-rfq-actions">
+                        <button class="uw-quick-rfq-submit" type="submit">Send Quick RFQ</button>
+                        <a id="uwRfqWhatsApp" class="uw-quick-rfq-whatsapp" href="https://wa.me/821038894291" target="_blank" rel="noopener noreferrer">Send via WhatsApp</a>
+                    </div>
+                    <p id="uwRfqStatus" class="uw-quick-rfq-status" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+
             <section class="uw-section" aria-labelledby="uw-scope-title">
                 <h2 id="uw-scope-title">Underwater Technical Scope &amp; Class Compliance</h2>
                 <p class="uw-section-intro">The work scope is agreed against vessel condition, port permissions, safety controls, and the attending class society's applicable requirements.</p>
@@ -412,5 +453,75 @@
     </div>
     <script src="../js/marketing-i18n.js?v=20261202-underwater-services"></script>
     <script src="../js/marketing-shell.js?v=20261202-services-nav-trim"></script>
+    <script>
+        (() => {
+            const form = document.getElementById('uwQuickRfqForm');
+            const status = document.getElementById('uwRfqStatus');
+            const whatsapp = document.getElementById('uwRfqWhatsApp');
+            if (!form || !status || !whatsapp) return;
+
+            const updateWhatsAppLink = () => {
+                const values = new FormData(form);
+                const message = [
+                    'Underwater diving quick RFQ',
+                    `Port: ${values.get('port') || '[select port]'}`,
+                    `Scope: ${values.get('scope') || '[select scope]'}`,
+                    `Vessel / IMO / ETA: ${values.get('vesselEta') || '[enter vessel and ETA]'}`,
+                ].join('\n');
+                whatsapp.href = `https://wa.me/821038894291?text=${encodeURIComponent(message)}`;
+            };
+
+            form.addEventListener('input', updateWhatsAppLink);
+            form.addEventListener('change', updateWhatsAppLink);
+            form.addEventListener('submit', async (event) => {
+                event.preventDefault();
+                if (!form.reportValidity()) return;
+
+                const values = new FormData(form);
+                const submit = form.querySelector('button[type="submit"]');
+                const port = String(values.get('port') || '').trim();
+                const scope = String(values.get('scope') || '').trim();
+                const vesselEta = String(values.get('vesselEta') || '').trim();
+                const contactMethod = String(values.get('contactMethod') || '').trim();
+                status.className = 'uw-quick-rfq-status';
+                status.textContent = 'Sending your request…';
+                submit.disabled = true;
+
+                try {
+                    const response = await fetch('/api/contact', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            inquiry: 'diving',
+                            inquiryType: 'Underwater Diving Quick RFQ',
+                            companyName: 'Underwater Services RFQ',
+                            yourName: 'Website Superintendent',
+                            email: contactMethod,
+                            contactMethod,
+                            port,
+                            message: `Port: ${port}\nScope: ${scope}\nVessel Name / IMO & ETA: ${vesselEta}\nSuperintendent contact: ${contactMethod}`,
+                            source: 'underwater-services-quick-rfq',
+                            landingPage: window.location.href,
+                        }),
+                    });
+                    const result = await response.json().catch(() => ({}));
+                    if (!response.ok || !result.ok) {
+                        throw new Error(result.message || result.error || 'Unable to send the request.');
+                    }
+                    status.className = 'uw-quick-rfq-status is-success';
+                    status.textContent = 'Thank you — your diving RFQ has been received. Our team will review it and respond shortly.';
+                    form.reset();
+                    updateWhatsAppLink();
+                } catch (error) {
+                    status.className = 'uw-quick-rfq-status is-error';
+                    status.textContent = 'We could not submit your request. Please use the WhatsApp button or contact-us form.';
+                    console.error('[underwater quick RFQ]', error);
+                } finally {
+                    submit.disabled = false;
+                }
+            });
+            updateWhatsAppLink();
+        })();
+    </script>
 </body>
 </html>

@@ -314,6 +314,9 @@ check(
         'https://www.thevesselcode.com/sm',
         'https://www.thevesselcode.com/store/{impa_code}',
         'SEAWARD COMMERCIAL DIVING CO., LTD.',
+        '1st Class Chief Engineer',
+        'Sea Chest Blanking',
+        'Propeller Polishing',
         'info@thevesselcode.com',
     ].every((fact) => llmsTxt.includes(fact)),
 );
@@ -405,6 +408,34 @@ check(
         && existsSync(join(root, 'public', 'assets', 'images', 'underwater', 'propeller-check.png'))
         && readFileSync(join(root, 'css', 'marketing-readability.css'), 'utf8').includes('grid-template-columns: repeat(3, minmax(0, 1fr))')
         && readFileSync(join(root, 'css', 'marketing-readability.css'), 'utf8').includes('aspect-ratio: 16 / 9'),
+);
+check(
+    'underwater quick RFQ form and delivery path',
+    underwaterPage.includes('Get Fast Berth / Anchorage Diving Quote (Busan · Ulsan · Yeosu)')
+        && ['Busan', 'Ulsan / Onsan', 'Yeosu / Gwangyang', 'Other Korea Port']
+            .every((port) => underwaterPage.includes(`<option>${port}</option>`))
+        && ['UWILD Class Survey', 'Hull Cleaning', 'Propeller Polishing', 'Underwater CCTV Inspection', 'Sea Chest / Afloat Repair']
+            .every((scope) => underwaterPage.includes(`<option>${scope}</option>`))
+        && underwaterPage.includes('name="vesselEta"')
+        && underwaterPage.includes('name="contactMethod"')
+        && underwaterPage.includes("fetch('/api/contact'")
+        && underwaterPage.includes("inquiry: 'diving'")
+        && underwaterPage.includes('Send via WhatsApp')
+        && underwaterPage.includes('uw-quick-rfq-status is-success'),
+);
+check(
+    'underwater quick RFQ allows email or WhatsApp contact',
+    readFileSync(join(root, 'api', 'contact.js'), 'utf8').includes("body.inquiry === 'diving'")
+        && readFileSync(join(root, 'api', 'contact.js'), 'utf8').includes('body.contactMethod')
+        && readFileSync(join(root, 'api', 'contact.js'), 'utf8').includes('reply_to: isValidEmail(body.email) ? body.email : undefined')
+        && readFileSync(join(root, 'api', '_lib', 'contactNotify.js'), 'utf8').includes('Preferred contact'),
+);
+check(
+    'underwater dark section heading contrast guardrail',
+    readFileSync(join(root, 'css', 'marketing-readability.css'), 'utf8')
+        .includes('.uw-page .uw-section h2')
+        && readFileSync(join(root, 'css', 'marketing-readability.css'), 'utf8')
+            .includes('color: #ffffff !important;'),
 );
 check(
     'underwater page technical and port tables',

@@ -19,7 +19,7 @@ function summaryLine(body) {
         body.inquiryType,
         body.companyName,
         body.yourName,
-        body.email,
+        body.email || body.contactMethod,
     ].filter(Boolean);
     return parts.join(' · ');
 }
@@ -29,8 +29,9 @@ function detailText(body, extras = {}) {
         `*${body.inquiryType || 'Inquiry'}*`,
         `Company: ${body.companyName}`,
         `Name: ${body.yourName}`,
-        `Email: ${body.email}`,
+        `Email: ${body.email || 'Not provided'}`,
     ];
+    if (body.contactMethod) lines.push(`Preferred contact: ${body.contactMethod}`);
     if (body.impaCode) lines.push(`IMPA: ${body.impaCode}`);
     if (body.landingPage) lines.push(`Landing: ${body.landingPage}`);
     if (body.referrer) lines.push(`Referrer: ${body.referrer}`);

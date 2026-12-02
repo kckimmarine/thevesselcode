@@ -63,8 +63,9 @@ function buildInquiryText(body) {
         `Inquiry Type: ${body.inquiryType}`,
         `Company: ${body.companyName}`,
         `Your Name: ${body.yourName}`,
-        `Work Email: ${body.email}`,
+        `Work Email: ${body.email || 'Not provided'}`,
     ];
+    if (body.contactMethod) lines.push(`Preferred contact: ${body.contactMethod}`);
     if (body.impaCode) lines.push(`IMPA Code: ${body.impaCode}`);
     if (body.landingPage) lines.push(`Landing Page: ${body.landingPage}`);
     if (body.referrer) lines.push(`Referrer: ${body.referrer}`);
@@ -114,7 +115,7 @@ async function sendViaResend(body) {
         body: JSON.stringify({
             from,
             to,
-            reply_to: body.email,
+            reply_to: isValidEmail(body.email) ? body.email : undefined,
             subject,
             text,
         }),
@@ -194,6 +195,8 @@ async function handler(req, res) {
             companyName: String(raw.companyName || '').trim(),
             yourName: String(raw.yourName || '').trim(),
             email: String(raw.email || '').trim(),
+            inquiry: String(raw.inquiry || '').trim(),
+            contactMethod: String(raw.contactMethod || '').trim().slice(0, 254),
             inquiryType: String(raw.inquiryType || 'General Inquiries').trim(),
             message: String(raw.message || '').trim(),
             source: String(raw.source || 'about-contact').trim(),
@@ -209,12 +212,20 @@ async function handler(req, res) {
             port: String(raw.port || '').trim(),
             itemName: String(raw.itemName || '').trim(),
         };
+        const isDivingInquiry = body.inquiry === 'diving';
+        if (isDivingInquiry && body.contactMethod) {
+            if (body.contactMethod.includes('@') && !isValidEmail(body.contactMethod)) {
+                return res.status(400).json({ error: 'Invalid email address.' });
+            }
+            body.email = isValidEmail(body.contactMethod) ? body.contactMethod : '';
+        }
 
-        if (!body.companyName || !body.yourName || !body.email || !body.message) {
+        if (!body.companyName || !body.yourName || !body.message
+            || (isDivingInquiry ? !body.contactMethod : !body.email)) {
             return res.status(400).json({ error: 'Missing required fields.' });
         }
 
-        if (!isValidEmail(body.email)) {
+        if (body.email && !isValidEmail(body.email)) {
             return res.status(400).json({ error: 'Invalid work email address.' });
         }
 

@@ -3197,12 +3197,119 @@ body.tvc-marketing-body .tvc-service-network-map .leaflet-control-attribution a 
     line-height: 1.4;
 }
 
-.uw-page .uw-section > h2,
-.uw-page .uw-section > h3,
-.uw-page .uw-photo-card > h2,
-.uw-page .uw-photo-card > h3 {
+.uw-page .uw-section h2,
+.uw-page .uw-section h3,
+.uw-page .uw-photo-card h2,
+.uw-page .uw-photo-card h3 {
     color: #ffffff !important;
 }
+
+.uw-page .uw-quick-rfq {
+    margin-top: 24px;
+    padding: clamp(20px, 3vw, 30px);
+    border: 2px solid #0284c7;
+    border-radius: 16px;
+    background: #ffffff;
+    color: #0f172a;
+    box-shadow: 0 14px 36px rgba(2, 132, 199, 0.14);
+}
+
+.uw-page .uw-quick-rfq > h2 {
+    margin: 0;
+    color: #0f172a !important;
+    font-size: clamp(1.25rem, 2.4vw, 1.75rem);
+    line-height: 1.3;
+}
+
+.uw-page .uw-quick-rfq-subtitle {
+    margin: 8px 0 18px;
+    color: #334155 !important;
+}
+
+.uw-page .uw-quick-rfq-form {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    align-items: end;
+}
+
+.uw-page .uw-quick-rfq-form label {
+    display: grid;
+    gap: 6px;
+    color: #0f172a !important;
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+.uw-page .uw-quick-rfq-form input,
+.uw-page .uw-quick-rfq-form select {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 9px 10px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #0f172a;
+    font: inherit;
+}
+
+.uw-page .uw-quick-rfq-form input:focus,
+.uw-page .uw-quick-rfq-form select:focus {
+    outline: 3px solid rgba(2, 132, 199, 0.24);
+    border-color: #0284c7;
+}
+
+.uw-page .uw-quick-rfq-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    grid-column: 1 / -1;
+}
+
+.uw-page .uw-quick-rfq-submit,
+.uw-page .uw-quick-rfq-whatsapp {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px;
+    border: 1px solid #0284c7;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: 800;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.uw-page .uw-quick-rfq-submit {
+    background: #0284c7;
+    color: #ffffff;
+}
+
+.uw-page .uw-quick-rfq-submit:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+.uw-page .uw-quick-rfq-whatsapp {
+    background: #ffffff;
+    color: #075985;
+}
+
+.uw-page .uw-quick-rfq-status {
+    display: none;
+    margin: 0;
+    grid-column: 1 / -1;
+    font-weight: 700;
+}
+
+.uw-page .uw-quick-rfq-status:not(:empty) {
+    display: block;
+}
+
+.uw-page .uw-quick-rfq-status.is-success { color: #166534; }
+.uw-page .uw-quick-rfq-status.is-error { color: #b91c1c; }
 
 @media (max-width: 768px) {
     .tvc-eca-map-canvas {
@@ -3220,5 +3327,14 @@ body.tvc-marketing-body .tvc-service-network-map .leaflet-control-attribution a 
         grid-template-columns: 1fr;
         gap: 14px;
         margin-top: 18px;
+    }
+
+    .uw-page .uw-quick-rfq-form {
+        grid-template-columns: 1fr;
+    }
+
+    .uw-page .uw-quick-rfq-actions {
+        display: grid;
+        grid-template-columns: 1fr;
     }
 }
