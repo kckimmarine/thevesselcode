@@ -586,6 +586,12 @@ body.tvc-marketing-body .store-public-mode .store-vl-cell {
     --mkt-read-negative: #dc2626;
 }
 
+/* Dark navy section containers — crisp white headings (/underwater-services) */
+body.tvc-marketing-body.uw-page .uw-section h2,
+body.tvc-marketing-body.uw-page .uw-section h3 {
+    color: #ffffff !important;
+}
+
 /* Global bunker ticker (above nav) */
 .mkt-commercial-stack {
     display: flex;

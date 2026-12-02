@@ -1,20 +1,18 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T09:49:11.336Z",
+    "generatedAt": "2026-12-02T13:39:09.489Z",
     "benchmarkAsOf": "2026-12-01",
     "fetchStatus": "partial",
     "rssErrors": [
       "Maritime Executive: HTTP 404"
     ],
     "marketErrors": [
-      "MGO_05S_KRPUS_USD: HTTP 400",
-      "BALTIC_DIRTY_TANKER_INDEX: HTTP 400",
-      "BALTIC_CLEAN_TANKER_INDEX: HTTP 400"
+      "indices: set OILPRICE_API_KEY for live Baltic benchmarks"
     ],
     "source": "TVC Market Desk · RSS aggregation",
     "dataSources": {
       "bunker": "OilPriceAPI · market_reporting",
-      "indices": "OilPriceAPI · Baltic Exchange"
+      "indices": "cached (set OILPRICE_API_KEY for live indices)"
     },
     "updatedLabelEn": "Market as of 2026-12-01",
     "updatedLabelKo": "2026-12-01 기준 시장가"
@@ -76,7 +74,7 @@
         "fuel": "VLSFO",
         "defaultDensity": 991,
         "priceUsdMt": 830.5,
-        "deltaPct": 1.03,
+        "deltaPct": 0,
         "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
@@ -88,7 +86,7 @@
         "fuel": "LSMGO",
         "defaultDensity": 850,
         "priceUsdMt": 1073.5,
-        "deltaPct": -1.2,
+        "deltaPct": 0,
         "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
@@ -100,7 +98,7 @@
         "fuel": "HSFO",
         "defaultDensity": 991,
         "priceUsdMt": 602.5,
-        "deltaPct": -1.47,
+        "deltaPct": 0,
         "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
@@ -112,7 +110,7 @@
         "fuel": "VLSFO",
         "defaultDensity": 991,
         "priceUsdMt": 682,
-        "deltaPct": -0.66,
+        "deltaPct": 0,
         "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
@@ -124,7 +122,7 @@
         "fuel": "LSMGO",
         "defaultDensity": 850,
         "priceUsdMt": 1077,
-        "deltaPct": -1.01,
+        "deltaPct": 0,
         "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
@@ -136,7 +134,7 @@
         "fuel": "HSFO",
         "defaultDensity": 991,
         "priceUsdMt": 562.5,
-        "deltaPct": -1.32,
+        "deltaPct": 0,
         "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
@@ -148,7 +146,7 @@
         "fuel": "VLSFO",
         "defaultDensity": 991,
         "priceUsdMt": 800,
-        "deltaPct": 1.27,
+        "deltaPct": 0,
         "asOf": "2026-12-01T00:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
@@ -160,7 +158,7 @@
         "fuel": "HSFO",
         "defaultDensity": 991,
         "priceUsdMt": 690,
-        "deltaPct": 2.22,
+        "deltaPct": 0,
         "asOf": "2026-12-01T00:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
@@ -172,7 +170,7 @@
         "fuel": "VLSFO",
         "defaultDensity": 991,
         "priceUsdMt": 743,
-        "deltaPct": 1.64,
+        "deltaPct": 0,
         "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
@@ -184,7 +182,7 @@
         "fuel": "LSMGO",
         "defaultDensity": 850,
         "priceUsdMt": 1172,
-        "deltaPct": 1.74,
+        "deltaPct": 0,
         "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
@@ -196,7 +194,7 @@
         "fuel": "HSFO",
         "defaultDensity": 991,
         "priceUsdMt": 508.5,
-        "deltaPct": 3.35,
+        "deltaPct": 0,
         "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
@@ -236,6 +234,142 @@
   },
   "news": [
     {
+      "title": "Norwegian offshore supply base workers end two-week dispute",
+      "link": "https://splash247.com/norwegian-offshore-supply-base-workers-end-two-week-dispute/",
+      "pubDate": "Wed, 02 Dec 2026 13:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Workers at Norwegian offshore logistics hub Coast Center Base (CCB) in Ågotnes have reached a wage agreement with management, ending a work-to-rule slowdown that disrupted operations for more than two weeks. Trade union Styrke said its local branch secured a new wage settlement a",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Offshore-base-CCB-Agotnes.jpg",
+      "en": {
+        "headline": "Norwegian offshore supply base workers end two-week dispute",
+        "summary": "Workers at Norwegian offshore logistics hub Coast Center Base (CCB) in Ågotnes have reached a wage agreement with management, ending a work-to-rule slowdown that disrupted operations for more than two weeks. Trade union Styrke said its local branch secured a new wage settlement a",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "NextGeo bags $54m offshore survey deal in Mediterranean",
+      "link": "https://splash247.com/nextgeo-bags-54m-offshore-survey-deal-in-mediterranean/",
+      "pubDate": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Italian offshore survey specialist Next Geosolutions has secured a contract worth approximately €50m ($54.3m) for a major subsea electricity interconnection project in the Eastern Mediterranean. The contract, awarded by an unnamed international power infrastructure operator, cove",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2025/07/ng-worker-nextgeo.jpg",
+      "en": {
+        "headline": "NextGeo bags $54m offshore survey deal in Mediterranean",
+        "summary": "Italian offshore survey specialist Next Geosolutions has secured a contract worth approximately €50m ($54.3m) for a major subsea electricity interconnection project in the Eastern Mediterranean. The contract, awarded by an unnamed international power infrastructure operator, cove",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "EU Payments for Russian LNG Near €50 Billion as Import Ban Approaches",
+      "link": "https://gcaptain.com/eu-payments-for-russian-lng-near-e50-billion-as-import-ban-approaches/",
+      "pubDate": "Wed, 02 Dec 2026 11:45:58 +0000",
+      "source": "gCaptain",
+      "category": "S&P",
+      "summary": "The European Union is on course to spend an estimated €10.3 billion on liquefied natural gas from Russia’s Yamal project in 2026 through November, marking another year of heavy purchases just weeks before the bloc’s long-awaited import ban takes effect.",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 1,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/putin-yamal-commissioning.jpg",
+      "en": {
+        "headline": "EU Payments for Russian LNG Near €50 Billion as Import Ban Approaches",
+        "summary": "The European Union is on course to spend an estimated €10.3 billion on liquefied natural gas from Russia’s Yamal project in 2026 through November, marking another year of heavy purchases just weeks before the bloc’s long-awaited import ban takes effect.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Norway looks to expand walk-to-work operations on offshore platforms",
+      "link": "https://splash247.com/norway-looks-to-expand-walk-to-work-operations-on-offshore-platforms/",
+      "pubDate": "Wed, 02 Dec 2026 11:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Norway is looking to expand the use of walk-to-work vessels on its continental shelf, a move that could open a significant new market for offshore support vessel owners. The country’s authorities are looking to use walk-to-work solutions at permanently manned offshore oil and gas",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 2,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2021/05/Equinor.jpg",
+      "en": {
+        "headline": "Norway looks to expand walk-to-work operations on offshore platforms",
+        "summary": "Norway is looking to expand the use of walk-to-work vessels on its continental shelf, a move that could open a significant new market for offshore support vessel owners. The country’s authorities are looking to use walk-to-work solutions at permanently manned offshore oil and gas",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Australian watchdog approves Saipem–Subsea 7 megamerger",
+      "link": "https://splash247.com/australian-watchdog-approves-saipem-subsea-7-megamerger/",
+      "pubDate": "Wed, 02 Dec 2026 10:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Australia’s competition regulator has approved the proposed merger between Italian offshore engineering giant Saipem and offshore engineering and construction contractor Subsea 7 following an in-depth investigation. The Australian Competition and Consumer Commission (ACCC) launch",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 3,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2025/03/Saipem-two-workers.jpg",
+      "en": {
+        "headline": "Australian watchdog approves Saipem–Subsea 7 megamerger",
+        "summary": "Australia’s competition regulator has approved the proposed merger between Italian offshore engineering giant Saipem and offshore engineering and construction contractor Subsea 7 following an in-depth investigation. The Australian Competition and Consumer Commission (ACCC) launch",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Sanctioned LNG Carrier Calls at Norway, Raising Questions Over Norwegian Support for Russian Gas Operations",
+      "link": "https://gcaptain.com/sanctioned-lng-carrier-calls-at-norway-raising-questions-over-norwegian-support-for-russian-gas-operations/",
+      "pubDate": "Wed, 02 Dec 2026 09:43:09 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The sanctioned LNG carrier Melicertes, formerly known as North Moon, received assistance from Norwegian port authorities for a crew exchange off the Arctic port of Vardø on Tuesday, raising fresh questions about Norway's continued provision of maritime services to vessels support",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 3,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/04/North-Air-LNGC.png",
+      "en": {
+        "headline": "Sanctioned LNG Carrier Calls at Norway, Raising Questions Over Norwegian Support for Russian Gas Operations",
+        "summary": "The sanctioned LNG carrier Melicertes, formerly known as North Moon, received assistance from Norwegian port authorities for a crew exchange off the Arctic port of Vardø on Tuesday, raising fresh questions about Norway's continued provision of maritime services to vessels support",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Iran War to Create Lasting Risk Premium for LNG Flow, Vitol Says",
+      "link": "https://gcaptain.com/iran-war-to-create-lasting-risk-premium-for-lng-flow-vitol-says/",
+      "pubDate": "Wed, 02 Dec 2026 09:31:00 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Liquefied natural gas buyers will likely face a lasting supply risk premium on prices, potentially reshaping future contracts as the war in the Middle East continues to disrupt global flows of the fuel, according to Vitol Group.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/07/2026-07-08T024954Z_1108293134_RC21RI8U7725_RTRMADP_3_IRAN-CRISIS-MISSILES-HORMUZ-800x532.jpg",
+      "en": {
+        "headline": "Iran War to Create Lasting Risk Premium for LNG Flow, Vitol Says",
+        "summary": "Liquefied natural gas buyers will likely face a lasting supply risk premium on prices, potentially reshaping future contracts as the war in the Middle East continues to disrupt global flows of the fuel, according to Vitol Group.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Iran Says Tanker Catches Fire After Hitting Sea Mine in Strait of Hormuz",
+      "link": "https://gcaptain.com/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/",
+      "pubDate": "Wed, 02 Dec 2026 09:30:00 +0000",
+      "source": "gCaptain",
+      "category": "Bunker",
+      "summary": "A tanker caught fire early on Wednesday after striking a sea mine in the eastern Strait of Hormuz, having entered a prohibited area with its identification and navigation systems switched off, Iran's navy said, according to state media.",
+      "tag": "Bunker",
+      "tagClass": "",
+      "hoursAgo": 4,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x467.jpg",
+      "en": {
+        "headline": "Iran Says Tanker Catches Fire After Hitting Sea Mine in Strait of Hormuz",
+        "summary": "A tanker caught fire early on Wednesday after striking a sea mine in the eastern Strait of Hormuz, having entered a prohibited area with its identification and navigation systems switched off, Iran's navy said, according to state media.",
+        "source": "gCaptain"
+      }
+    },
+    {
       "title": "Europe opens new front in shadow fleet crackdown",
       "link": "https://splash247.com/europe-opens-new-front-in-shadow-fleet-crackdown/",
       "pubDate": "Wed, 02 Dec 2026 08:40:47 +0000",
@@ -244,7 +378,7 @@
       "summary": "The European Union has extended its maritime campaign against Russia’s shadow fleet into the Arabian Sea, while fresh figures show Ukrainian attacks have reduced Russian oil refining activity to levels last seen in the 1990s. The EU’s Operation Atalanta, originally established to",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 1,
+      "hoursAgo": 4,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/01/FranceTanker.jpeg",
       "en": {
         "headline": "Europe opens new front in shadow fleet crackdown",
@@ -261,7 +395,7 @@
       "summary": "Ships that have long since been consigned to the scrapyard are making an unlikely comeback, with the Norwegian Shipowners’ Association calling for international action to combat the growing phenomenon of zombie ships. An investigation by Norwegian public broadcaster NRK has uncov",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 1,
+      "hoursAgo": 5,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Bow-Clipper.jpeg",
       "en": {
         "headline": "Norway calls for IMO action over growing zombie fleet",
@@ -278,7 +412,7 @@
       "summary": "The canal is easing transit restrictions just as El Niño gathers strength, offering shipowners a potentially short-lived window of relief. Gabriel Fuentes, Erik Kolstad and Lea Svendsen crunch the numbers.  Why is the Panama Canal relaxing restrictions in the middle of a strength",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 1,
+      "hoursAgo": 5,
       "imageUrl": "https://splash247.com/wp-content/uploads/2023/11/Panama-Canal-tanker.jpg",
       "en": {
         "headline": "Panama’s calm before the drought",
@@ -295,7 +429,7 @@
       "summary": "Brazilian mining giant Vale expects global seaborne iron ore demand to shrink by nearly 3% by 2030, with weakening Chinese appetite for the steelmaking ingredient outweighing growth across emerging markets. Presenting its outlook at its annual investor event in New York on Tuesda",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 2,
+      "hoursAgo": 5,
       "imageUrl": "https://splash247.com/wp-content/uploads/2019/07/Bocimar-capesize-Mineral-Noble-e1752060008103.jpg",
       "en": {
         "headline": "Vale forecasts 3% drop in seaborne iron ore demand by 2030",
@@ -312,7 +446,7 @@
       "summary": "China&#8217;s Shandong province is moving to consolidate shipbuilding capacity at a new facility targeting some of the largest vessels in the commercial fleet. The provincial government&#8217;s industry department has put forward a capacity replacement plan for Shandong Dadong Sh",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 2,
+      "hoursAgo": 6,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Shandong-Dadong-Shipbuilding.jpg",
       "en": {
         "headline": "Shandong Dadong targets VLCC and large bulker construction",
@@ -329,79 +463,11 @@
       "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a deal that significantly expands its geographical footprint and strengthens Canada’s domestic shipbuilding and repair capabilities. The acquisition gives the Vancouver-based company control of three facilities in St. C",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 2,
+      "hoursAgo": 6,
       "imageUrl": "https://splash247.com/wp-content/uploads/2025/07/Seaspan-shipyard.jpg",
       "en": {
         "headline": "Seaspan acquires Ontario Shipyards",
         "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a deal that significantly expands its geographical footprint and strengthens Canada’s domestic shipbuilding and repair capabilities. The acquisition gives the Vancouver-based company control of three facilities in St. C",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "SplashTech latest: Harnessing wind and data",
-      "link": "https://splash247.com/splashtech-latest-harnessing-wind-and-data/",
-      "pubDate": "Wed, 02 Dec 2026 06:25:46 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "The commercial case for wind propulsion, the growing reach of artificial intelligence into shipboard operations and the digitalisation of some of shipping’s most stubbornly analogue processes feature on SplashTech today. Japan’s Mitsui OSK Lines (MOL) is looking to mass-produce i",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 3,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/WindAssist.jpg",
-      "en": {
-        "headline": "SplashTech latest: Harnessing wind and data",
-        "summary": "The commercial case for wind propulsion, the growing reach of artificial intelligence into shipboard operations and the digitalisation of some of shipping’s most stubbornly analogue processes feature on SplashTech today. Japan’s Mitsui OSK Lines (MOL) is looking to mass-produce i",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Warren Buffett and the fortunes of global trade",
-      "link": "https://splash247.com/warren-buffett-and-the-fortunes-of-global-trade/",
-      "pubDate": "Wed, 02 Dec 2026 03:00:41 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Warren Buffett, arguably the greatest investor of the past century, died yesterday aged 96, leaving behind a business empire with more exposure to maritime trade than many in shipping might appreciate. While the Oracle of Omaha largely eschewed direct investments in listed shipow",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Warren-Buffett.jpeg",
-      "en": {
-        "headline": "Warren Buffett and the fortunes of global trade",
-        "summary": "Warren Buffett, arguably the greatest investor of the past century, died yesterday aged 96, leaving behind a business empire with more exposure to maritime trade than many in shipping might appreciate. While the Oracle of Omaha largely eschewed direct investments in listed shipow",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Transocean completes landmark $5.8bn Valaris deal",
-      "link": "https://splash247.com/transocean-completes-landmark-5-8bn-valaris-deal/",
-      "pubDate": "Wed, 02 Dec 2026 02:40:16 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Transocean has completed its takeover of rival offshore driller Valaris, creating a $16.5bn drilling heavyweight with a fleet of 68 rigs and a contract backlog of $12.7bn. The all-stock deal, valued at $5.8bn when announced in February, closed on Tuesday following shareholder app",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 7,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2021/10/Valaris-DS-9.jpg",
-      "en": {
-        "headline": "Transocean completes landmark $5.8bn Valaris deal",
-        "summary": "Transocean has completed its takeover of rival offshore driller Valaris, creating a $16.5bn drilling heavyweight with a fleet of 68 rigs and a contract backlog of $12.7bn. The all-stock deal, valued at $5.8bn when announced in February, closed on Tuesday following shareholder app",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Harbour Energy books Well-Safe jackup for decom campaign",
-      "link": "https://splash247.com/harbour-energy-books-well-safe-jackup-for-decom-campaign/",
-      "pubDate": "Wed, 02 Dec 2026 02:30:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Aberdeen-based decommissioning specialist Well-Safe Solutions has secured a rig contract with UK independent Harbour Energy for well abandonment work in the East Irish Sea. The deal will see the company deploy its harsh-environment jackup rig Well-Safe Protector at Harbour’s Cald",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 7,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2024/11/Well-Safe-Protector-in-North-Sea-.jpg",
-      "en": {
-        "headline": "Harbour Energy books Well-Safe jackup for decom campaign",
-        "summary": "Aberdeen-based decommissioning specialist Well-Safe Solutions has secured a rig contract with UK independent Harbour Energy for well abandonment work in the East Irish Sea. The deal will see the company deploy its harsh-environment jackup rig Well-Safe Protector at Harbour’s Cald",
         "source": "Splash247"
       }
     },
@@ -414,7 +480,7 @@
       "summary": "The U.S. Center for Maritime Innovation (USCMI) has launched four new projects, three examining the potential of nuclear energy for maritime applications and one studying how information sharing systems can...",
       "tag": "Bunker",
       "tagClass": "",
-      "hoursAgo": 10,
+      "hoursAgo": 13,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/USCMI-NR-Generic.jpg",
       "en": {
         "headline": "U.S. Center for Maritime Innovation Launches New Projects on Maritime Nuclear Readiness and Port Efficiency",
@@ -431,79 +497,11 @@
       "summary": "The Agioi Fanendes tanker carrying Russian diesel has moved away after drifting off the US coast since November 9, although its new destination remains unclear, LSEG shipping data showed on Tuesday.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 11,
+      "hoursAgo": 15,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/01/shutterstock_49551571.jpg",
       "en": {
         "headline": "Russian Diesel Tanker Turns Away From U.S. After Three-Week Standoff",
         "summary": "The Agioi Fanendes tanker carrying Russian diesel has moved away after drifting off the US coast since November 9, although its new destination remains unclear, LSEG shipping data showed on Tuesday.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Transocean Closes Valaris Acquisition, Creating $16.5 Billion Offshore Drilling Giant",
-      "link": "https://gcaptain.com/transocean-closes-valaris-acquisition-creating-16-5-billion-offshore-drilling-giant/",
-      "pubDate": "Tue, 01 Dec 2026 21:54:52 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Transocean has completed its acquisition of rival offshore drilling contractor Valaris, creating a combined company with an enterprise value of approximately $16.5 billion and a global fleet of 68 offshore...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 11,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/10/shutterstock_1129684607.jpg",
-      "en": {
-        "headline": "Transocean Closes Valaris Acquisition, Creating $16.5 Billion Offshore Drilling Giant",
-        "summary": "Transocean has completed its acquisition of rival offshore drilling contractor Valaris, creating a combined company with an enterprise value of approximately $16.5 billion and a global fleet of 68 offshore...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "EU Takes Russian Shadow Fleet Crackdown to Indian Ocean With First Tanker Boarding",
-      "link": "https://gcaptain.com/eu-takes-russian-shadow-fleet-crackdown-to-indian-ocean-with-first-tanker-boarding/",
-      "pubDate": "Tue, 01 Dec 2026 21:11:08 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The European Union has expanded its crackdown on Russia’s shadow fleet into the Indian Ocean, with naval forces assigned to Operation ATALANTA conducting their first-ever boarding of a suspected shadow...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 12,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HYeZzc1WgAAoehl.jpeg",
-      "en": {
-        "headline": "EU Takes Russian Shadow Fleet Crackdown to Indian Ocean With First Tanker Boarding",
-        "summary": "The European Union has expanded its crackdown on Russia’s shadow fleet into the Indian Ocean, with naval forces assigned to Operation ATALANTA conducting their first-ever boarding of a suspected shadow...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "IMO Carbon-Pricing Deal Appears Headed for Another Delay",
-      "link": "https://gcaptain.com/imo-carbon-pricing-deal-appears-headed-for-another-delay/",
-      "pubDate": "Tue, 01 Dec 2026 19:12:32 +0000",
-      "source": "gCaptain",
-      "category": "Carbon",
-      "summary": "Hopes for a breakthrough in the International Maritime Organization’s long-running negotiations over global shipping emissions appear to be fading, with governments still divided over carbon pricing and parts of the...",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 14,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/MEPC85-opening-remarks-800x600.jpg",
-      "en": {
-        "headline": "IMO Carbon-Pricing Deal Appears Headed for Another Delay",
-        "summary": "Hopes for a breakthrough in the International Maritime Organization’s long-running negotiations over global shipping emissions appear to be fading, with governments still divided over carbon pricing and parts of the...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "UK P&#038;I Club and TT Club Merger Clears Final Regulatory Hurdle",
-      "link": "https://gcaptain.com/uk-pi-club-and-tt-club-merger-clears-final-regulatory-hurdle/",
-      "pubDate": "Tue, 01 Dec 2026 18:59:03 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The UK P&#38;I Club and TT Club have secured all necessary regulatory approvals for their planned merger, clearing the way for the creation of a new insurance group spanning the...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 14,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2021/11/shutterstock_1273165201.jpg",
-      "en": {
-        "headline": "UK P&#038;I Club and TT Club Merger Clears Final Regulatory Hurdle",
-        "summary": "The UK P&#38;I Club and TT Club have secured all necessary regulatory approvals for their planned merger, clearing the way for the creation of a new insurance group spanning the...",
         "source": "gCaptain"
       }
     }
