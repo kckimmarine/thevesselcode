@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-01T08:11:10.701Z",
-    "benchmarkAsOf": "2026-11-30",
+    "generatedAt": "2026-12-02T09:49:11.336Z",
+    "benchmarkAsOf": "2026-12-01",
     "fetchStatus": "partial",
     "rssErrors": [
       "Maritime Executive: HTTP 404"
@@ -16,8 +16,8 @@
       "bunker": "OilPriceAPI · market_reporting",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Market as of 2026-11-30",
-    "updatedLabelKo": "2026-11-30 기준 시장가"
+    "updatedLabelEn": "Market as of 2026-12-01",
+    "updatedLabelKo": "2026-12-01 기준 시장가"
   },
   "bunker": {
     "hubs": [
@@ -75,9 +75,9 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 822,
-        "deltaPct": -1.14,
-        "asOf": "2026-11-30T17:00:00.000Z",
+        "priceUsdMt": 830.5,
+        "deltaPct": 1.03,
+        "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
       },
@@ -87,9 +87,9 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 1086.5,
-        "deltaPct": -0.32,
-        "asOf": "2026-11-30T17:00:00.000Z",
+        "priceUsdMt": 1073.5,
+        "deltaPct": -1.2,
+        "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
       },
@@ -99,9 +99,9 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 611.5,
-        "deltaPct": -0.16,
-        "asOf": "2026-11-30T17:00:00.000Z",
+        "priceUsdMt": 602.5,
+        "deltaPct": -1.47,
+        "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
       },
@@ -111,9 +111,9 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 686.5,
-        "deltaPct": -0.07,
-        "asOf": "2026-11-30T17:00:00.000Z",
+        "priceUsdMt": 682,
+        "deltaPct": -0.66,
+        "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
       },
@@ -123,9 +123,9 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 1088,
-        "deltaPct": 0.83,
-        "asOf": "2026-11-30T17:00:00.000Z",
+        "priceUsdMt": 1077,
+        "deltaPct": -1.01,
+        "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
       },
@@ -135,9 +135,9 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 570,
-        "deltaPct": 1.06,
-        "asOf": "2026-11-30T17:00:00.000Z",
+        "priceUsdMt": 562.5,
+        "deltaPct": -1.32,
+        "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
       },
@@ -147,9 +147,9 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 790,
-        "deltaPct": -1.86,
-        "asOf": "2026-11-30T00:00:00.000Z",
+        "priceUsdMt": 800,
+        "deltaPct": 1.27,
+        "asOf": "2026-12-01T00:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
       },
@@ -159,9 +159,9 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 675,
-        "deltaPct": -2.88,
-        "asOf": "2026-11-30T00:00:00.000Z",
+        "priceUsdMt": 690,
+        "deltaPct": 2.22,
+        "asOf": "2026-12-01T00:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
       },
@@ -171,9 +171,9 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 731,
-        "deltaPct": -0.48,
-        "asOf": "2026-11-30T17:00:00.000Z",
+        "priceUsdMt": 743,
+        "deltaPct": 1.64,
+        "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
       },
@@ -183,9 +183,9 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 1152,
-        "deltaPct": -0.65,
-        "asOf": "2026-11-30T17:00:00.000Z",
+        "priceUsdMt": 1172,
+        "deltaPct": 1.74,
+        "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
       },
@@ -195,9 +195,9 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 492,
-        "deltaPct": 1.97,
-        "asOf": "2026-11-30T17:00:00.000Z",
+        "priceUsdMt": 508.5,
+        "deltaPct": 3.35,
+        "asOf": "2026-12-01T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
       }
@@ -205,25 +205,25 @@
   },
   "indices": {
     "bdi": {
-      "value": 3079,
-      "deltaPct": 0,
+      "value": 3049,
+      "deltaPct": -0.97,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-11-30T16:33:15.383Z"
+      "asOf": "2026-12-01T18:45:29.698Z"
     },
     "capesizeTc": {
-      "value": 4846,
-      "deltaPct": 0,
+      "value": 4742,
+      "deltaPct": -2.15,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-11-30T16:33:15.482Z"
+      "asOf": "2026-12-01T18:45:30.534Z"
     },
     "panamaxTc": {
-      "value": 2345,
-      "deltaPct": 0,
+      "value": 2368,
+      "deltaPct": 0.98,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-11-30T16:33:15.497Z"
+      "asOf": "2026-12-01T18:45:31.185Z"
     },
     "bdti": {
       "value": 1185,
@@ -236,274 +236,274 @@
   },
   "news": [
     {
-      "title": "Philip Eriksson takes charge at Stena Bulk",
-      "link": "https://splash247.com/philip-eriksson-takes-charge-at-stena-bulk/",
-      "pubDate": "Tue, 01 Dec 2026 08:09:06 +0000",
+      "title": "Europe opens new front in shadow fleet crackdown",
+      "link": "https://splash247.com/europe-opens-new-front-in-shadow-fleet-crackdown/",
+      "pubDate": "Wed, 02 Dec 2026 08:40:47 +0000",
       "source": "Splash247",
       "category": "Trade",
-      "summary": "Swedish tanker owner Stena Bulk has officially handed over the reins to Philip Eriksson, who takes over as president and chief executive from Erik Hånell after 14 years at the helm. Eriksson moves into the top job from Singapore-based GSB Tankers, Stena&#8217;s chemical and speci",
+      "summary": "The European Union has extended its maritime campaign against Russia’s shadow fleet into the Arabian Sea, while fresh figures show Ukrainian attacks have reduced Russian oil refining activity to levels last seen in the 1990s. The EU’s Operation Atalanta, originally established to",
       "tag": "Trade",
       "tagClass": "tag-trade",
       "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Stena-Bulk-Philip-Eriksson-and-Erik-Hanell.jpg",
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/01/FranceTanker.jpeg",
       "en": {
-        "headline": "Philip Eriksson takes charge at Stena Bulk",
-        "summary": "Swedish tanker owner Stena Bulk has officially handed over the reins to Philip Eriksson, who takes over as president and chief executive from Erik Hånell after 14 years at the helm. Eriksson moves into the top job from Singapore-based GSB Tankers, Stena&#8217;s chemical and speci",
+        "headline": "Europe opens new front in shadow fleet crackdown",
+        "summary": "The European Union has extended its maritime campaign against Russia’s shadow fleet into the Arabian Sea, while fresh figures show Ukrainian attacks have reduced Russian oil refining activity to levels last seen in the 1990s. The EU’s Operation Atalanta, originally established to",
         "source": "Splash247"
       }
     },
     {
-      "title": "Techouse swoops for ballast water treatment specialist Optimarin",
-      "link": "https://splash247.com/techouse-swoops-for-ballast-water-treatment-specialist-optimarin/",
-      "pubDate": "Tue, 01 Dec 2026 08:08:22 +0000",
-      "source": "Splash247",
-      "category": "Bunker",
-      "summary": "Norwegian industrial technology group Techouse has struck a deal to acquire compatriot ballast water treatment system (BWTS) manufacturer Optimarin, expanding its business beyond the offshore energy sector. Financial details of the transaction have not been disclosed, with comple",
-      "tag": "Bunker",
-      "tagClass": "",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2020/11/New-tanker-ballast-shot.jpg",
-      "en": {
-        "headline": "Techouse swoops for ballast water treatment specialist Optimarin",
-        "summary": "Norwegian industrial technology group Techouse has struck a deal to acquire compatriot ballast water treatment system (BWTS) manufacturer Optimarin, expanding its business beyond the offshore energy sector. Financial details of the transaction have not been disclosed, with comple",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "India’s coal restocking drive offers fresh impetus for panamaxes",
-      "link": "https://splash247.com/indias-coal-restocking-drive-offers-fresh-impetus-for-panamaxes/",
-      "pubDate": "Tue, 01 Dec 2026 07:41:10 +0000",
-      "source": "Splash247",
-      "category": "Dry Bulk",
-      "summary": "Depleted coal stockpiles, soaring electricity consumption and the changing geography of India’s coal procurement are providing fresh encouragement for dry bulk owners heading into 2027, with panamaxes particularly well positioned to benefit. ndia has instructed its coal miners an",
-      "tag": "Dry Bulk",
-      "tagClass": "tag-trade",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2020/10/Globus-panamax-Moon-Globe-e1602542766763.jpg",
-      "en": {
-        "headline": "India’s coal restocking drive offers fresh impetus for panamaxes",
-        "summary": "Depleted coal stockpiles, soaring electricity consumption and the changing geography of India’s coal procurement are providing fresh encouragement for dry bulk owners heading into 2027, with panamaxes particularly well positioned to benefit. ndia has instructed its coal miners an",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "IMO kicks Net-Zero Framework decision into 2027",
-      "link": "https://splash247.com/imo-kicks-net-zero-framework-decision-into-2027/",
-      "pubDate": "Tue, 01 Dec 2026 07:22:15 +0000",
+      "title": "Norway calls for IMO action over growing zombie fleet",
+      "link": "https://splash247.com/norway-calls-for-imo-action-over-growing-zombie-fleet/",
+      "pubDate": "Wed, 02 Dec 2026 08:30:08 +0000",
       "source": "Splash247",
       "category": "Trade",
-      "summary": "Shipping faces another year of regulatory uncertainty after delegates at the International Maritime Organization (IMO) agreed yesterday not to reconvene the extraordinary session scheduled for Friday, effectively killing off hopes of adopting the Net-Zero Framework (NZF) this yea",
+      "summary": "Ships that have long since been consigned to the scrapyard are making an unlikely comeback, with the Norwegian Shipowners’ Association calling for international action to combat the growing phenomenon of zombie ships. An investigation by Norwegian public broadcaster NRK has uncov",
       "tag": "Trade",
       "tagClass": "tag-trade",
       "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/04/Jack-Hall-PA-Media-Assignments-4.jpg",
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Bow-Clipper.jpeg",
       "en": {
-        "headline": "IMO kicks Net-Zero Framework decision into 2027",
-        "summary": "Shipping faces another year of regulatory uncertainty after delegates at the International Maritime Organization (IMO) agreed yesterday not to reconvene the extraordinary session scheduled for Friday, effectively killing off hopes of adopting the Net-Zero Framework (NZF) this yea",
+        "headline": "Norway calls for IMO action over growing zombie fleet",
+        "summary": "Ships that have long since been consigned to the scrapyard are making an unlikely comeback, with the Norwegian Shipowners’ Association calling for international action to combat the growing phenomenon of zombie ships. An investigation by Norwegian public broadcaster NRK has uncov",
         "source": "Splash247"
       }
     },
     {
-      "title": "Geneva Dry: Star Bulk&#8217;s Milena Pappas on dry bulk’s saving grace",
-      "link": "https://splash247.com/geneva-dry-star-bulks-milena-pappas-on-dry-bulks-saving-grace/",
-      "pubDate": "Tue, 01 Dec 2026 07:00:00 +0000",
+      "title": "Panama’s calm before the drought",
+      "link": "https://splash247.com/panamas-calm-before-the-drought/",
+      "pubDate": "Wed, 02 Dec 2026 08:00:51 +0000",
       "source": "Splash247",
-      "category": "S&P",
-      "summary": "Milena Pappas discusses the dangers of dry bulk becoming a magnet for shipping’s newfound wealth, the merits of secondhand tonnage and the value of revisiting past market predictions. For Milena Pappas, commercial director of Star Bulk and head of Oceanbulk Maritime, one of the g",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
+      "category": "Trade",
+      "summary": "The canal is easing transit restrictions just as El Niño gathers strength, offering shipowners a potentially short-lived window of relief. Gabriel Fuentes, Erik Kolstad and Lea Svendsen crunch the numbers.  Why is the Panama Canal relaxing restrictions in the middle of a strength",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
       "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/11/Milena-Pappas-Star-Bulk.jpg",
+      "imageUrl": "https://splash247.com/wp-content/uploads/2023/11/Panama-Canal-tanker.jpg",
       "en": {
-        "headline": "Geneva Dry: Star Bulk&#8217;s Milena Pappas on dry bulk’s saving grace",
-        "summary": "Milena Pappas discusses the dangers of dry bulk becoming a magnet for shipping’s newfound wealth, the merits of secondhand tonnage and the value of revisiting past market predictions. For Milena Pappas, commercial director of Star Bulk and head of Oceanbulk Maritime, one of the g",
+        "headline": "Panama’s calm before the drought",
+        "summary": "The canal is easing transit restrictions just as El Niño gathers strength, offering shipowners a potentially short-lived window of relief. Gabriel Fuentes, Erik Kolstad and Lea Svendsen crunch the numbers.  Why is the Panama Canal relaxing restrictions in the middle of a strength",
         "source": "Splash247"
       }
     },
     {
-      "title": "Yang Ming sets sights on 24,000 teu club",
-      "link": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/",
-      "pubDate": "Tue, 01 Dec 2026 04:46:49 +0000",
+      "title": "Vale forecasts 3% drop in seaborne iron ore demand by 2030",
+      "link": "https://splash247.com/vale-forecasts-3-drop-in-seaborne-iron-ore-demand-by-2030/",
+      "pubDate": "Wed, 02 Dec 2026 07:45:00 +0000",
       "source": "Splash247",
       "category": "Carbon",
-      "summary": "Taiwanese liner Yang Ming is making its first move into the 24,000 teu containership segment, approving plans for six LNG dual-fuel newbuildings that would add 144,000 teu to its fleet. The Taipei-listed carrier said its board had signed off on the programme on Monday, clearing t",
+      "summary": "Brazilian mining giant Vale expects global seaborne iron ore demand to shrink by nearly 3% by 2030, with weakening Chinese appetite for the steelmaking ingredient outweighing growth across emerging markets. Presenting its outlook at its annual investor event in New York on Tuesda",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
+      "hoursAgo": 2,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2019/07/Bocimar-capesize-Mineral-Noble-e1752060008103.jpg",
+      "en": {
+        "headline": "Vale forecasts 3% drop in seaborne iron ore demand by 2030",
+        "summary": "Brazilian mining giant Vale expects global seaborne iron ore demand to shrink by nearly 3% by 2030, with weakening Chinese appetite for the steelmaking ingredient outweighing growth across emerging markets. Presenting its outlook at its annual investor event in New York on Tuesda",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Shandong Dadong targets VLCC and large bulker construction",
+      "link": "https://splash247.com/shandong-dadong-targets-vlcc-and-large-bulker-construction/",
+      "pubDate": "Wed, 02 Dec 2026 07:30:06 +0000",
+      "source": "Splash247",
+      "category": "Carbon",
+      "summary": "China&#8217;s Shandong province is moving to consolidate shipbuilding capacity at a new facility targeting some of the largest vessels in the commercial fleet. The provincial government&#8217;s industry department has put forward a capacity replacement plan for Shandong Dadong Sh",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 2,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Shandong-Dadong-Shipbuilding.jpg",
+      "en": {
+        "headline": "Shandong Dadong targets VLCC and large bulker construction",
+        "summary": "China&#8217;s Shandong province is moving to consolidate shipbuilding capacity at a new facility targeting some of the largest vessels in the commercial fleet. The provincial government&#8217;s industry department has put forward a capacity replacement plan for Shandong Dadong Sh",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Seaspan acquires Ontario Shipyards",
+      "link": "https://splash247.com/seaspan-acquires-ontario-shipyards/",
+      "pubDate": "Wed, 02 Dec 2026 07:00:16 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a deal that significantly expands its geographical footprint and strengthens Canada’s domestic shipbuilding and repair capabilities. The acquisition gives the Vancouver-based company control of three facilities in St. C",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 2,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2025/07/Seaspan-shipyard.jpg",
+      "en": {
+        "headline": "Seaspan acquires Ontario Shipyards",
+        "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a deal that significantly expands its geographical footprint and strengthens Canada’s domestic shipbuilding and repair capabilities. The acquisition gives the Vancouver-based company control of three facilities in St. C",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "SplashTech latest: Harnessing wind and data",
+      "link": "https://splash247.com/splashtech-latest-harnessing-wind-and-data/",
+      "pubDate": "Wed, 02 Dec 2026 06:25:46 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "The commercial case for wind propulsion, the growing reach of artificial intelligence into shipboard operations and the digitalisation of some of shipping’s most stubbornly analogue processes feature on SplashTech today. Japan’s Mitsui OSK Lines (MOL) is looking to mass-produce i",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
       "hoursAgo": 3,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2025/07/Yang-Ming-Boxship.jpg",
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/WindAssist.jpg",
       "en": {
-        "headline": "Yang Ming sets sights on 24,000 teu club",
-        "summary": "Taiwanese liner Yang Ming is making its first move into the 24,000 teu containership segment, approving plans for six LNG dual-fuel newbuildings that would add 144,000 teu to its fleet. The Taipei-listed carrier said its board had signed off on the programme on Monday, clearing t",
+        "headline": "SplashTech latest: Harnessing wind and data",
+        "summary": "The commercial case for wind propulsion, the growing reach of artificial intelligence into shipboard operations and the digitalisation of some of shipping’s most stubbornly analogue processes feature on SplashTech today. Japan’s Mitsui OSK Lines (MOL) is looking to mass-produce i",
         "source": "Splash247"
       }
     },
     {
-      "title": "Fuel availability is winning the fuel debate",
-      "link": "https://splash247.com/fuel-availability-is-winning-the-fuel-debate/",
-      "pubDate": "Tue, 01 Dec 2026 03:00:58 +0000",
+      "title": "Warren Buffett and the fortunes of global trade",
+      "link": "https://splash247.com/warren-buffett-and-the-fortunes-of-global-trade/",
+      "pubDate": "Wed, 02 Dec 2026 03:00:41 +0000",
       "source": "Splash247",
       "category": "Trade",
-      "summary": "The widening gap between LNG and methanol contracting suggests commercial practicality is increasingly shaping container shipping’s energy transition. Alex Byelyavtsev reports. Maersk is committing almost 484,000 teu of dual-fuel containerships for 2029 and 2030: 26 ships of 18,6",
+      "summary": "Warren Buffett, arguably the greatest investor of the past century, died yesterday aged 96, leaving behind a business empire with more exposure to maritime trade than many in shipping might appreciate. While the Oracle of Omaha largely eschewed direct investments in listed shipow",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/07/LNG-bunkering-Singapore-CMA-CGM-MPA.jpg",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Warren-Buffett.jpeg",
       "en": {
-        "headline": "Fuel availability is winning the fuel debate",
-        "summary": "The widening gap between LNG and methanol contracting suggests commercial practicality is increasingly shaping container shipping’s energy transition. Alex Byelyavtsev reports. Maersk is committing almost 484,000 teu of dual-fuel containerships for 2029 and 2030: 26 ships of 18,6",
+        "headline": "Warren Buffett and the fortunes of global trade",
+        "summary": "Warren Buffett, arguably the greatest investor of the past century, died yesterday aged 96, leaving behind a business empire with more exposure to maritime trade than many in shipping might appreciate. While the Oracle of Omaha largely eschewed direct investments in listed shipow",
         "source": "Splash247"
       }
     },
     {
-      "title": "Argentina gives go-ahead to world’s largest FLNG project",
-      "link": "https://splash247.com/argentina-gives-go-ahead-to-worlds-largest-flng-project/",
-      "pubDate": "Tue, 01 Dec 2026 02:40:00 +0000",
+      "title": "Transocean completes landmark $5.8bn Valaris deal",
+      "link": "https://splash247.com/transocean-completes-landmark-5-8bn-valaris-deal/",
+      "pubDate": "Wed, 02 Dec 2026 02:40:16 +0000",
       "source": "Splash247",
       "category": "Trade",
-      "summary": "Argentina is poised to become a major new source of demand for LNG shipping after state-owned energy company YPF, Italy’s Eni, and Abu Dhabi’s XRG announced a final investment decision yesterday on a $51bn development centred on two enormous floating liquefied natural gas (FLNG) ",
+      "summary": "Transocean has completed its takeover of rival offshore driller Valaris, creating a $16.5bn drilling heavyweight with a fleet of 68 rigs and a contract backlog of $12.7bn. The all-stock deal, valued at $5.8bn when announced in February, closed on Tuesday following shareholder app",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2017/05/Samsung-FLNG.jpg",
+      "hoursAgo": 7,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2021/10/Valaris-DS-9.jpg",
       "en": {
-        "headline": "Argentina gives go-ahead to world’s largest FLNG project",
-        "summary": "Argentina is poised to become a major new source of demand for LNG shipping after state-owned energy company YPF, Italy’s Eni, and Abu Dhabi’s XRG announced a final investment decision yesterday on a $51bn development centred on two enormous floating liquefied natural gas (FLNG) ",
+        "headline": "Transocean completes landmark $5.8bn Valaris deal",
+        "summary": "Transocean has completed its takeover of rival offshore driller Valaris, creating a $16.5bn drilling heavyweight with a fleet of 68 rigs and a contract backlog of $12.7bn. The all-stock deal, valued at $5.8bn when announced in February, closed on Tuesday following shareholder app",
         "source": "Splash247"
       }
     },
     {
-      "title": "Prima rules out Jadestone takeover amid escalating boardroom dispute",
-      "link": "https://splash247.com/prima-rules-out-jadestone-takeover-amid-escalating-boardroom-dispute/",
-      "pubDate": "Tue, 01 Dec 2026 02:30:00 +0000",
+      "title": "Harbour Energy books Well-Safe jackup for decom campaign",
+      "link": "https://splash247.com/harbour-energy-books-well-safe-jackup-for-decom-campaign/",
+      "pubDate": "Wed, 02 Dec 2026 02:30:00 +0000",
       "source": "Splash247",
       "category": "Trade",
-      "summary": "Indonesian oil and gas player Prima Energy has reiterated that it has no intention of launching a takeover bid for Asia-Pacific upstream operator Jadestone Energy as the dispute over board representation intensifies. Prima, Jadestone’s largest shareholder with a stake of just ove",
+      "summary": "Aberdeen-based decommissioning specialist Well-Safe Solutions has secured a rig contract with UK independent Harbour Energy for well abandonment work in the East Irish Sea. The deal will see the company deploy its harsh-environment jackup rig Well-Safe Protector at Harbour’s Cald",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/03/Stag-Jadestone.jpg",
+      "hoursAgo": 7,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2024/11/Well-Safe-Protector-in-North-Sea-.jpg",
       "en": {
-        "headline": "Prima rules out Jadestone takeover amid escalating boardroom dispute",
-        "summary": "Indonesian oil and gas player Prima Energy has reiterated that it has no intention of launching a takeover bid for Asia-Pacific upstream operator Jadestone Energy as the dispute over board representation intensifies. Prima, Jadestone’s largest shareholder with a stake of just ove",
+        "headline": "Harbour Energy books Well-Safe jackup for decom campaign",
+        "summary": "Aberdeen-based decommissioning specialist Well-Safe Solutions has secured a rig contract with UK independent Harbour Energy for well abandonment work in the East Irish Sea. The deal will see the company deploy its harsh-environment jackup rig Well-Safe Protector at Harbour’s Cald",
         "source": "Splash247"
       }
     },
     {
-      "title": "Isle of Man delays decision on Ørsted offshore wind project",
-      "link": "https://splash247.com/isle-of-man-delays-decision-on-orsted-offshore-wind-project/",
-      "pubDate": "Tue, 01 Dec 2026 02:20:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Danish offshore wind developer Ørsted faces a longer wait for a decision on its proposed 1.4GW Mooir Vannin offshore wind farm in the Irish Sea. The Isle of Man government has extended the period for considering the project’s marine infrastructure consent application from 30 to 9",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/08/Orsted-logo.jpg",
-      "en": {
-        "headline": "Isle of Man delays decision on Ørsted offshore wind project",
-        "summary": "Danish offshore wind developer Ørsted faces a longer wait for a decision on its proposed 1.4GW Mooir Vannin offshore wind farm in the Irish Sea. The Isle of Man government has extended the period for considering the project’s marine infrastructure consent application from 30 to 9",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Historic Great Lakes Freighter ‘Michipicoten’ Under Tow to Scrapyard After 2024 Hull Failure",
-      "link": "https://gcaptain.com/historic-great-lakes-freighter-michipicoten-under-tow-to-scrapyard-after-2024-hull-failure/",
-      "pubDate": "Mon, 30 Nov 2026 21:29:16 +0000",
+      "title": "U.S. Center for Maritime Innovation Launches New Projects on Maritime Nuclear Readiness and Port Efficiency",
+      "link": "https://gcaptain.com/u-s-center-for-maritime-innovation-launches-new-projects-on-maritime-nuclear-readiness-and-port-efficiency/",
+      "pubDate": "Tue, 01 Dec 2026 23:40:28 +0000",
       "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The historic Great Lakes freighter Michipicoten is making its final voyage, more than two years after a catastrophic hull failure nearly sent the ship to the bottom of Lake Superior....",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
+      "category": "Bunker",
+      "summary": "The U.S. Center for Maritime Innovation (USCMI) has launched four new projects, three examining the potential of nuclear energy for maritime applications and one studying how information sharing systems can...",
+      "tag": "Bunker",
+      "tagClass": "",
       "hoursAgo": 10,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/HYZYayZXAAE_wm6-800x600.jpeg",
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/USCMI-NR-Generic.jpg",
       "en": {
-        "headline": "Historic Great Lakes Freighter ‘Michipicoten’ Under Tow to Scrapyard After 2024 Hull Failure",
-        "summary": "The historic Great Lakes freighter Michipicoten is making its final voyage, more than two years after a catastrophic hull failure nearly sent the ship to the bottom of Lake Superior....",
+        "headline": "U.S. Center for Maritime Innovation Launches New Projects on Maritime Nuclear Readiness and Port Efficiency",
+        "summary": "The U.S. Center for Maritime Innovation (USCMI) has launched four new projects, three examining the potential of nuclear energy for maritime applications and one studying how information sharing systems can...",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Cheniere Greenlights Major Sabine Pass LNG Export Expansion",
-      "link": "https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion/",
-      "pubDate": "Mon, 30 Nov 2026 19:23:09 +0000",
+      "title": "Russian Diesel Tanker Turns Away From U.S. After Three-Week Standoff",
+      "link": "https://gcaptain.com/russian-diesel-tanker-turns-away-from-u-s-after-three-week-standoff/",
+      "pubDate": "Tue, 01 Dec 2026 22:07:05 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "Cheniere Energy announced Monday that it has reached a positive final investment decision (FID) on the first phase of its Sabine Pass LNG expansion project in Louisiana, marking another major...",
+      "summary": "The Agioi Fanendes tanker carrying Russian diesel has moved away after drifting off the US coast since November 9, although its new destination remains unclear, LSEG shipping data showed on Tuesday.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 11,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/01/shutterstock_49551571.jpg",
+      "en": {
+        "headline": "Russian Diesel Tanker Turns Away From U.S. After Three-Week Standoff",
+        "summary": "The Agioi Fanendes tanker carrying Russian diesel has moved away after drifting off the US coast since November 9, although its new destination remains unclear, LSEG shipping data showed on Tuesday.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Transocean Closes Valaris Acquisition, Creating $16.5 Billion Offshore Drilling Giant",
+      "link": "https://gcaptain.com/transocean-closes-valaris-acquisition-creating-16-5-billion-offshore-drilling-giant/",
+      "pubDate": "Tue, 01 Dec 2026 21:54:52 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Transocean has completed its acquisition of rival offshore drilling contractor Valaris, creating a combined company with an enterprise value of approximately $16.5 billion and a global fleet of 68 offshore...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 11,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/10/shutterstock_1129684607.jpg",
+      "en": {
+        "headline": "Transocean Closes Valaris Acquisition, Creating $16.5 Billion Offshore Drilling Giant",
+        "summary": "Transocean has completed its acquisition of rival offshore drilling contractor Valaris, creating a combined company with an enterprise value of approximately $16.5 billion and a global fleet of 68 offshore...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "EU Takes Russian Shadow Fleet Crackdown to Indian Ocean With First Tanker Boarding",
+      "link": "https://gcaptain.com/eu-takes-russian-shadow-fleet-crackdown-to-indian-ocean-with-first-tanker-boarding/",
+      "pubDate": "Tue, 01 Dec 2026 21:11:08 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The European Union has expanded its crackdown on Russia’s shadow fleet into the Indian Ocean, with naval forces assigned to Operation ATALANTA conducting their first-ever boarding of a suspected shadow...",
       "tag": "Trade",
       "tagClass": "tag-trade",
       "hoursAgo": 12,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2017/03/DJI_0023_LUCiD.jpg",
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HYeZzc1WgAAoehl.jpeg",
       "en": {
-        "headline": "Cheniere Greenlights Major Sabine Pass LNG Export Expansion",
-        "summary": "Cheniere Energy announced Monday that it has reached a positive final investment decision (FID) on the first phase of its Sabine Pass LNG expansion project in Louisiana, marking another major...",
+        "headline": "EU Takes Russian Shadow Fleet Crackdown to Indian Ocean With First Tanker Boarding",
+        "summary": "The European Union has expanded its crackdown on Russia’s shadow fleet into the Indian Ocean, with naval forces assigned to Operation ATALANTA conducting their first-ever boarding of a suspected shadow...",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Trans Mountain to Ship Fully Loaded Tankers by Summer",
-      "link": "https://gcaptain.com/trans-mountain-to-ship-fully-loaded-tankers-by-summer/",
-      "pubDate": "Mon, 30 Nov 2026 19:09:13 +0000",
+      "title": "IMO Carbon-Pricing Deal Appears Headed for Another Delay",
+      "link": "https://gcaptain.com/imo-carbon-pricing-deal-appears-headed-for-another-delay/",
+      "pubDate": "Tue, 01 Dec 2026 19:12:32 +0000",
       "source": "gCaptain",
       "category": "Carbon",
-      "summary": "Oil tankers off of Canada’s west coast will be able to carry 50% more crude by the end of next summer, according to Trans Mountain Corp.’s chief executive officer, increasing volumes available for sale to Asian markets.",
+      "summary": "Hopes for a breakthrough in the International Maritime Organization’s long-running negotiations over global shipping emissions appear to be fading, with governments still divided over carbon pricing and parts of the...",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 13,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/05/2024-05-01T100050Z_2057917636_RC2IE7A6CFKO_RTRMADP_3_CANADA-TRANS-MOUNTAIN-STARTUP.jpg",
+      "hoursAgo": 14,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/MEPC85-opening-remarks-800x600.jpg",
       "en": {
-        "headline": "Trans Mountain to Ship Fully Loaded Tankers by Summer",
-        "summary": "Oil tankers off of Canada’s west coast will be able to carry 50% more crude by the end of next summer, according to Trans Mountain Corp.’s chief executive officer, increasing volumes available for sale to Asian markets.",
+        "headline": "IMO Carbon-Pricing Deal Appears Headed for Another Delay",
+        "summary": "Hopes for a breakthrough in the International Maritime Organization’s long-running negotiations over global shipping emissions appear to be fading, with governments still divided over carbon pricing and parts of the...",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Pirates Abandon Containership in Gulf of Aden, All Crew Safe",
-      "link": "https://gcaptain.com/pirates-abandon-containership-in-gulf-of-aden-all-crew-safe/",
-      "pubDate": "Mon, 30 Nov 2026 18:25:51 +0000",
+      "title": "UK P&#038;I Club and TT Club Merger Clears Final Regulatory Hurdle",
+      "link": "https://gcaptain.com/uk-pi-club-and-tt-club-merger-clears-final-regulatory-hurdle/",
+      "pubDate": "Tue, 01 Dec 2026 18:59:03 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "The crew of a containership has regained control of their vessel after six armed pirates boarded and briefly hijacked the ship in the Gulf of Aden over the weekend, underscoring...",
+      "summary": "The UK P&#38;I Club and TT Club have secured all necessary regulatory approvals for their planned merger, clearing the way for the creation of a new insurance group spanning the...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 13,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/HYYUA_aWwAE_43t-800x400.jpeg",
+      "hoursAgo": 14,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2021/11/shutterstock_1273165201.jpg",
       "en": {
-        "headline": "Pirates Abandon Containership in Gulf of Aden, All Crew Safe",
-        "summary": "The crew of a containership has regained control of their vessel after six armed pirates boarded and briefly hijacked the ship in the Gulf of Aden over the weekend, underscoring...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Shipping Coalition Calls for Alternative Global Climate Framework as IMO Talks Open",
-      "link": "https://gcaptain.com/shipping-coalition-calls-for-alternative-global-climate-framework-as-imo-talks-open/",
-      "pubDate": "Mon, 30 Nov 2026 16:57:37 +0000",
-      "source": "gCaptain",
-      "category": "Carbon",
-      "summary": "A coalition of 107 shipping organizations is urging governments to break the deadlock over international shipping’s decarbonization rules, calling for a pragmatic alternative global framework as the International Maritime Organization...",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 15,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2021/11/shutterstock_1443851123.jpg",
-      "en": {
-        "headline": "Shipping Coalition Calls for Alternative Global Climate Framework as IMO Talks Open",
-        "summary": "A coalition of 107 shipping organizations is urging governments to break the deadlock over international shipping’s decarbonization rules, calling for a pragmatic alternative global framework as the International Maritime Organization...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz",
-      "link": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz/",
-      "pubDate": "Mon, 30 Nov 2026 16:42:32 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "U.S. forces destroyed an Iranian unmanned surface vessel attempting to lay naval mines in the Strait of Hormuz on Sunday, offering fresh evidence that Tehran continues to actively seek to...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 15,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/US-Destroys-Iranian-mine-laying-drone.jpg",
-      "en": {
-        "headline": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz",
-        "summary": "U.S. forces destroyed an Iranian unmanned surface vessel attempting to lay naval mines in the Strait of Hormuz on Sunday, offering fresh evidence that Tehran continues to actively seek to...",
+        "headline": "UK P&#038;I Club and TT Club Merger Clears Final Regulatory Hurdle",
+        "summary": "The UK P&#38;I Club and TT Club have secured all necessary regulatory approvals for their planned merger, clearing the way for the creation of a new insurance group spanning the...",
         "source": "gCaptain"
       }
     }
