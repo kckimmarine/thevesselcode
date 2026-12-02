@@ -391,6 +391,22 @@ check(
         && underwaterPage.includes('name="twitter:title"'),
 );
 check(
+    'underwater hero photo gallery and assets',
+    underwaterPage.includes("url('/assets/images/underwater/uwild-survey.jpg')")
+        && underwaterPage.includes('linear-gradient(135deg, rgba(7, 19, 38, 0.86) 0%, rgba(12, 45, 72, 0.76) 100%)')
+        && underwaterPage.includes('UWILD Class Survey &amp; CCTV Inspection')
+        && underwaterPage.includes('Underwater Hull Biofouling Cleaning')
+        && underwaterPage.includes('Propeller Polishing &amp; Stern Gear Care')
+        && underwaterPage.includes('src="/assets/images/underwater/uwild-survey.jpg"')
+        && underwaterPage.includes('src="/assets/images/underwater/hull-cleaning.jpg.webp"')
+        && underwaterPage.includes('src="/assets/images/underwater/propeller-check.png"')
+        && existsSync(join(root, 'public', 'assets', 'images', 'underwater', 'uwild-survey.jpg'))
+        && existsSync(join(root, 'public', 'assets', 'images', 'underwater', 'hull-cleaning.jpg.webp'))
+        && existsSync(join(root, 'public', 'assets', 'images', 'underwater', 'propeller-check.png'))
+        && readFileSync(join(root, 'css', 'marketing-readability.css'), 'utf8').includes('grid-template-columns: repeat(3, minmax(0, 1fr))')
+        && readFileSync(join(root, 'css', 'marketing-readability.css'), 'utf8').includes('aspect-ratio: 16 / 9'),
+);
+check(
     'underwater page technical and port tables',
     underwaterPage.includes('Underwater Technical Scope &amp; Class Compliance')
         && underwaterPage.includes('IACS class attendance coordination')
