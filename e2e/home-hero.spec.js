@@ -24,6 +24,9 @@ for (const width of [390, 768, 1280]) {
         await expect(stage.locator('a')).toHaveCount(0);
         await expect(page.locator('#homeHeroSearchForm')).toHaveCount(1);
         await expect(stage.locator('.home-hero-description')).toHaveCount(0);
+        await expect(page.locator('.home-hero-intelligence-panel, .home-featured-suite-wrap, .home-convert-section, .home-impa-strip-section, #mktIntelHub')).toHaveCount(0);
+        await expect(page.locator('#marketing-footer')).toBeVisible();
+        await expect(page.locator('#homeHeroSearchMount')).toBeEmpty();
 
         for (const lang of ['en', 'ko', 'en']) {
             await page.locator(`.mkt-lang-btn[data-lang="${lang}"]`).click();
@@ -49,7 +52,7 @@ for (const width of [390, 768, 1280]) {
     });
 }
 
-test('hero search displays results in the intelligence panel', async ({ page }) => {
+test('hero search displays results below the hero', async ({ page }) => {
     await page.route('**/api/search?**', (route) => route.fulfill({
         contentType: 'application/json',
         body: JSON.stringify({ items: [], fallback: true }),

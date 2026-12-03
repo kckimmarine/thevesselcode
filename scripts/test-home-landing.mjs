@@ -63,23 +63,19 @@ check('home has no removed-section anchor or helper', !home.includes('#core-capa
 check('hero headline i18n key', home.includes('data-i18n="home.headline"'));
 check('marketing i18n persistence key', readFileSync(join(ROOT, 'js/marketing-i18n.js'), 'utf8').includes("STORAGE_KEY = 'tvc-mkt-lang'"));
 check('hero search form', home.includes('id="homeHeroSearchForm"') && home.includes('homeHeroSearchInput'));
-check('unified search copy', home.includes('home.search.subtitle') && home.includes('Maritime Intelligence'));
-check('hero utility badges', home.includes('home-utility-badge') && home.includes('/toolkit?tool=bunker') && home.includes('tool=compliance'));
-check('hero brain chip', home.includes('data-home-route="brain"'));
+check('home search results mount', home.includes('id="homeHeroSearchMount"'));
 check('unified search script', home.includes('home-hero-search.js'));
 check(
-    'home impa card strip',
-    home.includes('high-intent-impa-grid') && home.includes('href="/store/812101"'),
+    'home removes below-hero content',
+    !home.includes('home-hero-intelligence-panel')
+        && !home.includes('home-featured-suite-wrap')
+        && !home.includes('home-convert-section')
+        && !home.includes('high-intent-impa-grid')
+        && !home.includes('id="mktIntelHub"'),
 );
 check('topbar launch pill i18n', shell.includes('nav.launchPill') && shell.includes('Launch App'));
 check('hero search-first layout', home.includes('hero-search-first') && !home.includes('hero-realistic-canvas'));
 check('hero ocean chevron layout', home.includes('hero-ocean-chevron') && home.includes('home-ocean-hero-horizon.webp'));
-check(
-    'home featured suite section',
-    home.includes('home-featured-suite-wrap') && home.includes('TVC_TotalServiceBar.buildHomeFeaturedSuiteHtml'),
-);
-check('home featured carousel script', home.includes('homeFeaturedCarousel.js'));
-check('featured carousel markup', existsSync(join(ROOT, 'js/ui/homeFeaturedCarousel.js')));
 check(
     'hero ocean image asset exists',
     existsSync(join(ROOT, 'public/assets/images/home-ocean-hero-horizon.webp')),
