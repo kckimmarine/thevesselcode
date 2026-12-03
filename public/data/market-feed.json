@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T13:39:09.489Z",
-    "benchmarkAsOf": "2026-12-01",
+    "generatedAt": "2026-12-03T02:00:26.642Z",
+    "benchmarkAsOf": "2026-12-02",
     "fetchStatus": "partial",
     "rssErrors": [
       "Maritime Executive: HTTP 404"
@@ -14,8 +14,8 @@
       "bunker": "OilPriceAPI · market_reporting",
       "indices": "cached (set OILPRICE_API_KEY for live indices)"
     },
-    "updatedLabelEn": "Market as of 2026-12-01",
-    "updatedLabelKo": "2026-12-01 기준 시장가"
+    "updatedLabelEn": "Market as of 2026-12-02",
+    "updatedLabelKo": "2026-12-02 기준 시장가"
   },
   "bunker": {
     "hubs": [
@@ -145,9 +145,9 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 800,
-        "deltaPct": 0,
-        "asOf": "2026-12-01T00:00:00.000Z",
+        "priceUsdMt": 850,
+        "deltaPct": 6.25,
+        "asOf": "2026-12-02T00:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
       },
@@ -157,9 +157,9 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 690,
-        "deltaPct": 0,
-        "asOf": "2026-12-01T00:00:00.000Z",
+        "priceUsdMt": 680,
+        "deltaPct": -1.45,
+        "asOf": "2026-12-02T00:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI"
       },
@@ -234,6 +234,227 @@
   },
   "news": [
     {
+      "title": "LNG Carrier Struck by Projectile in Strait of Hormuz",
+      "link": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/",
+      "pubDate": "Wed, 02 Dec 2026 21:15:21 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "A liquefied natural gas carrier has been struck by an unidentified projectile while exiting the Strait of Hormuz, marking the second reported attack on a tanker transiting the strategic waterway...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/08/2026-07-31T061146Z_355163413_RC2ROMAOX291_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x522.jpg",
+      "en": {
+        "headline": "LNG Carrier Struck by Projectile in Strait of Hormuz",
+        "summary": "A liquefied natural gas carrier has been struck by an unidentified projectile while exiting the Strait of Hormuz, marking the second reported attack on a tanker transiting the strategic waterway...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "EU Releases Stateless Shadow Fleet Tanker Following Landmark Indian Ocean Boarding",
+      "link": "https://gcaptain.com/eu-releases-stateless-shadow-fleet-tanker-following-landmark-indian-ocean-boarding/",
+      "pubDate": "Wed, 02 Dec 2026 18:16:47 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "European Union naval forces have released a sanctioned oil tanker after confirming it was operating without nationality during a landmark boarding in the Arabian Sea, offering new insight into how...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HYeZzc1WgAAoehl.jpeg",
+      "en": {
+        "headline": "EU Releases Stateless Shadow Fleet Tanker Following Landmark Indian Ocean Boarding",
+        "summary": "European Union naval forces have released a sanctioned oil tanker after confirming it was operating without nationality during a landmark boarding in the Arabian Sea, offering new insight into how...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "IMO Identifies Nearly 600 Ships Flying False Flags as Maritime Fraud Expands",
+      "link": "https://gcaptain.com/imo-identifies-nearly-600-ships-flying-false-flags-as-maritime-fraud-expands/",
+      "pubDate": "Wed, 02 Dec 2026 18:10:49 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The International Maritime Organization (IMO) has identified 587 vessels flying false flags, highlighting the growing scale of fraudulent ship registration as Western governments step up efforts to disrupt Russia&#8217;s shadow...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HYeZzIIWQAAHD3u.jpeg",
+      "en": {
+        "headline": "IMO Identifies Nearly 600 Ships Flying False Flags as Maritime Fraud Expands",
+        "summary": "The International Maritime Organization (IMO) has identified 587 vessels flying false flags, highlighting the growing scale of fraudulent ship registration as Western governments step up efforts to disrupt Russia&#8217;s shadow...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Onboard Carbon Capture Works at Sea, but Economics Remain a Hurdle",
+      "link": "https://gcaptain.com/onboard-carbon-capture-works-at-sea-but-economics-remain-a-hurdle/",
+      "pubDate": "Wed, 02 Dec 2026 17:59:22 +0000",
+      "source": "gCaptain",
+      "category": "Carbon",
+      "summary": "Onboard carbon capture technology has proven effective on ships operating in commercial service, but high energy requirements, limited shoreside infrastructure and regulatory uncertainty continue to stand in the way of...",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/Shipboard-carbon-caption-800x592.jpeg",
+      "en": {
+        "headline": "Onboard Carbon Capture Works at Sea, but Economics Remain a Hurdle",
+        "summary": "Onboard carbon capture technology has proven effective on ships operating in commercial service, but high energy requirements, limited shoreside infrastructure and regulatory uncertainty continue to stand in the way of...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Lloyd’s Register Advisory Assessment Finds Propspeed Propeller Coating Reduced Performance Degradation and Fuel Consumption",
+      "link": "https://gcaptain.com/lloyds-register-advisory-assessment-finds-propspeed-propeller-coating-reduced-performance-degradation-and-fuel-consumption/",
+      "pubDate": "Wed, 02 Dec 2026 17:54:10 +0000",
+      "source": "gCaptain",
+      "category": "Bunker",
+      "summary": "Six-Month, Side-by-Side Comparison Aboard Jumbo’s M/V Fairmaster Records 1.8 Percentage Point Performance-Retention Benefit in Relative Main-Engine Fuel Consumption Propspeed, a global specialist in foul-release coating systems for propellers, announced today...",
+      "tag": "Bunker",
+      "tagClass": "",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/Jumbo-M_V-Fairmaster-800x533.jpeg",
+      "en": {
+        "headline": "Lloyd’s Register Advisory Assessment Finds Propspeed Propeller Coating Reduced Performance Degradation and Fuel Consumption",
+        "summary": "Six-Month, Side-by-Side Comparison Aboard Jumbo’s M/V Fairmaster Records 1.8 Percentage Point Performance-Retention Benefit in Relative Main-Engine Fuel Consumption Propspeed, a global specialist in foul-release coating systems for propellers, announced today...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Trump’s Russian Diesel Deal Falters as Tanker Sails Away From U.S.",
+      "link": "https://gcaptain.com/trumps-russian-diesel-deal-falters-as-tanker-sails-away-from-u-s/",
+      "pubDate": "Wed, 02 Dec 2026 17:49:58 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "By Will Kubzansky, Shariq Khan and Jack Wittels (Bloomberg) &#8212; A tanker loaded with Russian diesel accelerated away from the patch of international waters east of New York where it was...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/09/shutterstock_2507213927-800x450.jpg",
+      "en": {
+        "headline": "Trump’s Russian Diesel Deal Falters as Tanker Sails Away From U.S.",
+        "summary": "By Will Kubzansky, Shariq Khan and Jack Wittels (Bloomberg) &#8212; A tanker loaded with Russian diesel accelerated away from the patch of international waters east of New York where it was...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Seaspan Acquires Ontario Shipyards in Major Expansion of Canadian Shipbuilding Capacity",
+      "link": "https://gcaptain.com/seaspan-acquires-ontario-shipyards-in-major-expansion-of-canadian-shipbuilding-capacity/",
+      "pubDate": "Wed, 02 Dec 2026 17:45:57 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a landmark deal that significantly expands its national footprint and positions the company to capitalize on growing Canadian defense and maritime infrastructure...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/Ontario-shipyards-800x600.jpg",
+      "en": {
+        "headline": "Seaspan Acquires Ontario Shipyards in Major Expansion of Canadian Shipbuilding Capacity",
+        "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a landmark deal that significantly expands its national footprint and positions the company to capitalize on growing Canadian defense and maritime infrastructure...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "ABS Rolls Out Classification Requirements for Unmanned Surface Vessels",
+      "link": "https://gcaptain.com/abs-rolls-out-classification-requirements-for-unmanned-surface-vessels/",
+      "pubDate": "Wed, 02 Dec 2026 17:37:28 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The American Bureau of Shipping (ABS) has published dedicated requirements for unmanned surface vessels (USVs), establishing a new framework for the classification and certification of commercial and government vessels designed...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/05/Task-Force-59-800x533.jpg",
+      "en": {
+        "headline": "ABS Rolls Out Classification Requirements for Unmanned Surface Vessels",
+        "summary": "The American Bureau of Shipping (ABS) has published dedicated requirements for unmanned surface vessels (USVs), establishing a new framework for the classification and certification of commercial and government vessels designed...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Western Allies to Weigh More Ship Boardings to Disrupt Russia&#8217;s Shadow Fleet",
+      "link": "https://gcaptain.com/western-allies-to-weigh-more-ship-boardings-to-disrupt-russias-shadow-fleet/",
+      "pubDate": "Wed, 02 Dec 2026 17:33:07 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Western allies will consider stepping up boarding operations and inspections at sea to disrupt Russia's \"shadow fleet\" of oil tankers, according to a note prepared for a ministerial meeting on Friday, a move that could increase tensions with Moscow.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HYeZzc1WgAAoehl.jpeg",
+      "en": {
+        "headline": "Western Allies to Weigh More Ship Boardings to Disrupt Russia&#8217;s Shadow Fleet",
+        "summary": "Western allies will consider stepping up boarding operations and inspections at sea to disrupt Russia's \"shadow fleet\" of oil tankers, according to a note prepared for a ministerial meeting on Friday, a move that could increase tensions with Moscow.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Russian Shadow Fleet Tanker Strikes Bridge, Temporarily Shutting Dardanelles to Shipping",
+      "link": "https://gcaptain.com/russian-shadow-fleet-tanker-strikes-bridge-temporarily-shutting-dardanelles-to-shipping/",
+      "pubDate": "Wed, 02 Dec 2026 17:31:43 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "A sanctioned Russian oil tanker struck a pier of Turkey’s 1915 Çanakkale Bridge before running aground on Tuesday, temporarily shutting the Dardanelles to shipping. The 274-meter, Russian-flagged Senator was sailing...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HYeuOSYWgAEbFSg.jpeg",
+      "en": {
+        "headline": "Russian Shadow Fleet Tanker Strikes Bridge, Temporarily Shutting Dardanelles to Shipping",
+        "summary": "A sanctioned Russian oil tanker struck a pier of Turkey’s 1915 Çanakkale Bridge before running aground on Tuesday, temporarily shutting the Dardanelles to shipping. The 274-meter, Russian-flagged Senator was sailing...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Tsakos deepens shuttle tanker play with fresh order",
+      "link": "https://splash247.com/tsakos-deepens-shuttle-tanker-play-with-fresh-order/",
+      "pubDate": "Wed, 02 Dec 2026 17:04:49 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Greek tanker owner Tsakos Energy Navigation (TEN) is expanding its presence in the offshore loading market with another shuttle tanker newbuilding in South Korea, backed by long-term employment. The New York-listed company has confirmed an order for a DP2 suezmax unit for deliver",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 8,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2025/03/Tsakos-shuttle-tanker-Porto.jpg",
+      "en": {
+        "headline": "Tsakos deepens shuttle tanker play with fresh order",
+        "summary": "Greek tanker owner Tsakos Energy Navigation (TEN) is expanding its presence in the offshore loading market with another shuttle tanker newbuilding in South Korea, backed by long-term employment. The New York-listed company has confirmed an order for a DP2 suezmax unit for deliver",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Botas bolsters LNG shipping capacity with Mercuria deal",
+      "link": "https://splash247.com/botas-bolsters-lng-shipping-capacity-with-mercuria-deal/",
+      "pubDate": "Wed, 02 Dec 2026 17:03:32 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Turkey’s state-owned energy company Botas has struck a three-year LNG carrier charter deal with Swiss commodities trading giant Mercuria as it continues to build out its gas shipping business. The deal was signed at the World LNG Summit in Istanbul, Turkey’s Ministry of Energy an",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/10/Botas-LNG.jpg",
+      "en": {
+        "headline": "Botas bolsters LNG shipping capacity with Mercuria deal",
+        "summary": "Turkey’s state-owned energy company Botas has struck a three-year LNG carrier charter deal with Swiss commodities trading giant Mercuria as it continues to build out its gas shipping business. The deal was signed at the World LNG Summit in Istanbul, Turkey’s Ministry of Energy an",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Malaysian liner MTT books four more newbuilds in China",
+      "link": "https://splash247.com/malaysian-liner-mtt-books-four-more-newbuilds-in-china/",
+      "pubDate": "Wed, 02 Dec 2026 16:25:11 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Malaysian liner operator MTT Shipping and Logistics has stepped up its fleet expansion programme with contracts for four feeder containerships in China, taking its newbuilding tally to 16 vessels. The Bursa Malaysia-listed company has selected Linhai Huipu Shipbuilding to build t",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 9,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/06/MTT-Shipping.jpg",
+      "en": {
+        "headline": "Malaysian liner MTT books four more newbuilds in China",
+        "summary": "Malaysian liner operator MTT Shipping and Logistics has stepped up its fleet expansion programme with contracts for four feeder containerships in China, taking its newbuilding tally to 16 vessels. The Bursa Malaysia-listed company has selected Linhai Huipu Shipbuilding to build t",
+        "source": "Splash247"
+      }
+    },
+    {
       "title": "Norwegian offshore supply base workers end two-week dispute",
       "link": "https://splash247.com/norwegian-offshore-supply-base-workers-end-two-week-dispute/",
       "pubDate": "Wed, 02 Dec 2026 13:00:00 +0000",
@@ -242,7 +463,7 @@
       "summary": "Workers at Norwegian offshore logistics hub Coast Center Base (CCB) in Ågotnes have reached a wage agreement with management, ending a work-to-rule slowdown that disrupted operations for more than two weeks. Trade union Styrke said its local branch secured a new wage settlement a",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 1,
+      "hoursAgo": 13,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Offshore-base-CCB-Agotnes.jpg",
       "en": {
         "headline": "Norwegian offshore supply base workers end two-week dispute",
@@ -259,7 +480,7 @@
       "summary": "Italian offshore survey specialist Next Geosolutions has secured a contract worth approximately €50m ($54.3m) for a major subsea electricity interconnection project in the Eastern Mediterranean. The contract, awarded by an unnamed international power infrastructure operator, cove",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 1,
+      "hoursAgo": 14,
       "imageUrl": "https://splash247.com/wp-content/uploads/2025/07/ng-worker-nextgeo.jpg",
       "en": {
         "headline": "NextGeo bags $54m offshore survey deal in Mediterranean",
@@ -276,232 +497,11 @@
       "summary": "The European Union is on course to spend an estimated €10.3 billion on liquefied natural gas from Russia’s Yamal project in 2026 through November, marking another year of heavy purchases just weeks before the bloc’s long-awaited import ban takes effect.",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 1,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/putin-yamal-commissioning.jpg",
+      "hoursAgo": 14,
+      "imageUrl": "https://images.unsplash.com/photo-1494412574643-7cec40c5a2bf?auto=format&fit=crop&w=800&q=80",
       "en": {
         "headline": "EU Payments for Russian LNG Near €50 Billion as Import Ban Approaches",
         "summary": "The European Union is on course to spend an estimated €10.3 billion on liquefied natural gas from Russia’s Yamal project in 2026 through November, marking another year of heavy purchases just weeks before the bloc’s long-awaited import ban takes effect.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Norway looks to expand walk-to-work operations on offshore platforms",
-      "link": "https://splash247.com/norway-looks-to-expand-walk-to-work-operations-on-offshore-platforms/",
-      "pubDate": "Wed, 02 Dec 2026 11:00:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Norway is looking to expand the use of walk-to-work vessels on its continental shelf, a move that could open a significant new market for offshore support vessel owners. The country’s authorities are looking to use walk-to-work solutions at permanently manned offshore oil and gas",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 2,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2021/05/Equinor.jpg",
-      "en": {
-        "headline": "Norway looks to expand walk-to-work operations on offshore platforms",
-        "summary": "Norway is looking to expand the use of walk-to-work vessels on its continental shelf, a move that could open a significant new market for offshore support vessel owners. The country’s authorities are looking to use walk-to-work solutions at permanently manned offshore oil and gas",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Australian watchdog approves Saipem–Subsea 7 megamerger",
-      "link": "https://splash247.com/australian-watchdog-approves-saipem-subsea-7-megamerger/",
-      "pubDate": "Wed, 02 Dec 2026 10:00:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Australia’s competition regulator has approved the proposed merger between Italian offshore engineering giant Saipem and offshore engineering and construction contractor Subsea 7 following an in-depth investigation. The Australian Competition and Consumer Commission (ACCC) launch",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 3,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2025/03/Saipem-two-workers.jpg",
-      "en": {
-        "headline": "Australian watchdog approves Saipem–Subsea 7 megamerger",
-        "summary": "Australia’s competition regulator has approved the proposed merger between Italian offshore engineering giant Saipem and offshore engineering and construction contractor Subsea 7 following an in-depth investigation. The Australian Competition and Consumer Commission (ACCC) launch",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Sanctioned LNG Carrier Calls at Norway, Raising Questions Over Norwegian Support for Russian Gas Operations",
-      "link": "https://gcaptain.com/sanctioned-lng-carrier-calls-at-norway-raising-questions-over-norwegian-support-for-russian-gas-operations/",
-      "pubDate": "Wed, 02 Dec 2026 09:43:09 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The sanctioned LNG carrier Melicertes, formerly known as North Moon, received assistance from Norwegian port authorities for a crew exchange off the Arctic port of Vardø on Tuesday, raising fresh questions about Norway's continued provision of maritime services to vessels support",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 3,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/04/North-Air-LNGC.png",
-      "en": {
-        "headline": "Sanctioned LNG Carrier Calls at Norway, Raising Questions Over Norwegian Support for Russian Gas Operations",
-        "summary": "The sanctioned LNG carrier Melicertes, formerly known as North Moon, received assistance from Norwegian port authorities for a crew exchange off the Arctic port of Vardø on Tuesday, raising fresh questions about Norway's continued provision of maritime services to vessels support",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Iran War to Create Lasting Risk Premium for LNG Flow, Vitol Says",
-      "link": "https://gcaptain.com/iran-war-to-create-lasting-risk-premium-for-lng-flow-vitol-says/",
-      "pubDate": "Wed, 02 Dec 2026 09:31:00 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Liquefied natural gas buyers will likely face a lasting supply risk premium on prices, potentially reshaping future contracts as the war in the Middle East continues to disrupt global flows of the fuel, according to Vitol Group.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 4,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/07/2026-07-08T024954Z_1108293134_RC21RI8U7725_RTRMADP_3_IRAN-CRISIS-MISSILES-HORMUZ-800x532.jpg",
-      "en": {
-        "headline": "Iran War to Create Lasting Risk Premium for LNG Flow, Vitol Says",
-        "summary": "Liquefied natural gas buyers will likely face a lasting supply risk premium on prices, potentially reshaping future contracts as the war in the Middle East continues to disrupt global flows of the fuel, according to Vitol Group.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Iran Says Tanker Catches Fire After Hitting Sea Mine in Strait of Hormuz",
-      "link": "https://gcaptain.com/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/",
-      "pubDate": "Wed, 02 Dec 2026 09:30:00 +0000",
-      "source": "gCaptain",
-      "category": "Bunker",
-      "summary": "A tanker caught fire early on Wednesday after striking a sea mine in the eastern Strait of Hormuz, having entered a prohibited area with its identification and navigation systems switched off, Iran's navy said, according to state media.",
-      "tag": "Bunker",
-      "tagClass": "",
-      "hoursAgo": 4,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x467.jpg",
-      "en": {
-        "headline": "Iran Says Tanker Catches Fire After Hitting Sea Mine in Strait of Hormuz",
-        "summary": "A tanker caught fire early on Wednesday after striking a sea mine in the eastern Strait of Hormuz, having entered a prohibited area with its identification and navigation systems switched off, Iran's navy said, according to state media.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Europe opens new front in shadow fleet crackdown",
-      "link": "https://splash247.com/europe-opens-new-front-in-shadow-fleet-crackdown/",
-      "pubDate": "Wed, 02 Dec 2026 08:40:47 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "The European Union has extended its maritime campaign against Russia’s shadow fleet into the Arabian Sea, while fresh figures show Ukrainian attacks have reduced Russian oil refining activity to levels last seen in the 1990s. The EU’s Operation Atalanta, originally established to",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 4,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/01/FranceTanker.jpeg",
-      "en": {
-        "headline": "Europe opens new front in shadow fleet crackdown",
-        "summary": "The European Union has extended its maritime campaign against Russia’s shadow fleet into the Arabian Sea, while fresh figures show Ukrainian attacks have reduced Russian oil refining activity to levels last seen in the 1990s. The EU’s Operation Atalanta, originally established to",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Norway calls for IMO action over growing zombie fleet",
-      "link": "https://splash247.com/norway-calls-for-imo-action-over-growing-zombie-fleet/",
-      "pubDate": "Wed, 02 Dec 2026 08:30:08 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Ships that have long since been consigned to the scrapyard are making an unlikely comeback, with the Norwegian Shipowners’ Association calling for international action to combat the growing phenomenon of zombie ships. An investigation by Norwegian public broadcaster NRK has uncov",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Bow-Clipper.jpeg",
-      "en": {
-        "headline": "Norway calls for IMO action over growing zombie fleet",
-        "summary": "Ships that have long since been consigned to the scrapyard are making an unlikely comeback, with the Norwegian Shipowners’ Association calling for international action to combat the growing phenomenon of zombie ships. An investigation by Norwegian public broadcaster NRK has uncov",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Panama’s calm before the drought",
-      "link": "https://splash247.com/panamas-calm-before-the-drought/",
-      "pubDate": "Wed, 02 Dec 2026 08:00:51 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "The canal is easing transit restrictions just as El Niño gathers strength, offering shipowners a potentially short-lived window of relief. Gabriel Fuentes, Erik Kolstad and Lea Svendsen crunch the numbers.  Why is the Panama Canal relaxing restrictions in the middle of a strength",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/11/Panama-Canal-tanker.jpg",
-      "en": {
-        "headline": "Panama’s calm before the drought",
-        "summary": "The canal is easing transit restrictions just as El Niño gathers strength, offering shipowners a potentially short-lived window of relief. Gabriel Fuentes, Erik Kolstad and Lea Svendsen crunch the numbers.  Why is the Panama Canal relaxing restrictions in the middle of a strength",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Vale forecasts 3% drop in seaborne iron ore demand by 2030",
-      "link": "https://splash247.com/vale-forecasts-3-drop-in-seaborne-iron-ore-demand-by-2030/",
-      "pubDate": "Wed, 02 Dec 2026 07:45:00 +0000",
-      "source": "Splash247",
-      "category": "Carbon",
-      "summary": "Brazilian mining giant Vale expects global seaborne iron ore demand to shrink by nearly 3% by 2030, with weakening Chinese appetite for the steelmaking ingredient outweighing growth across emerging markets. Presenting its outlook at its annual investor event in New York on Tuesda",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2019/07/Bocimar-capesize-Mineral-Noble-e1752060008103.jpg",
-      "en": {
-        "headline": "Vale forecasts 3% drop in seaborne iron ore demand by 2030",
-        "summary": "Brazilian mining giant Vale expects global seaborne iron ore demand to shrink by nearly 3% by 2030, with weakening Chinese appetite for the steelmaking ingredient outweighing growth across emerging markets. Presenting its outlook at its annual investor event in New York on Tuesda",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Shandong Dadong targets VLCC and large bulker construction",
-      "link": "https://splash247.com/shandong-dadong-targets-vlcc-and-large-bulker-construction/",
-      "pubDate": "Wed, 02 Dec 2026 07:30:06 +0000",
-      "source": "Splash247",
-      "category": "Carbon",
-      "summary": "China&#8217;s Shandong province is moving to consolidate shipbuilding capacity at a new facility targeting some of the largest vessels in the commercial fleet. The provincial government&#8217;s industry department has put forward a capacity replacement plan for Shandong Dadong Sh",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Shandong-Dadong-Shipbuilding.jpg",
-      "en": {
-        "headline": "Shandong Dadong targets VLCC and large bulker construction",
-        "summary": "China&#8217;s Shandong province is moving to consolidate shipbuilding capacity at a new facility targeting some of the largest vessels in the commercial fleet. The provincial government&#8217;s industry department has put forward a capacity replacement plan for Shandong Dadong Sh",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Seaspan acquires Ontario Shipyards",
-      "link": "https://splash247.com/seaspan-acquires-ontario-shipyards/",
-      "pubDate": "Wed, 02 Dec 2026 07:00:16 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a deal that significantly expands its geographical footprint and strengthens Canada’s domestic shipbuilding and repair capabilities. The acquisition gives the Vancouver-based company control of three facilities in St. C",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2025/07/Seaspan-shipyard.jpg",
-      "en": {
-        "headline": "Seaspan acquires Ontario Shipyards",
-        "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a deal that significantly expands its geographical footprint and strengthens Canada’s domestic shipbuilding and repair capabilities. The acquisition gives the Vancouver-based company control of three facilities in St. C",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "U.S. Center for Maritime Innovation Launches New Projects on Maritime Nuclear Readiness and Port Efficiency",
-      "link": "https://gcaptain.com/u-s-center-for-maritime-innovation-launches-new-projects-on-maritime-nuclear-readiness-and-port-efficiency/",
-      "pubDate": "Tue, 01 Dec 2026 23:40:28 +0000",
-      "source": "gCaptain",
-      "category": "Bunker",
-      "summary": "The U.S. Center for Maritime Innovation (USCMI) has launched four new projects, three examining the potential of nuclear energy for maritime applications and one studying how information sharing systems can...",
-      "tag": "Bunker",
-      "tagClass": "",
-      "hoursAgo": 13,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/USCMI-NR-Generic.jpg",
-      "en": {
-        "headline": "U.S. Center for Maritime Innovation Launches New Projects on Maritime Nuclear Readiness and Port Efficiency",
-        "summary": "The U.S. Center for Maritime Innovation (USCMI) has launched four new projects, three examining the potential of nuclear energy for maritime applications and one studying how information sharing systems can...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Russian Diesel Tanker Turns Away From U.S. After Three-Week Standoff",
-      "link": "https://gcaptain.com/russian-diesel-tanker-turns-away-from-u-s-after-three-week-standoff/",
-      "pubDate": "Tue, 01 Dec 2026 22:07:05 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The Agioi Fanendes tanker carrying Russian diesel has moved away after drifting off the US coast since November 9, although its new destination remains unclear, LSEG shipping data showed on Tuesday.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 15,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/01/shutterstock_49551571.jpg",
-      "en": {
-        "headline": "Russian Diesel Tanker Turns Away From U.S. After Three-Week Standoff",
-        "summary": "The Agioi Fanendes tanker carrying Russian diesel has moved away after drifting off the US coast since November 9, although its new destination remains unclear, LSEG shipping data showed on Tuesday.",
         "source": "gCaptain"
       }
     }
