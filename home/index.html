@@ -45,7 +45,7 @@
     <link rel="apple-touch-icon" href="/icons/company-logo.png?v=20260928-favicon-round">
     <link rel="stylesheet" href="../css/marketing-shell.css?v=20261202-services-submenu">
     <link rel="stylesheet" href="../css/marketing-theme.css?v=20260928-btn-text-fix">
-    <link rel="stylesheet" href="../css/home.css?v=20261203-open-hub-hero">
+    <link rel="stylesheet" href="../css/home.css?v=20261203-hero-search">
     <link rel="stylesheet" href="../css/marketing-readability.css?v=20260928-btn-text-fix">
     <link rel="stylesheet" href="../css/marketing.css?v=20260914-mobile-hero">
     <link rel="stylesheet" href="../css/search-results.css?v=20260920-light-panel">
@@ -61,7 +61,22 @@
                 <div class="home-hero-copy home-hero-copy--search home-hero-copy--ocean-photo">
                     <h1 id="homeHeroTitle" data-i18n="home.headline">THE VESSEL CODE</h1>
                     <p class="home-hero-subhead mkt-lead" data-i18n="home.subheadline">The Open Maritime Hub for Global Shipping &amp; Port Operations</p>
-                    <p class="home-hero-description mkt-prose" data-i18n="home.description">Instant access to 53,000+ IMPA specifications, marine engineering calculators, South Korea turnkey port &amp; underwater services, and TVC-SM fleet software—built for seafarers, superintendents, owners, and suppliers.</p>
+                    <form id="homeHeroSearchForm" class="home-hero-search" role="search" aria-label="Maritime AI and unified search">
+                        <label class="visually-hidden" for="homeHeroSearchInput" data-i18n="home.search.label">Ask anything about ships</label>
+                        <div class="home-hero-search-field" id="homeHeroSearchField">
+                            <input
+                                type="search"
+                                id="homeHeroSearchInput"
+                                class="home-hero-search-input"
+                                name="q"
+                                autocomplete="off"
+                                enterkeyhint="search"
+                                data-i18n-placeholder="home.search.placeholder"
+                                placeholder="Ask anything about ships (e.g. generator RPM hunting, boiler ignition fault, IMPA 791801, JIS 10K 50A, bunker 54B...)"
+                            />
+                        </div>
+                        <button type="submit" class="home-btn home-btn-primary home-hero-search-btn" data-i18n="home.search.button">Ask AI / Search</button>
+                    </form>
                 </div>
             </div>
             </div>
@@ -69,22 +84,6 @@
                 <div class="home-hero-intelligence-inner">
                 <p class="home-hero-search-label" data-i18n="home.search.divider">AI Superintendent &amp; Maritime Intelligence</p>
                 <p class="home-hero-search-subtitle muted" data-i18n="home.search.subtitle">Ship engineering, fault diagnosis, parts &amp; standards — ask anything.</p>
-                <form id="homeHeroSearchForm" class="home-hero-search" role="search" aria-label="Maritime AI and unified search">
-                    <label class="visually-hidden" for="homeHeroSearchInput" data-i18n="home.search.label">Ask anything about ships</label>
-                    <div class="home-hero-search-field" id="homeHeroSearchField">
-                        <input
-                            type="search"
-                            id="homeHeroSearchInput"
-                            class="home-hero-search-input"
-                            name="q"
-                            autocomplete="off"
-                            enterkeyhint="search"
-                            data-i18n-placeholder="home.search.placeholder"
-                            placeholder="Ask anything about ships (e.g. generator RPM hunting, boiler ignition fault, IMPA 791801, JIS 10K 50A, bunker 54B...)"
-                        />
-                    </div>
-                    <button type="submit" class="home-btn home-btn-primary home-hero-search-btn" data-i18n="home.search.button">Ask AI / Search</button>
-                </form>
                 <div id="homeHeroSearchMount" class="home-hero-search-mount" aria-live="polite"></div>
                 <div class="home-hero-utilities" aria-label="Quick maritime intelligence shortcuts">
                     <a class="home-utility-badge" href="#" data-home-route="brain" data-home-seed="Generator or main engine RPM hunting — probable causes and field checks" data-i18n="home.utility.chip.engine">⚙️ Engine / G/E troubleshooting</a>

@@ -54,10 +54,6 @@
             en: 'The Open Maritime Hub for Global Shipping & Port Operations',
             ko: '전 세계 해운·항만 실무자를 위한 열린 엔지니어링 허브',
         },
-        'home.description': {
-            en: 'Instant access to 53,000+ IMPA specifications, marine engineering calculators, South Korea turnkey port & underwater services, and TVC-SM fleet software—built for seafarers, superintendents, owners, and suppliers.',
-            ko: '53,000여 개 IMPA 표준 규격과 공학 계산기, 한국 주요 항만 턴키 기술·수중 다이버 지원, 그리고 TVC-SM 선박관리 플랫폼까지—선원·공무감독·선주·공급사를 하나로 연결합니다.',
-        },
         'home.hero.cta.arch': { en: 'Explore Architecture', ko: 'Explore Architecture' },
         'home.search.divider': {
             en: 'AI Superintendent & Maritime Intelligence',

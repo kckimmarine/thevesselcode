@@ -3,11 +3,13 @@ const { test, expect } = require('@playwright/test');
 const copy = {
     en: {
         subtitle: 'The Open Maritime Hub for Global Shipping & Port Operations',
-        description: 'Instant access to 53,000+ IMPA specifications, marine engineering calculators, South Korea turnkey port & underwater services, and TVC-SM fleet software—built for seafarers, superintendents, owners, and suppliers.',
+        placeholder: 'Ask anything about ships',
+        button: 'Ask AI / Search',
     },
     ko: {
         subtitle: '전 세계 해운·항만 실무자를 위한 열린 엔지니어링 허브',
-        description: '53,000여 개 IMPA 표준 규격과 공학 계산기, 한국 주요 항만 턴키 기술·수중 다이버 지원, 그리고 TVC-SM 선박관리 플랫폼까지—선원·공무감독·선주·공급사를 하나로 연결합니다.',
+        placeholder: '선박에 관한 모든 것을 질문하세요',
+        button: '해결책 찾기 (Ask AI)',
     },
 };
 
@@ -16,30 +18,46 @@ for (const width of [390, 768, 1280]) {
         await page.setViewportSize({ width, height: 900 });
         await page.goto('/home/index.html', { waitUntil: 'domcontentloaded' });
         const stage = page.locator('.home-hero-ocean-stage');
-        const description = stage.locator('.home-hero-description');
+        const form = stage.locator('#homeHeroSearchForm');
+        const input = form.locator('#homeHeroSearchInput');
+        const button = form.locator('button[type="submit"]');
         await expect(stage.locator('a')).toHaveCount(0);
+        await expect(page.locator('#homeHeroSearchForm')).toHaveCount(1);
+        await expect(stage.locator('.home-hero-description')).toHaveCount(0);
 
         for (const lang of ['en', 'ko', 'en']) {
             await page.locator(`.mkt-lang-btn[data-lang="${lang}"]`).click();
             await expect(stage.locator('h1')).toHaveText('THE VESSEL CODE');
             await expect(stage.locator('.home-hero-subhead')).toHaveText(copy[lang].subtitle);
-            await expect(description).toHaveText(copy[lang].description);
-            await expect(description).toHaveCSS('color', 'rgb(241, 245, 249)');
-            const dimensions = await description.evaluate((el) => {
+            await expect(input).toHaveAttribute('placeholder', new RegExp(copy[lang].placeholder));
+            await expect(button).toHaveText(copy[lang].button);
+            await expect(input).toBeVisible();
+            await expect(button).toBeVisible();
+            const dimensions = await form.evaluate((el) => {
                 const bounds = el.getBoundingClientRect();
                 const stageBounds = el.closest('.home-hero-ocean-stage').getBoundingClientRect();
+                const subtitle = el.parentElement.querySelector('.home-hero-subhead').getBoundingClientRect();
                 return {
-                    height: bounds.height,
-                    lineHeight: parseFloat(getComputedStyle(el).lineHeight),
-                    scrollHeight: el.scrollHeight,
-                    inStage: bounds.top >= stageBounds.top && bounds.bottom <= stageBounds.bottom,
+                    inStage: bounds.top >= stageBounds.top && bounds.bottom <= stageBounds.bottom
+                        && bounds.left >= stageBounds.left && bounds.right <= stageBounds.right,
+                    belowSubtitle: bounds.top >= subtitle.bottom,
                 };
             });
-            expect(dimensions.scrollHeight).toBeLessThanOrEqual(Math.ceil(dimensions.height) + 1);
             expect(dimensions.inStage).toBe(true);
-            if (width === 1280 && lang === 'en') {
-                expect(dimensions.height / dimensions.lineHeight).toBeLessThanOrEqual(2.1);
-            }
+            expect(dimensions.belowSubtitle).toBe(true);
         }
     });
 }
+
+test('hero search displays results in the intelligence panel', async ({ page }) => {
+    await page.route('**/api/search?**', (route) => route.fulfill({
+        contentType: 'application/json',
+        body: JSON.stringify({ items: [], fallback: true }),
+    }));
+    await page.goto('/home/index.html', { waitUntil: 'domcontentloaded' });
+    await page.locator('#homeHeroSearchInput').fill('IMPA 791801');
+    await page.locator('#homeHeroSearchForm button[type="submit"]').click();
+    const results = page.locator('#homeHeroSearchMount #tvcSearchResultsPanel');
+    await expect(results).toBeVisible();
+    await expect(results.locator('.tvc-search-results__title')).toHaveText('IMPA 791801');
+});
