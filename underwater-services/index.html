@@ -277,7 +277,15 @@
             "text": "Provide the vessel name and IMO, vessel type and dimensions if available, port and ETA or anchorage window, requested work, class society for UWILD, hull coating and last-cleaning information if known, and a superintendent or agent contact. Photos, previous reports, and specific damage or fouling details help define the scope."
           }
         }
-      ]
+      ,
+    {
+      "@type": "Question",
+      "name": "Can THE VESSEL CODE supply the replacement sea valve and arrange underwater diver installation in Korea?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Under 1st Class Chief Engineer oversight and in partnership with TVC underwater, we handle both replacement sea/overboard valve sourcing (JIS/DIN/ANSI), custom sea-chest blanking, and certified underwater valve removal and reinstallation across Busan, Ulsan, and Yeosu/Gwangyang."
+      }
+    }]
     }
     </script>
 </head>
@@ -452,7 +460,83 @@
                     <a class="uw-cta uw-cta-secondary" href="/ship-repair-chandler-korea">⚓ Korea Ship Repair &amp; Marine Stores</a>
                 </div>
             </section>
-        </main>
+        
+<section id="underwater-quick-rfq" style="max-width:1100px;margin:28px auto;padding:24px;background:#ffffff;color:#0f172a;border:2px solid #0284c7;border-radius:14px;box-shadow:0 10px 25px rgba(2,132,199,0.12);">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;">
+    <div>
+      <span style="display:inline-block;background:#e0f2fe;color:#0369a1;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:6px;">TURNKEY VALVE SUPPLY + DIVING DISPATCH</span>
+      <h2 style="margin:0;font-size:21px;font-weight:800;color:#0f172a !important;">30-Second Berth / Anchorage Diving &amp; Valve Renewal Quote</h2>
+      <p style="margin:4px 0 0;font-size:14px;color:#475569;">Need a replacement sea valve sourced AND installed underwater without dry-docking? Direct review by 1st Class Chief Engineer &amp; TVC underwater team (Busan · Ulsan · Yeosu).</p>
+    </div>
+    <a href="https://wa.me/821038894291?text=Hello%20TVC%2C%20requesting%20urgent%20underwater%20diving%20%2F%20valve%20renewal%20quote%20in%20Korea." target="_blank" rel="noopener noreferrer" style="background:#16a34a;color:#ffffff;padding:10px 16px;border-radius:8px;font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap;">🟢 WhatsApp 24/7 Duty Desk</a>
+  </div>
+  <form id="tvc-diver-quick-form" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;align-items:end;">
+    <div>
+      <label style="display:block;font-size:12px;font-weight:700;color:#334155;margin-bottom:4px;">Korean Port</label>
+      <select name="port" style="width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:8px;background:#ffffff;color:#0f172a;font-size:14px;">
+        <option value="Busan">Busan (Berth / Anchorage)</option>
+        <option value="Ulsan / Onsan">Ulsan / Onsan</option>
+        <option value="Yeosu / Gwangyang">Yeosu / Gwangyang</option>
+        <option value="Other Korea / Asia Port">Other Korea / Asia Port</option>
+      </select>
+    </div>
+    <div>
+      <label style="display:block;font-size:12px;font-weight:700;color:#334155;margin-bottom:4px;">Service Scope</label>
+      <select name="scope" style="width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:8px;background:#ffffff;color:#0f172a;font-size:14px;">
+        <option value="Turnkey Sea/Overboard Valve Supply + Diver Renewal">Sea/Overboard Valve Supply + Diver Renewal</option>
+        <option value="UWILD Class Survey Attendance">UWILD Class Survey Attendance</option>
+        <option value="Underwater Hull Cleaning">Underwater Hull Cleaning</option>
+        <option value="Propeller Polishing (Rupert Scale)">Propeller Polishing (Rupert Scale)</option>
+        <option value="Underwater CCTV / Sea Chest Blanking">Underwater CCTV / Sea Chest Blanking</option>
+      </select>
+    </div>
+    <div>
+      <label style="display:block;font-size:12px;font-weight:700;color:#334155;margin-bottom:4px;">Vessel Name / IMO &amp; ETA</label>
+      <input type="text" name="vessel" required placeholder="e.g. M/V PACIFIC / IMO 9424857 / ETA Dec 10" style="width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:8px;background:#ffffff;color:#0f172a;font-size:14px;" />
+    </div>
+    <div>
+      <label style="display:block;font-size:12px;font-weight:700;color:#334155;margin-bottom:4px;">Superintendent Email / WhatsApp</label>
+      <input type="text" name="contact" required placeholder="supt@company.com or +82..." style="width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:8px;background:#ffffff;color:#0f172a;font-size:14px;" />
+    </div>
+    <div>
+      <button type="submit" style="width:100%;padding:11px 16px;background:#0284c7;color:#ffffff;border:none;border-radius:8px;font-weight:700;font-size:14px;cursor:pointer;">🚀 Request Fast Diving Quote</button>
+    </div>
+  </form>
+  <div id="tvc-diver-quick-status" style="margin-top:10px;font-size:13px;font-weight:600;color:#0369a1;"></div>
+  <script>
+    (function(){
+      var f = document.getElementById("tvc-diver-quick-form");
+      if(!f) return;
+      f.addEventListener("submit", async function(e){
+        e.preventDefault();
+        var st = document.getElementById("tvc-diver-quick-status");
+        var fd = new FormData(f);
+        var payload = {
+          inquiry: "diving",
+          name: fd.get("vessel"),
+          email: fd.get("contact"),
+          message: "[Underwater Quick RFQ] Port: " + fd.get("port") + " | Scope: " + fd.get("scope") + " | Vessel/ETA: " + fd.get("vessel") + " | Contact: " + fd.get("contact")
+        };
+        st.textContent = "Sending to TVC 24/7 Technical Desk...";
+        try {
+          var res = await fetch("/api/contact", { method: "POST", headers: {"Content-Type":"application/json"}, body: JSON.stringify(payload) });
+          if(res.ok) {
+            st.style.color = "#15803d";
+            st.textContent = "Received! Our 1st Class Chief Engineer & diving dispatch team will reply within 2 hours.";
+            f.reset();
+          } else {
+            throw new Error("fallback");
+          }
+        } catch(err) {
+          window.location.href = "mailto:info@thevesselcode.com?subject=" + encodeURIComponent("Underwater Diving / Valve RFQ - " + payload.name) + "&body=" + encodeURIComponent(payload.message);
+          st.textContent = "Opening direct email dispatch to info@thevesselcode.com...";
+        }
+      });
+    })();
+  </script>
+</section>
+
+</main>
         <div id="marketing-footer"></div>
     </div>
     <script src="../js/marketing-i18n.js?v=20261202-underwater-services"></script>
