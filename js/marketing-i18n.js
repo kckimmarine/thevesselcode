@@ -47,20 +47,16 @@
         },
         'home.eyebrow': { en: 'THE VESSEL CODE', ko: 'THE VESSEL CODE' },
         'home.headline': {
-            en: 'THE VESSEL CODE (TVC-SM)',
-            ko: 'THE VESSEL CODE (TVC-SM)',
+            en: 'THE VESSEL CODE',
+            ko: 'THE VESSEL CODE',
         },
         'home.subheadline': {
-            en: 'Pioneering Maritime AX with Domain-Specific AI & Big Data',
-            ko: 'Pioneering Maritime AX with Domain-Specific AI & Big Data',
+            en: 'The Open Maritime Hub for Global Shipping & Port Operations',
+            ko: '전 세계 해운·항만 실무자를 위한 열린 엔지니어링 허브',
         },
         'home.description': {
-            en: 'A smart ship management platform combining field engineering know-how with maritime big data — from unstructured maintenance manual AI to autonomous class & PSC readiness. Start maritime digital transformation with per-vessel monthly SaaS.',
-            ko: '현장 엔지니어링 노하우와 해양 빅데이터를 결합한 지능형 선박관리(Smart Ship Management) 플랫폼. 비정형 정비 매뉴얼 AI 분석부터 자율형 선급·PSC 검사 대비까지, 선박 척당 월 구독(SaaS)으로 시작하는 해양 디지털 전환.',
-        },
-        'home.hero.cta.poc': {
-            en: '1-Ship 14-Day Free PoC',
-            ko: '1척 14일 무료 PoC 신청',
+            en: 'Instant access to 53,000+ IMPA specifications, marine engineering calculators, South Korea turnkey port & underwater services, and TVC-SM fleet software—built for seafarers, superintendents, owners, and suppliers.',
+            ko: '53,000여 개 IMPA 표준 규격과 공학 계산기, 한국 주요 항만 턴키 기술·수중 다이버 지원, 그리고 TVC-SM 선박관리 플랫폼까지—선원·공무감독·선주·공급사를 하나로 연결합니다.',
         },
         'home.hero.cta.arch': { en: 'Explore Architecture', ko: 'Explore Architecture' },
         'home.search.divider': {

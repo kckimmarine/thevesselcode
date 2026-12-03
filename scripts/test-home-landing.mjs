@@ -48,8 +48,9 @@ check('marketing topbar mount', home.includes('id="marketing-topbar"'));
 check('marketing shell script', home.includes('marketing-shell.js'));
 check('home uses relative marketing css', /href="\.\.\/css\/marketing-theme\.css/.test(home));
 check('home uses relative marketing js', /src="\.\.\/js\/marketing-shell\.js/.test(home));
-check('hero benefit headline', home.includes('THE VESSEL CODE (TVC-SM)') && home.includes('data-i18n="home.headline"'));
-check('hero subheadline', home.includes('home.subheadline') && home.includes('Maritime AX'));
+check('hero benefit headline', home.includes('data-i18n="home.headline">THE VESSEL CODE</h1>'));
+check('hero subheadline', home.includes('The Open Maritime Hub for Global Shipping &amp; Port Operations'));
+check('hero removes free PoC CTA', !home.includes('home.hero.cta.poc') && !home.includes('1-Ship 14-Day Free PoC'));
 check(
     'home removes marked TVC-SM sections',
     !home.includes('id="core-capabilities"')
