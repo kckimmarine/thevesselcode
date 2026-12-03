@@ -16,6 +16,8 @@ import {
     buildBunkerQuotesFromMarine,
     mergeBunkerQuotes,
     pickBenchmarkAsOf,
+    fetchEnergyBenchmarks,
+    estimateMissingBunkerQuotes,
 } from './lib/live-market-sources.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -332,23 +334,24 @@ function buildIndices(baseline, overrides, seed) {
     return out;
 }
 
-function buildBunkerQuotes(bunker, seed) {
+function buildBunkerQuotes(bunker) {
     const hubs = bunker.hubs || [];
     const grades = bunker.grades || [];
     const base = bunker.basePricesUsdMt || {};
     const quotes = [];
-    hubs.forEach((port, pi) => {
-        grades.forEach((grade, gi) => {
+    hubs.forEach((port) => {
+        grades.forEach((grade) => {
             const anchor = base[port]?.[grade.key] ?? 500;
-            const deltaPct = pseudoDelta(seed, pi * 17 + gi * 31 + grade.key.length);
             quotes.push({
                 port,
                 gradeKey: grade.key,
                 gradeLabel: grade.label,
                 fuel: grade.fuel,
                 defaultDensity: grade.defaultDensity,
-                priceUsdMt: Math.round(anchor * (1 + deltaPct / 100) * 100) / 100,
-                deltaPct,
+                priceUsdMt: anchor,
+                deltaPct: null,
+                indicative: true,
+                source: 'Static baseline',
             });
         });
     });
@@ -362,9 +365,11 @@ async function fetchLiveMarketData(previous) {
     let indices = previous?.indices ? clone(previous.indices) : {};
     const asOfDates = [];
     const prevQuotes = previous?.bunker?.quotes || [];
+    let marineAvailable = false;
 
     try {
         const ports = await fetchMarineBunkerLatest();
+        marineAvailable = true;
         const marine = buildBunkerQuotesFromMarine(ports, prevQuotes);
         quotes = marine.quotes;
         asOfDates.push(...marine.asOfDates);
@@ -397,10 +402,22 @@ async function fetchLiveMarketData(previous) {
         liveErrors.push('indices: set OILPRICE_API_KEY for live Baltic benchmarks');
     }
 
+    if (marineAvailable && quotes.filter((q) => q.port === 'Busan').length < 3) {
+        const energy = await fetchEnergyBenchmarks();
+        liveErrors.push(...energy.errors);
+        const baseline = readJson(BASELINE_PATH);
+        if (baseline?.bunker) {
+            const estimates = estimateMissingBunkerQuotes(energy.benchmarks, prevQuotes, baseline.bunker)
+                .filter((q) => q.port === 'Busan');
+            quotes = mergeBunkerQuotes(quotes, estimates);
+            asOfDates.push(...estimates.map((q) => q.asOf.slice(0, 10)));
+        }
+    }
+
     return {
         quotes,
         indices,
-        benchmarkAsOf: pickBenchmarkAsOf(asOfDates),
+        benchmarkAsOf: asOfDates.length ? pickBenchmarkAsOf(asOfDates) : null,
         liveErrors,
         hasApiKey: Boolean(apiKey),
     };
@@ -434,7 +451,7 @@ function buildFeed({ rssItems, rssErrors, previous, live }) {
     } else if (previous?.bunker?.quotes?.length) {
         bunker.quotes = clone(previous.bunker.quotes);
     } else {
-        bunker.quotes = buildBunkerQuotes(bunker, seed);
+        bunker.quotes = buildBunkerQuotes(bunker);
     }
 
     let indices;
@@ -457,12 +474,18 @@ function buildFeed({ rssItems, rssErrors, previous, live }) {
         fetchStatus = 'partial';
     }
 
-    const stampEn = asOf ? `Market as of ${asOf}` : 'Market benchmarks';
-    const stampKo = asOf ? `${asOf} 기준 시장가` : '시장 벤치마크';
+    const updatedAt = live?.quotes?.length ? new Date().toISOString() : previous?.meta?.updatedAt;
+    const stampEn = updatedAt
+        ? new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(updatedAt))
+        : previous?.meta?.updatedLabelEn || `Market as of ${asOf}`;
+    const stampKo = updatedAt
+        ? new Intl.DateTimeFormat('ko-KR', { month: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(updatedAt))
+        : previous?.meta?.updatedLabelKo || `${asOf} 기준 시장가`;
 
     return {
         meta: {
             generatedAt: new Date().toISOString(),
+            updatedAt,
             benchmarkAsOf: asOf,
             fetchStatus,
             rssErrors: rssErrors.length ? rssErrors : undefined,
@@ -470,7 +493,7 @@ function buildFeed({ rssItems, rssErrors, previous, live }) {
             source: 'TVC Market Desk · RSS aggregation',
             dataSources: {
                 bunker: live?.quotes?.length
-                    ? 'OilPriceAPI · market_reporting'
+                    ? 'OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated'
                     : 'cached / baseline',
                 indices: live?.hasApiKey
                     ? 'OilPriceAPI · Baltic Exchange'
@@ -518,6 +541,8 @@ async function main() {
         }
         const feed = buildFeed({ rssItems, rssErrors, previous, live });
         writeFeed(feed);
+        if (feed.meta.marketErrors?.length) console.warn('WARN market sources:', feed.meta.marketErrors.join('; '));
+        if (feed.meta.rssErrors?.length) console.warn('WARN RSS sources:', feed.meta.rssErrors.join('; '));
         console.log('OK market-feed.json', feed.meta.fetchStatus, `news=${feed.news.length}`, OUT_PATH);
         return 0;
     } catch (e) {

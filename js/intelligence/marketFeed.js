@@ -63,6 +63,8 @@
     }
 
     function formatDeltaPct(pct) {
+        if (pct == null || !Number.isFinite(Number(pct))) return '—';
+        pct = Number(pct);
         const sign = pct > 0 ? '+' : '';
         return `${sign}${pct.toFixed(2)}%`;
     }
@@ -116,24 +118,23 @@
         if (Array.isArray(d.bunker?.quotes) && d.bunker.quotes.length) {
             return d.bunker.quotes;
         }
-        const seed = daySeed();
         const quotes = [];
         const hubs = d.bunker?.hubs || FALLBACK.bunker.hubs;
         const grades = d.bunker?.grades || FALLBACK.bunker.grades;
         const base = d.bunker?.basePricesUsdMt || FALLBACK.bunker.basePricesUsdMt;
-        hubs.forEach((port, pi) => {
-            grades.forEach((grade, gi) => {
+        hubs.forEach((port) => {
+            grades.forEach((grade) => {
                 const anchor = base[port]?.[grade.key] ?? 500;
-                const deltaPct = pseudoDelta(seed, pi * 17 + gi * 31 + grade.key.length);
-                const priceUsdMt = anchor * (1 + deltaPct / 100);
                 quotes.push({
                     port,
                     gradeKey: grade.key,
                     gradeLabel: grade.label,
                     fuel: grade.fuel,
                     defaultDensity: grade.defaultDensity,
-                    priceUsdMt,
-                    deltaPct,
+                    priceUsdMt: anchor,
+                    deltaPct: null,
+                    indicative: true,
+                    source: 'Static baseline',
                 });
             });
         });
@@ -196,23 +197,29 @@
     function renderTickerHtml(lang) {
         const d = data();
         const label = t('intel.ticker.label', lang);
+        const updated = d.meta?.updatedAt
+            ? (lang === 'ko' ? d.meta.updatedLabelKo : d.meta.updatedLabelEn)
+            : '';
+        const fullLabel = updated ? `${label} · ${updated}` : label;
         const quotes = getBunkerQuotes();
         const chips = quotes
             .map((q) => {
                 const href = buildToolkitBunkerUrl(q);
-                const deltaClass = q.deltaPct > 0.05 ? 'is-up' : q.deltaPct < -0.05 ? 'is-down' : 'is-flat';
-                return `<a class="mkt-ticker-chip" href="${href}" title="${escapeHtml(t('intel.ticker.openCalc', lang))}">
+                const deltaClass = q.deltaPct > 0 ? 'is-up' : q.deltaPct < 0 ? 'is-down' : 'is-flat';
+                const detail = [t('intel.ticker.openCalc', lang), q.source, q.asOf ? `As of ${q.asOf.slice(0, 10)}` : '', q.comparisonAsOf ? `Change since ${q.comparisonAsOf.slice(0, 10)}` : ''].filter(Boolean).join(' · ');
+                return `<a class="mkt-ticker-chip" href="${href}" title="${escapeHtml(detail)}">
                     <span class="mkt-ticker-port">${escapeHtml(q.port)}</span>
                     <span class="mkt-ticker-grade">${escapeHtml(q.gradeLabel)}</span>
+                    ${q.indicative ? '<span class="mkt-ticker-indicative">EST.</span>' : ''}
                     <span class="mkt-ticker-price">$${formatPrice(q.priceUsdMt)}/MT</span>
                     <span class="mkt-ticker-delta ${deltaClass}">${formatDeltaPct(q.deltaPct)}</span>
                 </a>`;
             })
             .join('');
         return `
-        <div class="mkt-bunker-ticker" role="region" aria-label="${escapeHtml(label)}">
+        <div class="mkt-bunker-ticker" role="region" aria-label="${escapeHtml(fullLabel)}">
             <div class="mkt-bunker-ticker-inner">
-                <span class="mkt-ticker-label">${escapeHtml(label)}</span>
+                <span class="mkt-ticker-label">${escapeHtml(label)}${updated ? ` <span class="mkt-ticker-date">· ${escapeHtml(updated)}</span>` : ''}</span>
                 <div class="mkt-ticker-track-wrap">
                     <div class="mkt-ticker-track">${chips}</div>
                 </div>

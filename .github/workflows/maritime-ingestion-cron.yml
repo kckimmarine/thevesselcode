@@ -1,11 +1,12 @@
 name: Maritime ingestion cron
 
-# Market/news: every 6h. Fleet particulars: weekly Sunday 03:00 UTC.
+# Market/news: 08:00 and 16:00 KST. Fleet particulars: weekly Sunday 03:00 UTC.
 # Manual: Actions → Maritime ingestion cron → Run workflow (target: market | fleet | all)
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '0 23 * * *'
+    - cron: '0 7 * * *'
     - cron: '0 3 * * 0'
   workflow_dispatch:
     inputs:
@@ -30,7 +31,8 @@ jobs:
   market-feed:
     if: >-
       github.event_name == 'workflow_dispatch' && (inputs.target == 'market' || inputs.target == 'all') ||
-      github.event.schedule == '0 */6 * * *'
+      github.event.schedule == '0 23 * * *' ||
+      github.event.schedule == '0 7 * * *'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -61,7 +63,6 @@ jobs:
           OILPRICE_API_KEY: ${{ secrets.OILPRICE_API_KEY || secrets.OILPRICEAPI_KEY }}
           OILPRICEAPI_KEY: ${{ secrets.OILPRICEAPI_KEY || secrets.OILPRICE_API_KEY }}
         run: npm run pipeline:market
-        continue-on-error: true
 
       - name: Commit market artifacts
         run: |

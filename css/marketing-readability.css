@@ -626,6 +626,16 @@ body.tvc-marketing-body.uw-page .uw-section h3 {
     font-size: 0.65rem;
 }
 
+.mkt-ticker-date {
+    text-transform: none;
+    white-space: nowrap;
+}
+
+.mkt-ticker-indicative {
+    color: #cbd5e1;
+    font-size: 0.6rem;
+}
+
 .mkt-ticker-track-wrap {
     flex: 1;
     min-width: 0;

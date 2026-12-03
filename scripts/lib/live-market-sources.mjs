@@ -40,6 +40,33 @@ function pctChange(current, previous, priorQuote) {
     return pct;
 }
 
+function marineChange(current, asOf, prior) {
+    if (!Number.isFinite(Date.parse(asOf))) return null;
+    const date = String(asOf || '').slice(0, 10);
+    const priorDate = String(prior?.asOf || '').slice(0, 10);
+    if (!prior || !Number.isFinite(Date.parse(prior.asOf)) || prior.provider !== 'OilPriceAPI') {
+        return { deltaPct: null };
+    }
+    if (Date.parse(asOf) < Date.parse(prior.asOf)) return null;
+    if (date === priorDate) {
+        const reference = prior.previousPriceUsdMt;
+        return {
+            deltaPct: Number.isFinite(reference) && reference > 0
+                ? Math.round((current / reference - 1) * 10000) / 100
+                : prior.deltaSource === 'provider-24h' ? prior.deltaPct : null,
+            ...(reference != null ? { previousPriceUsdMt: reference } : {}),
+            ...(prior.comparisonAsOf ? { comparisonAsOf: prior.comparisonAsOf } : {}),
+            ...(prior.deltaSource === 'provider-24h' ? { deltaSource: prior.deltaSource } : {}),
+        };
+    }
+    if (!(Number.isFinite(prior.priceUsdMt) && prior.priceUsdMt > 0)) return { deltaPct: null };
+    return {
+        deltaPct: Math.round((current / prior.priceUsdMt - 1) * 10000) / 100,
+        previousPriceUsdMt: prior.priceUsdMt,
+        comparisonAsOf: prior.asOf,
+    };
+}
+
 export async function fetchJson(url, { headers = {} } = {}) {
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), FETCH_TIMEOUT_MS);
@@ -157,12 +184,14 @@ export function buildBunkerQuotesFromMarine(ports, previousQuotes = []) {
         if (!row) continue;
         for (const grade of BUNKER_GRADES) {
             const fuelRow = fuelFromMarinePort(row, grade.fuelType);
-            if (!fuelRow || fuelRow.price == null) continue;
+            if (!fuelRow || !Number.isFinite(Number(fuelRow.price)) || Number(fuelRow.price) <= 0) continue;
             const key = `${hub.port}|${grade.gradeKey}`;
             const prior = prev.get(key);
-            const deltaPct = pctChange(Number(fuelRow.price), prior?.priceUsdMt, prior);
-            quotes.push(quoteFromFuel(hub.port, grade, fuelRow, deltaPct));
-            if (fuelRow.as_of) asOfDates.push(String(fuelRow.as_of).slice(0, 10));
+            const asOf = fuelRow.as_of || fuelRow.timestamp;
+            const change = marineChange(Number(fuelRow.price), asOf, prior);
+            if (!change) continue;
+            quotes.push({ ...quoteFromFuel(hub.port, grade, fuelRow, change.deltaPct), ...change });
+            if (asOf) asOfDates.push(String(asOf).slice(0, 10));
         }
     }
 
@@ -193,20 +222,79 @@ export async function fetchBunkerQuotesByApiKey(apiKey, previousQuotes = []) {
         if (!p || p.price == null) continue;
         const key = `${hub.port}|${grade.gradeKey}`;
         const prior = prev.get(key);
-        const deltaPct =
-            p.change_24h != null && Number.isFinite(Number(p.change_24h))
-                ? Math.round(Number(p.change_24h) * 100) / 100
-                : pctChange(Number(p.price), prior?.priceUsdMt, prior);
         const fuelRow = {
             price: p.price,
             as_of: p.updated_at || p.as_of,
             source: p.source || 'OilPriceAPI',
         };
-        quotes.push(quoteFromFuel(hub.port, grade, fuelRow, deltaPct));
+        if (!Number.isFinite(Number(p.price)) || Number(p.price) <= 0) continue;
+        const change = marineChange(Number(p.price), fuelRow.as_of, prior);
+        if (!change) continue;
+        if (p.change_24h != null && Number.isFinite(Number(p.change_24h))) {
+            change.deltaPct = Math.round(Number(p.change_24h) * 100) / 100;
+            change.deltaSource = 'provider-24h';
+        }
+        quotes.push({ ...quoteFromFuel(hub.port, grade, fuelRow, change.deltaPct), ...change });
         if (fuelRow.as_of) asOfDates.push(String(fuelRow.as_of).slice(0, 10));
     }
 
     return { quotes, asOfDates, errors };
+}
+
+const BENCHMARK_SYMBOLS = { brent: 'BZ=F', wti: 'CL=F', heatingOil: 'HO=F' };
+
+export async function fetchEnergyBenchmarks() {
+    const results = await Promise.allSettled(Object.entries(BENCHMARK_SYMBOLS).map(async ([key, symbol]) => {
+        const json = await fetchJson(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=10d&interval=1d`);
+        const result = json?.chart?.result?.[0];
+        const closes = result?.indicators?.quote?.[0]?.close || [];
+        const observations = (result?.timestamp || []).map((time, i) => ({
+            time, price: closes[i],
+        })).filter((row) => Number.isFinite(row.time) && Number.isFinite(row.price) && row.price > 0);
+        if (observations.length < 2) throw new Error(`${symbol}: insufficient daily closes`);
+        const latest = observations.at(-1);
+        const prior = observations.at(-2);
+        return [key, {
+            symbol,
+            price: latest.price,
+            previousPrice: prior.price,
+            asOf: new Date(latest.time * 1000).toISOString(),
+        }];
+    }));
+    const benchmarks = {};
+    const errors = [];
+    for (const result of results) {
+        if (result.status === 'fulfilled') benchmarks[result.value[0]] = result.value[1];
+        else errors.push(`energy benchmark: ${result.reason?.message || result.reason}`);
+    }
+    return { benchmarks, errors };
+}
+
+export function estimateMissingBunkerQuotes(benchmarks, previousQuotes, bunker) {
+    const prev = previousQuoteMap(previousQuotes);
+    const quotes = [];
+    for (const hub of BUNKER_HUBS) {
+        for (const grade of BUNKER_GRADES) {
+            const benchmark = benchmarks[grade.gradeKey === 'LSMGO' ? 'heatingOil' : hub.port === 'Houston' ? 'wti' : 'brent'];
+            if (!benchmark) continue;
+            const prior = prev.get(`${hub.port}|${grade.gradeKey}`);
+            if (prior?.asOf && prior.asOf.slice(0, 10) > benchmark.asOf.slice(0, 10)) continue;
+            const anchor = prior?.priceUsdMt ?? bunker.basePricesUsdMt?.[hub.port]?.[grade.gradeKey];
+            if (!Number.isFinite(anchor) || anchor <= 0) continue;
+            const reference = prior?.benchmarkSymbol === benchmark.symbol && prior.benchmarkPrice > 0
+                ? prior.benchmarkPrice : benchmark.previousPrice;
+            quotes.push({
+                port: hub.port, gradeKey: grade.gradeKey, gradeLabel: grade.gradeLabel,
+                fuel: grade.fuel, defaultDensity: grade.defaultDensity,
+                priceUsdMt: Math.round(anchor * benchmark.price / reference * 100) / 100,
+                deltaPct: Math.round((benchmark.price / benchmark.previousPrice - 1) * 10000) / 100,
+                asOf: benchmark.asOf, source: 'Energy benchmark proxy (indicative)',
+                provider: 'Yahoo Finance', indicative: true,
+                benchmarkSymbol: benchmark.symbol, benchmarkPrice: benchmark.price,
+            });
+        }
+    }
+    return quotes;
 }
 
 export async function fetchFreightIndices(apiKey, previousIndices = {}) {
