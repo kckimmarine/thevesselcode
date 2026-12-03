@@ -32,7 +32,12 @@ assert.match(url, /^\/toolkit\?tool=bunker&fuel=/);
 assert.match(url, /#tab-bunker$/);
 
 const mockFeed = {
-    meta: { updatedLabelEn: 'test' },
+    meta: { updatedAt: '2026-12-03T02:00:00Z', updatedLabelEn: 'Dec 3' },
+    bunker: { quotes: [
+        { port: 'Busan', gradeLabel: 'VLSFO', fuel: 'VLSFO', defaultDensity: 991, priceUsdMt: 500, deltaPct: 1.24, indicative: true },
+        { port: 'Houston', gradeLabel: 'VLSFO', fuel: 'VLSFO', defaultDensity: 991, priceUsdMt: 490, deltaPct: -0.85 },
+        { port: 'Singapore', gradeLabel: 'VLSFO', fuel: 'VLSFO', defaultDensity: 991, priceUsdMt: 510, deltaPct: null },
+    ] },
     news: [
         {
             title: 'Lead story',
@@ -60,6 +65,12 @@ sandbox.fetch = async (url) => {
     return { ok: false };
 };
 await feed.loadMarketData();
+const ticker = feed.renderTickerHtml('en');
+assert.match(ticker, /· Dec 3/);
+assert.match(ticker, /is-up">\+1\.24%/);
+assert.match(ticker, /is-down">-0\.85%/);
+assert.match(ticker, /is-flat">—/);
+assert.match(ticker, /EST\./);
 const html = feed.renderNewsList('en');
 assert.match(html, /mkt-media-secondary-c/, 'third secondary card');
 assert.match(html, /mkt-stream-scroll/, 'scrollable stream');
