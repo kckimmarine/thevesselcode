@@ -1122,7 +1122,7 @@
             ko: '🛟 24시간 기술 핫라인 · +82-10-3889-4291',
         },
         'contact.hero.sub': {
-            en: 'Fleet demos, partnerships, and support for open maritime tools and TVC-SM.',
+            en: 'Open maritime engineering intelligence, 53,000+ IMPA specifications, turnkey South Korea port & underwater technical attendance, and affordable TVC-SM fleet operations—built for the global shipping community.',
             ko: '열린 해운 도구와 TVC-SM — 파일럿·제휴·기술 문의를 환영합니다.',
         },
         'contact.badge.sm': { en: '⚓ TVC-SM (Vessel Core / Fleet OS)', ko: '⚓ TVC-SM (Vessel Core / Fleet OS)' },
