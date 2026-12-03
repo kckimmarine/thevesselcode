@@ -46,6 +46,10 @@ body.home-page.home-bg-fixed .home-hero.mkt-hero {
     padding: 0 20px 64px;
 }
 
+body.home-page.tvc-marketing-body .mkt-site-wrap > .home-results-shell {
+    padding-top: 0;
+}
+
 .home-topbar {
     display: flex;
     align-items: center;
