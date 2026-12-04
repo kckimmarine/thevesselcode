@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T11:23:53.433Z",
-    "updatedAt": "2026-12-04T11:23:53.419Z",
+    "generatedAt": "2026-12-04T15:36:44.090Z",
+    "updatedAt": "2026-12-04T15:36:44.076Z",
     "benchmarkAsOf": "2026-12-04",
     "fetchStatus": "partial",
     "rssErrors": [
@@ -230,38 +230,38 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 751.48,
-        "deltaPct": -1.25,
+        "priceUsdMt": 730.96,
+        "deltaPct": -3.95,
         "asOf": "2026-12-04T05:00:00.000Z",
         "source": "Energy benchmark proxy (indicative)",
         "provider": "Yahoo Finance",
         "indicative": true,
         "benchmarkSymbol": "HO=F",
-        "benchmarkPrice": 3.5452001094818115
+        "benchmarkPrice": 3.4484000205993652
       }
     ]
   },
   "indices": {
     "bdi": {
-      "value": 3229,
-      "deltaPct": 5.9,
+      "value": 3298,
+      "deltaPct": 2.14,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-03T15:45:12.334Z"
+      "asOf": "2026-12-04T15:30:21.736Z"
     },
     "capesizeTc": {
-      "value": 5155,
-      "deltaPct": 8.71,
+      "value": 5300,
+      "deltaPct": 2.81,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-03T15:45:12.397Z"
+      "asOf": null
     },
     "panamaxTc": {
-      "value": 2438,
-      "deltaPct": 2.96,
+      "value": 2484,
+      "deltaPct": 1.89,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-03T15:45:12.507Z"
+      "asOf": null
     },
     "bdti": {
       "value": 1185,
@@ -274,6 +274,40 @@
   },
   "news": [
     {
+      "title": "Estonia Warns Russia Risks Losing Baltic Sea Access in War Time",
+      "link": "https://gcaptain.com/estonia-warns-russia-risks-losing-baltic-sea-access-in-war-time/",
+      "pubDate": "Fri, 04 Dec 2026 14:16:39 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Estonia’s prime minister warned Russia that it runs the risk of seeing the Gulf of Finland cut off in the event of war, stranding Moscow’s fleet of oil tankers in a manner reminiscent of the closing of the Strait of Hormuz.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/07/2025-07-23T071825Z_1912315592_RC27SFAPFJVN_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-NAVY-800x450.jpg",
+      "en": {
+        "headline": "Estonia Warns Russia Risks Losing Baltic Sea Access in War Time",
+        "summary": "Estonia’s prime minister warned Russia that it runs the risk of seeing the Gulf of Finland cut off in the event of war, stranding Moscow’s fleet of oil tankers in a manner reminiscent of the closing of the Strait of Hormuz.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Iran&#8217;s Revolutionary Guards Say Three Oil Tankers Hit Naval Mines in Strait of Hormuz",
+      "link": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/",
+      "pubDate": "Fri, 04 Dec 2026 09:40:35 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Iran's Revolutionary Guards navy said on Friday that three oil tankers had struck naval mines in the Strait of Hormuz since Thursday night, causing explosions and fires that prevented them from continuing their journey, Iranian state TV reported.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 5,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x467.jpg",
+      "en": {
+        "headline": "Iran&#8217;s Revolutionary Guards Say Three Oil Tankers Hit Naval Mines in Strait of Hormuz",
+        "summary": "Iran's Revolutionary Guards navy said on Friday that three oil tankers had struck naval mines in the Strait of Hormuz since Thursday night, causing explosions and fires that prevented them from continuing their journey, Iranian state TV reported.",
+        "source": "gCaptain"
+      }
+    },
+    {
       "title": "Splash Crew latest: Freezing seafarers, $3.35 hourly wages and a captain turned entrepreneur",
       "link": "https://splash247.com/splash-crew-latest-freezing-seafarers-3-35-hourly-wages-and-a-captain-turned-entrepreneur/",
       "pubDate": "Fri, 04 Dec 2026 09:25:55 +0000",
@@ -282,7 +316,7 @@
       "summary": "A desperate appeal sent directly to Splash Crew by seafarers stranded aboard an offshore vessel in Turkey provides a particularly grim illustration of the human cost of shipping’s growing abandonment crisis. Crewmembers aboard the GSP Falcon have spent more than six months withou",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 1,
+      "hoursAgo": 6,
       "imageUrl": "https://splash247.com/wp-content/uploads/2022/02/Ministry-of-Defense-Ukraine.jpeg",
       "en": {
         "headline": "Splash Crew latest: Freezing seafarers, $3.35 hourly wages and a captain turned entrepreneur",
@@ -299,7 +333,7 @@
       "summary": "The German government has approved proposed changes to its offshore wind legislation that would allow developers to relinquish previously awarded sites and pave the way for a new series of auctions. The legislative package, put forward by economy and energy minister Katherina Rei",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 2,
+      "hoursAgo": 6,
       "imageUrl": "https://splash247.com/wp-content/uploads/2024/07/RWE-off-wind.jpg",
       "en": {
         "headline": "Germany moves to let developers hand back offshore wind sites",
@@ -316,7 +350,7 @@
       "summary": "Two weeks of fractious negotiations at the International Maritime Organization’s (IMO) headquarters in London have left shipping’s decarbonisation ambitions in tatters, with the industry facing another year of regulatory uncertainty and the prospect of a watered-down global clima",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 3,
+      "hoursAgo": 8,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/04/Jack-Hall-PA-Media-Assignments-2.jpg",
       "en": {
         "headline": "IMO climate talks go backwards as petrostates tighten their grip",
@@ -333,7 +367,7 @@
       "summary": "The growing threats to merchant shipping took centre stage at the United Nations Security Council yesterday, with UN secretary-general António Guterres warning that disruption to maritime trade risks sowing the seeds of further conflict around the world. The high-level debate, co",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 8,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg",
       "en": {
         "headline": "UN chief warns shipping insecurity risks fuelling further global conflict",
@@ -350,7 +384,7 @@
       "summary": "Shipping looks set to enter 2027 with precious little clarity over either its trading routes or its future fuels. Acrimony at the International Maritime Organization’s (IMO) headquarters in London this week saw accusations of an “oil mafia” holding up shipping’s decarbonisation l",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 4,
+      "hoursAgo": 8,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Lame-duck-Jack-Hall.jpg",
       "en": {
         "headline": "Splash Wrap: Another year of uncertainty beckons",
@@ -367,7 +401,7 @@
       "summary": "Less than a month after restoring its maximum allowable draught, the Panama Canal is reimposing restrictions on shipping following the driest November in the waterway’s recorded history, with meteorologists warning that the worst effects of El Niño could still lie ahead. The Pana",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 8,
       "imageUrl": "https://splash247.com/wp-content/uploads/2023/08/Panama-Canal-MSC.jpg",
       "en": {
         "headline": "Driest November on record forces Panama Canal to backtrack",
@@ -384,7 +418,7 @@
       "summary": "Britain and France will host a major international conference in Paris today aimed at stepping up the fight against Russia’s shadow fleet, as Moscow moves to accelerate the registration of ships under its own flag and growing numbers of sanctioned tankers divert around Great Brit",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 9,
       "imageUrl": "https://splash247.com/wp-content/uploads/2022/12/Oil-is-War-Greenpeace.jpg",
       "en": {
         "headline": "Paris talks target shadow fleet as Russia fast-tracks reflagging",
@@ -401,7 +435,7 @@
       "summary": "China’s emergence as a major exporter of dry bulk and breakbulk cargoes is driving a revival of open-hatch bulkers, with the next generation of ships threatening to blur the boundaries between several traditional shipping sectors. Research published this week by BRS Shipbrokers s",
       "tag": "Dry Bulk",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
+      "hoursAgo": 9,
       "imageUrl": "https://splash247.com/wp-content/uploads/2023/09/Grieg-Maritime-Group-open-hatch-newbuild.jpg",
       "en": {
         "headline": "Open-hatch bulker capacity set to double",
@@ -418,7 +452,7 @@
       "summary": "China’s emergence as a major limestone exporter is creating new employment opportunities for panamaxes and kamsarmaxes as the war in the Middle East redraws the map of another dry bulk trade. China loaded 7.11m tonnes of limestone for overseas markets in the first 11 months of 20",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 5,
+      "hoursAgo": 10,
       "imageUrl": "https://splash247.com/wp-content/uploads/2020/07/ningbo-marine-old-panamax.jpg",
       "en": {
         "headline": "China’s limestone export boom opens new trade for panamaxes",
@@ -435,7 +469,7 @@
       "summary": "Mediterranean Shipping Co (MSC) and Israel’s ZIM face potentially substantial fines in the US over allegations the two carriers operated under a far more extensive cooperation agreement than the one disclosed to regulators. The Federal Maritime Commission (FMC) has launched enfor",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 8,
+      "hoursAgo": 12,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/04/MSC-Port-of-New-Orleans.jpg",
       "en": {
         "headline": "MSC and ZIM face US fines over undisclosed shipping pact",
@@ -452,7 +486,7 @@
       "summary": "Plans for a global carbon tax on shipping are looking increasingly fragile, with little sign the industry’s regulator is gearing up to adopt new rules as it meets to discuss greenhouse gas emissions.",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 15,
+      "hoursAgo": 19,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/07/IMO-Council-800x450.jpg",
       "en": {
         "headline": "Global Shipping Carbon Tax in Jeopardy as London Talks Stall",
@@ -469,7 +503,7 @@
       "summary": "The U.S. Coast Guard plans to launch a competition in 2027 to build 11 new medium domestic icebreakers, adopting a commercial shipbuilding acquisition model similar to that used by the...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 15,
+      "hoursAgo": 19,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/RENEW-icebreaking.jpg",
       "en": {
         "headline": "Coast Guard Turns to Commercial Shipbuilding Model for 11 New Domestic Icebreakers",
@@ -486,7 +520,7 @@
       "summary": "The Panama Canal Authority (ACP) is reinstating vessel draft restrictions less than a month after restoring full draft capacity at its Neopanamax locks, following exceptionally low rainfall that has renewed...",
       "tag": "Dry Bulk",
       "tagClass": "tag-trade",
-      "hoursAgo": 16,
+      "hoursAgo": 20,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/Neopanamax-locks.jpg",
       "en": {
         "headline": "Panama Canal Cuts Draft Limit After Record-Low November Rainfall",
@@ -503,45 +537,11 @@
       "summary": "More than five months after British forces seized the sanctioned oil tanker&#160;Smyrtos&#160;in the English Channel, the vessel remains anchored off England’s southern coast with more than 113,000 metric tons of...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 17,
+      "hoursAgo": 22,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/Smyrtos-seizure-UK-800x533.jpeg",
       "en": {
         "headline": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
         "summary": "More than five months after British forces seized the sanctioned oil tanker&#160;Smyrtos&#160;in the English Channel, the vessel remains anchored off England’s southern coast with more than 113,000 metric tons of...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Growing Ship Traffic Signals Acceptance of Iran’s Hormuz Toll Scheme",
-      "link": "https://gcaptain.com/people-are-willing-to-accept-the-iranian-traffic-system-lloyds-list-intelligence/",
-      "pubDate": "Thu, 03 Dec 2026 17:23:57 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Growing traffic on the Iranian-controlled northern route through the Strait of Hormuz signals wider acceptance of Tehran's toll scheme, according to Lloyd's List Intelligence.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 17,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/2026-06-18T090209Z_101156291_RC2TVKAQ3PYI_RTRMADP_3_IRAN-CRISIS-SHIPPING-ASIA-800x450.jpg",
-      "en": {
-        "headline": "Growing Ship Traffic Signals Acceptance of Iran’s Hormuz Toll Scheme",
-        "summary": "Growing traffic on the Iranian-controlled northern route through the Strait of Hormuz signals wider acceptance of Tehran's toll scheme, according to Lloyd's List Intelligence.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Germany Allows Energy Majors to Hand Back Costly Wind Leases",
-      "link": "https://gcaptain.com/germany-allows-energy-majors-to-hand-back-costly-wind-leases/",
-      "pubDate": "Thu, 03 Dec 2026 17:17:12 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Germany said it will allow energy companies to hand back certain offshore wind leases that were awarded at high prices in recent years.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/08/shutterstock_1091969441.jpg",
-      "en": {
-        "headline": "Germany Allows Energy Majors to Hand Back Costly Wind Leases",
-        "summary": "Germany said it will allow energy companies to hand back certain offshore wind leases that were awarded at high prices in recent years.",
         "source": "gCaptain"
       }
     }
