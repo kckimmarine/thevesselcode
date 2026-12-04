@@ -1,21 +1,24 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T02:34:02.414Z",
-    "benchmarkAsOf": "2026-12-02",
+    "generatedAt": "2026-12-04T11:23:53.433Z",
+    "updatedAt": "2026-12-04T11:23:53.419Z",
+    "benchmarkAsOf": "2026-12-04",
     "fetchStatus": "partial",
     "rssErrors": [
       "Maritime Executive: HTTP 404"
     ],
     "marketErrors": [
-      "indices: set OILPRICE_API_KEY for live Baltic benchmarks"
+      "MGO_05S_KRPUS_USD: HTTP 400",
+      "BALTIC_DIRTY_TANKER_INDEX: HTTP 400",
+      "BALTIC_CLEAN_TANKER_INDEX: HTTP 400"
     ],
     "source": "TVC Market Desk · RSS aggregation",
     "dataSources": {
-      "bunker": "OilPriceAPI · market_reporting",
-      "indices": "cached (set OILPRICE_API_KEY for live indices)"
+      "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
+      "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Market as of 2026-12-02",
-    "updatedLabelKo": "2026-12-02 기준 시장가"
+    "updatedLabelEn": "Dec 4",
+    "updatedLabelKo": "12월 4일"
   },
   "bunker": {
     "hubs": [
@@ -73,11 +76,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 830.5,
-        "deltaPct": 0,
-        "asOf": "2026-12-01T17:00:00.000Z",
+        "priceUsdMt": 863,
+        "deltaPct": 3.91,
+        "asOf": "2026-12-03T17:00:00.000Z",
         "source": "market_reporting",
-        "provider": "OilPriceAPI"
+        "provider": "OilPriceAPI",
+        "previousPriceUsdMt": 830.5,
+        "comparisonAsOf": "2026-12-01T17:00:00.000Z"
       },
       {
         "port": "Singapore",
@@ -85,11 +90,13 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 1073.5,
-        "deltaPct": 0,
-        "asOf": "2026-12-01T17:00:00.000Z",
+        "priceUsdMt": 1093.5,
+        "deltaPct": 1.86,
+        "asOf": "2026-12-03T17:00:00.000Z",
         "source": "market_reporting",
-        "provider": "OilPriceAPI"
+        "provider": "OilPriceAPI",
+        "previousPriceUsdMt": 1073.5,
+        "comparisonAsOf": "2026-12-01T17:00:00.000Z"
       },
       {
         "port": "Singapore",
@@ -97,11 +104,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 602.5,
-        "deltaPct": 0,
-        "asOf": "2026-12-01T17:00:00.000Z",
+        "priceUsdMt": 605.5,
+        "deltaPct": 0.5,
+        "asOf": "2026-12-03T17:00:00.000Z",
         "source": "market_reporting",
-        "provider": "OilPriceAPI"
+        "provider": "OilPriceAPI",
+        "previousPriceUsdMt": 602.5,
+        "comparisonAsOf": "2026-12-01T17:00:00.000Z"
       },
       {
         "port": "Rotterdam",
@@ -109,11 +118,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 682,
-        "deltaPct": 0,
-        "asOf": "2026-12-01T17:00:00.000Z",
+        "priceUsdMt": 668.5,
+        "deltaPct": -1.98,
+        "asOf": "2026-12-03T17:00:00.000Z",
         "source": "market_reporting",
-        "provider": "OilPriceAPI"
+        "provider": "OilPriceAPI",
+        "previousPriceUsdMt": 682,
+        "comparisonAsOf": "2026-12-01T17:00:00.000Z"
       },
       {
         "port": "Rotterdam",
@@ -121,11 +132,13 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 1077,
-        "deltaPct": 0,
-        "asOf": "2026-12-01T17:00:00.000Z",
+        "priceUsdMt": 1086.5,
+        "deltaPct": 0.88,
+        "asOf": "2026-12-03T17:00:00.000Z",
         "source": "market_reporting",
-        "provider": "OilPriceAPI"
+        "provider": "OilPriceAPI",
+        "previousPriceUsdMt": 1077,
+        "comparisonAsOf": "2026-12-01T17:00:00.000Z"
       },
       {
         "port": "Rotterdam",
@@ -133,11 +146,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 562.5,
-        "deltaPct": 0,
-        "asOf": "2026-12-01T17:00:00.000Z",
+        "priceUsdMt": 575,
+        "deltaPct": 2.22,
+        "asOf": "2026-12-03T17:00:00.000Z",
         "source": "market_reporting",
-        "provider": "OilPriceAPI"
+        "provider": "OilPriceAPI",
+        "previousPriceUsdMt": 562.5,
+        "comparisonAsOf": "2026-12-01T17:00:00.000Z"
       },
       {
         "port": "Busan",
@@ -145,11 +160,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 850,
-        "deltaPct": 0,
-        "asOf": "2026-12-02T00:00:00.000Z",
+        "priceUsdMt": 820,
+        "deltaPct": -3.53,
+        "asOf": "2026-12-03T00:00:00.000Z",
         "source": "market_reporting",
-        "provider": "OilPriceAPI"
+        "provider": "OilPriceAPI",
+        "previousPriceUsdMt": 850,
+        "comparisonAsOf": "2026-12-02T00:00:00.000Z"
       },
       {
         "port": "Busan",
@@ -157,11 +174,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 680,
-        "deltaPct": 0,
-        "asOf": "2026-12-02T00:00:00.000Z",
+        "priceUsdMt": 620,
+        "deltaPct": -8.82,
+        "asOf": "2026-12-03T00:00:00.000Z",
         "source": "market_reporting",
-        "provider": "OilPriceAPI"
+        "provider": "OilPriceAPI",
+        "previousPriceUsdMt": 680,
+        "comparisonAsOf": "2026-12-02T00:00:00.000Z"
       },
       {
         "port": "Houston",
@@ -169,11 +188,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 743,
-        "deltaPct": 0,
-        "asOf": "2026-12-01T17:00:00.000Z",
+        "priceUsdMt": 761,
+        "deltaPct": 2.42,
+        "asOf": "2026-12-03T17:00:00.000Z",
         "source": "market_reporting",
-        "provider": "OilPriceAPI"
+        "provider": "OilPriceAPI",
+        "previousPriceUsdMt": 743,
+        "comparisonAsOf": "2026-12-01T17:00:00.000Z"
       },
       {
         "port": "Houston",
@@ -181,11 +202,13 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 1172,
-        "deltaPct": 0,
-        "asOf": "2026-12-01T17:00:00.000Z",
+        "priceUsdMt": 1153,
+        "deltaPct": -1.62,
+        "asOf": "2026-12-03T17:00:00.000Z",
         "source": "market_reporting",
-        "provider": "OilPriceAPI"
+        "provider": "OilPriceAPI",
+        "previousPriceUsdMt": 1172,
+        "comparisonAsOf": "2026-12-01T17:00:00.000Z"
       },
       {
         "port": "Houston",
@@ -193,35 +216,52 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 508.5,
-        "deltaPct": 0,
-        "asOf": "2026-12-01T17:00:00.000Z",
+        "priceUsdMt": 538,
+        "deltaPct": 5.8,
+        "asOf": "2026-12-03T17:00:00.000Z",
         "source": "market_reporting",
-        "provider": "OilPriceAPI"
+        "provider": "OilPriceAPI",
+        "previousPriceUsdMt": 508.5,
+        "comparisonAsOf": "2026-12-01T17:00:00.000Z"
+      },
+      {
+        "port": "Busan",
+        "gradeKey": "LSMGO",
+        "gradeLabel": "LSMGO",
+        "fuel": "LSMGO",
+        "defaultDensity": 850,
+        "priceUsdMt": 751.48,
+        "deltaPct": -1.25,
+        "asOf": "2026-12-04T05:00:00.000Z",
+        "source": "Energy benchmark proxy (indicative)",
+        "provider": "Yahoo Finance",
+        "indicative": true,
+        "benchmarkSymbol": "HO=F",
+        "benchmarkPrice": 3.5452001094818115
       }
     ]
   },
   "indices": {
     "bdi": {
-      "value": 3049,
-      "deltaPct": -0.97,
+      "value": 3229,
+      "deltaPct": 5.9,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-01T18:45:29.698Z"
+      "asOf": "2026-12-03T15:45:12.334Z"
     },
     "capesizeTc": {
-      "value": 4742,
-      "deltaPct": -2.15,
+      "value": 5155,
+      "deltaPct": 8.71,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-01T18:45:30.534Z"
+      "asOf": "2026-12-03T15:45:12.397Z"
     },
     "panamaxTc": {
-      "value": 2368,
-      "deltaPct": 0.98,
+      "value": 2438,
+      "deltaPct": 2.96,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-01T18:45:31.185Z"
+      "asOf": "2026-12-03T15:45:12.507Z"
     },
     "bdti": {
       "value": 1185,
@@ -234,274 +274,274 @@
   },
   "news": [
     {
-      "title": "LNG Carrier Struck by Projectile in Strait of Hormuz",
-      "link": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/",
-      "pubDate": "Wed, 02 Dec 2026 21:15:21 +0000",
-      "source": "gCaptain",
+      "title": "Splash Crew latest: Freezing seafarers, $3.35 hourly wages and a captain turned entrepreneur",
+      "link": "https://splash247.com/splash-crew-latest-freezing-seafarers-3-35-hourly-wages-and-a-captain-turned-entrepreneur/",
+      "pubDate": "Fri, 04 Dec 2026 09:25:55 +0000",
+      "source": "Splash247",
       "category": "Trade",
-      "summary": "A liquefied natural gas carrier has been struck by an unidentified projectile while exiting the Strait of Hormuz, marking the second reported attack on a tanker transiting the strategic waterway...",
+      "summary": "A desperate appeal sent directly to Splash Crew by seafarers stranded aboard an offshore vessel in Turkey provides a particularly grim illustration of the human cost of shipping’s growing abandonment crisis. Crewmembers aboard the GSP Falcon have spent more than six months withou",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/08/2026-07-31T061146Z_355163413_RC2ROMAOX291_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x522.jpg",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/02/Ministry-of-Defense-Ukraine.jpeg",
       "en": {
-        "headline": "LNG Carrier Struck by Projectile in Strait of Hormuz",
-        "summary": "A liquefied natural gas carrier has been struck by an unidentified projectile while exiting the Strait of Hormuz, marking the second reported attack on a tanker transiting the strategic waterway...",
-        "source": "gCaptain"
+        "headline": "Splash Crew latest: Freezing seafarers, $3.35 hourly wages and a captain turned entrepreneur",
+        "summary": "A desperate appeal sent directly to Splash Crew by seafarers stranded aboard an offshore vessel in Turkey provides a particularly grim illustration of the human cost of shipping’s growing abandonment crisis. Crewmembers aboard the GSP Falcon have spent more than six months withou",
+        "source": "Splash247"
       }
     },
     {
-      "title": "EU Releases Stateless Shadow Fleet Tanker Following Landmark Indian Ocean Boarding",
-      "link": "https://gcaptain.com/eu-releases-stateless-shadow-fleet-tanker-following-landmark-indian-ocean-boarding/",
-      "pubDate": "Wed, 02 Dec 2026 18:16:47 +0000",
-      "source": "gCaptain",
+      "title": "Germany moves to let developers hand back offshore wind sites",
+      "link": "https://splash247.com/germany-moves-to-let-developers-hand-back-offshore-wind-sites/",
+      "pubDate": "Fri, 04 Dec 2026 09:00:00 +0000",
+      "source": "Splash247",
       "category": "Trade",
-      "summary": "European Union naval forces have released a sanctioned oil tanker after confirming it was operating without nationality during a landmark boarding in the Arabian Sea, offering new insight into how...",
+      "summary": "The German government has approved proposed changes to its offshore wind legislation that would allow developers to relinquish previously awarded sites and pave the way for a new series of auctions. The legislative package, put forward by economy and energy minister Katherina Rei",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 8,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HYeZzc1WgAAoehl.jpeg",
+      "hoursAgo": 2,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2024/07/RWE-off-wind.jpg",
       "en": {
-        "headline": "EU Releases Stateless Shadow Fleet Tanker Following Landmark Indian Ocean Boarding",
-        "summary": "European Union naval forces have released a sanctioned oil tanker after confirming it was operating without nationality during a landmark boarding in the Arabian Sea, offering new insight into how...",
-        "source": "gCaptain"
+        "headline": "Germany moves to let developers hand back offshore wind sites",
+        "summary": "The German government has approved proposed changes to its offshore wind legislation that would allow developers to relinquish previously awarded sites and pave the way for a new series of auctions. The legislative package, put forward by economy and energy minister Katherina Rei",
+        "source": "Splash247"
       }
     },
     {
-      "title": "IMO Identifies Nearly 600 Ships Flying False Flags as Maritime Fraud Expands",
-      "link": "https://gcaptain.com/imo-identifies-nearly-600-ships-flying-false-flags-as-maritime-fraud-expands/",
-      "pubDate": "Wed, 02 Dec 2026 18:10:49 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The International Maritime Organization (IMO) has identified 587 vessels flying false flags, highlighting the growing scale of fraudulent ship registration as Western governments step up efforts to disrupt Russia&#8217;s shadow...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 8,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HYeZzIIWQAAHD3u.jpeg",
-      "en": {
-        "headline": "IMO Identifies Nearly 600 Ships Flying False Flags as Maritime Fraud Expands",
-        "summary": "The International Maritime Organization (IMO) has identified 587 vessels flying false flags, highlighting the growing scale of fraudulent ship registration as Western governments step up efforts to disrupt Russia&#8217;s shadow...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Onboard Carbon Capture Works at Sea, but Economics Remain a Hurdle",
-      "link": "https://gcaptain.com/onboard-carbon-capture-works-at-sea-but-economics-remain-a-hurdle/",
-      "pubDate": "Wed, 02 Dec 2026 17:59:22 +0000",
-      "source": "gCaptain",
+      "title": "IMO climate talks go backwards as petrostates tighten their grip",
+      "link": "https://splash247.com/imo-climate-talks-go-backwards-as-petrostates-tighten-their-grip/",
+      "pubDate": "Fri, 04 Dec 2026 07:30:53 +0000",
+      "source": "Splash247",
       "category": "Carbon",
-      "summary": "Onboard carbon capture technology has proven effective on ships operating in commercial service, but high energy requirements, limited shoreside infrastructure and regulatory uncertainty continue to stand in the way of...",
+      "summary": "Two weeks of fractious negotiations at the International Maritime Organization’s (IMO) headquarters in London have left shipping’s decarbonisation ambitions in tatters, with the industry facing another year of regulatory uncertainty and the prospect of a watered-down global clima",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 8,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/Shipboard-carbon-caption-800x592.jpeg",
+      "hoursAgo": 3,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/04/Jack-Hall-PA-Media-Assignments-2.jpg",
       "en": {
-        "headline": "Onboard Carbon Capture Works at Sea, but Economics Remain a Hurdle",
-        "summary": "Onboard carbon capture technology has proven effective on ships operating in commercial service, but high energy requirements, limited shoreside infrastructure and regulatory uncertainty continue to stand in the way of...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Lloyd’s Register Advisory Assessment Finds Propspeed Propeller Coating Reduced Performance Degradation and Fuel Consumption",
-      "link": "https://gcaptain.com/lloyds-register-advisory-assessment-finds-propspeed-propeller-coating-reduced-performance-degradation-and-fuel-consumption/",
-      "pubDate": "Wed, 02 Dec 2026 17:54:10 +0000",
-      "source": "gCaptain",
-      "category": "Bunker",
-      "summary": "Six-Month, Side-by-Side Comparison Aboard Jumbo’s M/V Fairmaster Records 1.8 Percentage Point Performance-Retention Benefit in Relative Main-Engine Fuel Consumption Propspeed, a global specialist in foul-release coating systems for propellers, announced today...",
-      "tag": "Bunker",
-      "tagClass": "",
-      "hoursAgo": 8,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/Jumbo-M_V-Fairmaster-800x533.jpeg",
-      "en": {
-        "headline": "Lloyd’s Register Advisory Assessment Finds Propspeed Propeller Coating Reduced Performance Degradation and Fuel Consumption",
-        "summary": "Six-Month, Side-by-Side Comparison Aboard Jumbo’s M/V Fairmaster Records 1.8 Percentage Point Performance-Retention Benefit in Relative Main-Engine Fuel Consumption Propspeed, a global specialist in foul-release coating systems for propellers, announced today...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Trump’s Russian Diesel Deal Falters as Tanker Sails Away From U.S.",
-      "link": "https://gcaptain.com/trumps-russian-diesel-deal-falters-as-tanker-sails-away-from-u-s/",
-      "pubDate": "Wed, 02 Dec 2026 17:49:58 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "By Will Kubzansky, Shariq Khan and Jack Wittels (Bloomberg) &#8212; A tanker loaded with Russian diesel accelerated away from the patch of international waters east of New York where it was...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 8,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/09/shutterstock_2507213927-800x450.jpg",
-      "en": {
-        "headline": "Trump’s Russian Diesel Deal Falters as Tanker Sails Away From U.S.",
-        "summary": "By Will Kubzansky, Shariq Khan and Jack Wittels (Bloomberg) &#8212; A tanker loaded with Russian diesel accelerated away from the patch of international waters east of New York where it was...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Seaspan Acquires Ontario Shipyards in Major Expansion of Canadian Shipbuilding Capacity",
-      "link": "https://gcaptain.com/seaspan-acquires-ontario-shipyards-in-major-expansion-of-canadian-shipbuilding-capacity/",
-      "pubDate": "Wed, 02 Dec 2026 17:45:57 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a landmark deal that significantly expands its national footprint and positions the company to capitalize on growing Canadian defense and maritime infrastructure...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 8,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/Ontario-shipyards-800x600.jpg",
-      "en": {
-        "headline": "Seaspan Acquires Ontario Shipyards in Major Expansion of Canadian Shipbuilding Capacity",
-        "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a landmark deal that significantly expands its national footprint and positions the company to capitalize on growing Canadian defense and maritime infrastructure...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "ABS Rolls Out Classification Requirements for Unmanned Surface Vessels",
-      "link": "https://gcaptain.com/abs-rolls-out-classification-requirements-for-unmanned-surface-vessels/",
-      "pubDate": "Wed, 02 Dec 2026 17:37:28 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The American Bureau of Shipping (ABS) has published dedicated requirements for unmanned surface vessels (USVs), establishing a new framework for the classification and certification of commercial and government vessels designed...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 8,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/05/Task-Force-59-800x533.jpg",
-      "en": {
-        "headline": "ABS Rolls Out Classification Requirements for Unmanned Surface Vessels",
-        "summary": "The American Bureau of Shipping (ABS) has published dedicated requirements for unmanned surface vessels (USVs), establishing a new framework for the classification and certification of commercial and government vessels designed...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Western Allies to Weigh More Ship Boardings to Disrupt Russia&#8217;s Shadow Fleet",
-      "link": "https://gcaptain.com/western-allies-to-weigh-more-ship-boardings-to-disrupt-russias-shadow-fleet/",
-      "pubDate": "Wed, 02 Dec 2026 17:33:07 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Western allies will consider stepping up boarding operations and inspections at sea to disrupt Russia's \"shadow fleet\" of oil tankers, according to a note prepared for a ministerial meeting on Friday, a move that could increase tensions with Moscow.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 9,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HYeZzc1WgAAoehl.jpeg",
-      "en": {
-        "headline": "Western Allies to Weigh More Ship Boardings to Disrupt Russia&#8217;s Shadow Fleet",
-        "summary": "Western allies will consider stepping up boarding operations and inspections at sea to disrupt Russia's \"shadow fleet\" of oil tankers, according to a note prepared for a ministerial meeting on Friday, a move that could increase tensions with Moscow.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Russian Shadow Fleet Tanker Strikes Bridge, Temporarily Shutting Dardanelles to Shipping",
-      "link": "https://gcaptain.com/russian-shadow-fleet-tanker-strikes-bridge-temporarily-shutting-dardanelles-to-shipping/",
-      "pubDate": "Wed, 02 Dec 2026 17:31:43 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "A sanctioned Russian oil tanker struck a pier of Turkey’s 1915 Çanakkale Bridge before running aground on Tuesday, temporarily shutting the Dardanelles to shipping. The 274-meter, Russian-flagged Senator was sailing...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 9,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HYeuOSYWgAEbFSg.jpeg",
-      "en": {
-        "headline": "Russian Shadow Fleet Tanker Strikes Bridge, Temporarily Shutting Dardanelles to Shipping",
-        "summary": "A sanctioned Russian oil tanker struck a pier of Turkey’s 1915 Çanakkale Bridge before running aground on Tuesday, temporarily shutting the Dardanelles to shipping. The 274-meter, Russian-flagged Senator was sailing...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Tsakos deepens shuttle tanker play with fresh order",
-      "link": "https://splash247.com/tsakos-deepens-shuttle-tanker-play-with-fresh-order/",
-      "pubDate": "Wed, 02 Dec 2026 17:04:49 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Greek tanker owner Tsakos Energy Navigation (TEN) is expanding its presence in the offshore loading market with another shuttle tanker newbuilding in South Korea, backed by long-term employment. The New York-listed company has confirmed an order for a DP2 suezmax unit for deliver",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 9,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2025/03/Tsakos-shuttle-tanker-Porto.jpg",
-      "en": {
-        "headline": "Tsakos deepens shuttle tanker play with fresh order",
-        "summary": "Greek tanker owner Tsakos Energy Navigation (TEN) is expanding its presence in the offshore loading market with another shuttle tanker newbuilding in South Korea, backed by long-term employment. The New York-listed company has confirmed an order for a DP2 suezmax unit for deliver",
+        "headline": "IMO climate talks go backwards as petrostates tighten their grip",
+        "summary": "Two weeks of fractious negotiations at the International Maritime Organization’s (IMO) headquarters in London have left shipping’s decarbonisation ambitions in tatters, with the industry facing another year of regulatory uncertainty and the prospect of a watered-down global clima",
         "source": "Splash247"
       }
     },
     {
-      "title": "Botas bolsters LNG shipping capacity with Mercuria deal",
-      "link": "https://splash247.com/botas-bolsters-lng-shipping-capacity-with-mercuria-deal/",
-      "pubDate": "Wed, 02 Dec 2026 17:03:32 +0000",
+      "title": "UN chief warns shipping insecurity risks fuelling further global conflict",
+      "link": "https://splash247.com/un-chief-warns-shipping-insecurity-risks-fuelling-further-global-conflict/",
+      "pubDate": "Fri, 04 Dec 2026 07:15:33 +0000",
       "source": "Splash247",
       "category": "Trade",
-      "summary": "Turkey’s state-owned energy company Botas has struck a three-year LNG carrier charter deal with Swiss commodities trading giant Mercuria as it continues to build out its gas shipping business. The deal was signed at the World LNG Summit in Istanbul, Turkey’s Ministry of Energy an",
+      "summary": "The growing threats to merchant shipping took centre stage at the United Nations Security Council yesterday, with UN secretary-general António Guterres warning that disruption to maritime trade risks sowing the seeds of further conflict around the world. The high-level debate, co",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 9,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/10/Botas-LNG.jpg",
+      "hoursAgo": 4,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg",
       "en": {
-        "headline": "Botas bolsters LNG shipping capacity with Mercuria deal",
-        "summary": "Turkey’s state-owned energy company Botas has struck a three-year LNG carrier charter deal with Swiss commodities trading giant Mercuria as it continues to build out its gas shipping business. The deal was signed at the World LNG Summit in Istanbul, Turkey’s Ministry of Energy an",
+        "headline": "UN chief warns shipping insecurity risks fuelling further global conflict",
+        "summary": "The growing threats to merchant shipping took centre stage at the United Nations Security Council yesterday, with UN secretary-general António Guterres warning that disruption to maritime trade risks sowing the seeds of further conflict around the world. The high-level debate, co",
         "source": "Splash247"
       }
     },
     {
-      "title": "Malaysian liner MTT books four more newbuilds in China",
-      "link": "https://splash247.com/malaysian-liner-mtt-books-four-more-newbuilds-in-china/",
-      "pubDate": "Wed, 02 Dec 2026 16:25:11 +0000",
+      "title": "Splash Wrap: Another year of uncertainty beckons",
+      "link": "https://splash247.com/splash-wrap-another-year-of-uncertainty-beckons/",
+      "pubDate": "Fri, 04 Dec 2026 07:00:10 +0000",
       "source": "Splash247",
-      "category": "S&P",
-      "summary": "Malaysian liner operator MTT Shipping and Logistics has stepped up its fleet expansion programme with contracts for four feeder containerships in China, taking its newbuilding tally to 16 vessels. The Bursa Malaysia-listed company has selected Linhai Huipu Shipbuilding to build t",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 10,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/06/MTT-Shipping.jpg",
+      "category": "Carbon",
+      "summary": "Shipping looks set to enter 2027 with precious little clarity over either its trading routes or its future fuels. Acrimony at the International Maritime Organization’s (IMO) headquarters in London this week saw accusations of an “oil mafia” holding up shipping’s decarbonisation l",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 4,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Lame-duck-Jack-Hall.jpg",
       "en": {
-        "headline": "Malaysian liner MTT books four more newbuilds in China",
-        "summary": "Malaysian liner operator MTT Shipping and Logistics has stepped up its fleet expansion programme with contracts for four feeder containerships in China, taking its newbuilding tally to 16 vessels. The Bursa Malaysia-listed company has selected Linhai Huipu Shipbuilding to build t",
+        "headline": "Splash Wrap: Another year of uncertainty beckons",
+        "summary": "Shipping looks set to enter 2027 with precious little clarity over either its trading routes or its future fuels. Acrimony at the International Maritime Organization’s (IMO) headquarters in London this week saw accusations of an “oil mafia” holding up shipping’s decarbonisation l",
         "source": "Splash247"
       }
     },
     {
-      "title": "Norwegian offshore supply base workers end two-week dispute",
-      "link": "https://splash247.com/norwegian-offshore-supply-base-workers-end-two-week-dispute/",
-      "pubDate": "Wed, 02 Dec 2026 13:00:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Workers at Norwegian offshore logistics hub Coast Center Base (CCB) in Ågotnes have reached a wage agreement with management, ending a work-to-rule slowdown that disrupted operations for more than two weeks. Trade union Styrke said its local branch secured a new wage settlement a",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 13,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Offshore-base-CCB-Agotnes.jpg",
-      "en": {
-        "headline": "Norwegian offshore supply base workers end two-week dispute",
-        "summary": "Workers at Norwegian offshore logistics hub Coast Center Base (CCB) in Ågotnes have reached a wage agreement with management, ending a work-to-rule slowdown that disrupted operations for more than two weeks. Trade union Styrke said its local branch secured a new wage settlement a",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "NextGeo bags $54m offshore survey deal in Mediterranean",
-      "link": "https://splash247.com/nextgeo-bags-54m-offshore-survey-deal-in-mediterranean/",
-      "pubDate": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "title": "Driest November on record forces Panama Canal to backtrack",
+      "link": "https://splash247.com/driest-november-on-record-forces-panama-canal-to-backtrack/",
+      "pubDate": "Fri, 04 Dec 2026 06:45:29 +0000",
       "source": "Splash247",
       "category": "Trade",
-      "summary": "Italian offshore survey specialist Next Geosolutions has secured a contract worth approximately €50m ($54.3m) for a major subsea electricity interconnection project in the Eastern Mediterranean. The contract, awarded by an unnamed international power infrastructure operator, cove",
+      "summary": "Less than a month after restoring its maximum allowable draught, the Panama Canal is reimposing restrictions on shipping following the driest November in the waterway’s recorded history, with meteorologists warning that the worst effects of El Niño could still lie ahead. The Pana",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 14,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2025/07/ng-worker-nextgeo.jpg",
+      "hoursAgo": 4,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2023/08/Panama-Canal-MSC.jpg",
       "en": {
-        "headline": "NextGeo bags $54m offshore survey deal in Mediterranean",
-        "summary": "Italian offshore survey specialist Next Geosolutions has secured a contract worth approximately €50m ($54.3m) for a major subsea electricity interconnection project in the Eastern Mediterranean. The contract, awarded by an unnamed international power infrastructure operator, cove",
+        "headline": "Driest November on record forces Panama Canal to backtrack",
+        "summary": "Less than a month after restoring its maximum allowable draught, the Panama Canal is reimposing restrictions on shipping following the driest November in the waterway’s recorded history, with meteorologists warning that the worst effects of El Niño could still lie ahead. The Pana",
         "source": "Splash247"
       }
     },
     {
-      "title": "EU Payments for Russian LNG Near €50 Billion as Import Ban Approaches",
-      "link": "https://gcaptain.com/eu-payments-for-russian-lng-near-e50-billion-as-import-ban-approaches/",
-      "pubDate": "Wed, 02 Dec 2026 11:45:58 +0000",
+      "title": "Paris talks target shadow fleet as Russia fast-tracks reflagging",
+      "link": "https://splash247.com/paris-talks-target-shadow-fleet-as-russia-fast-tracks-reflagging/",
+      "pubDate": "Fri, 04 Dec 2026 06:30:55 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Britain and France will host a major international conference in Paris today aimed at stepping up the fight against Russia’s shadow fleet, as Moscow moves to accelerate the registration of ships under its own flag and growing numbers of sanctioned tankers divert around Great Brit",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/12/Oil-is-War-Greenpeace.jpg",
+      "en": {
+        "headline": "Paris talks target shadow fleet as Russia fast-tracks reflagging",
+        "summary": "Britain and France will host a major international conference in Paris today aimed at stepping up the fight against Russia’s shadow fleet, as Moscow moves to accelerate the registration of ships under its own flag and growing numbers of sanctioned tankers divert around Great Brit",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Open-hatch bulker capacity set to double",
+      "link": "https://splash247.com/open-hatch-bulker-capacity-set-to-double/",
+      "pubDate": "Fri, 04 Dec 2026 06:00:00 +0000",
+      "source": "Splash247",
+      "category": "Dry Bulk",
+      "summary": "China’s emergence as a major exporter of dry bulk and breakbulk cargoes is driving a revival of open-hatch bulkers, with the next generation of ships threatening to blur the boundaries between several traditional shipping sectors. Research published this week by BRS Shipbrokers s",
+      "tag": "Dry Bulk",
+      "tagClass": "tag-trade",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2023/09/Grieg-Maritime-Group-open-hatch-newbuild.jpg",
+      "en": {
+        "headline": "Open-hatch bulker capacity set to double",
+        "summary": "China’s emergence as a major exporter of dry bulk and breakbulk cargoes is driving a revival of open-hatch bulkers, with the next generation of ships threatening to blur the boundaries between several traditional shipping sectors. Research published this week by BRS Shipbrokers s",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "China’s limestone export boom opens new trade for panamaxes",
+      "link": "https://splash247.com/chinas-limestone-export-boom-opens-new-trade-for-panamaxes/",
+      "pubDate": "Fri, 04 Dec 2026 05:30:07 +0000",
+      "source": "Splash247",
+      "category": "Carbon",
+      "summary": "China’s emergence as a major limestone exporter is creating new employment opportunities for panamaxes and kamsarmaxes as the war in the Middle East redraws the map of another dry bulk trade. China loaded 7.11m tonnes of limestone for overseas markets in the first 11 months of 20",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2020/07/ningbo-marine-old-panamax.jpg",
+      "en": {
+        "headline": "China’s limestone export boom opens new trade for panamaxes",
+        "summary": "China’s emergence as a major limestone exporter is creating new employment opportunities for panamaxes and kamsarmaxes as the war in the Middle East redraws the map of another dry bulk trade. China loaded 7.11m tonnes of limestone for overseas markets in the first 11 months of 20",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "MSC and ZIM face US fines over undisclosed shipping pact",
+      "link": "https://splash247.com/msc-and-zim-face-us-fines-over-undisclosed-shipping-pact/",
+      "pubDate": "Fri, 04 Dec 2026 03:00:53 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Mediterranean Shipping Co (MSC) and Israel’s ZIM face potentially substantial fines in the US over allegations the two carriers operated under a far more extensive cooperation agreement than the one disclosed to regulators. The Federal Maritime Commission (FMC) has launched enfor",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/04/MSC-Port-of-New-Orleans.jpg",
+      "en": {
+        "headline": "MSC and ZIM face US fines over undisclosed shipping pact",
+        "summary": "Mediterranean Shipping Co (MSC) and Israel’s ZIM face potentially substantial fines in the US over allegations the two carriers operated under a far more extensive cooperation agreement than the one disclosed to regulators. The Federal Maritime Commission (FMC) has launched enfor",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Global Shipping Carbon Tax in Jeopardy as London Talks Stall",
+      "link": "https://gcaptain.com/global-shipping-carbon-tax-in-jeopardy-as-london-talks-stall/",
+      "pubDate": "Thu, 03 Dec 2026 20:19:41 +0000",
       "source": "gCaptain",
-      "category": "S&P",
-      "summary": "The European Union is on course to spend an estimated €10.3 billion on liquefied natural gas from Russia’s Yamal project in 2026 through November, marking another year of heavy purchases just weeks before the bloc’s long-awaited import ban takes effect.",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 14,
-      "imageUrl": "https://images.unsplash.com/photo-1494412574643-7cec40c5a2bf?auto=format&fit=crop&w=800&q=80",
+      "category": "Carbon",
+      "summary": "Plans for a global carbon tax on shipping are looking increasingly fragile, with little sign the industry’s regulator is gearing up to adopt new rules as it meets to discuss greenhouse gas emissions.",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 15,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/07/IMO-Council-800x450.jpg",
       "en": {
-        "headline": "EU Payments for Russian LNG Near €50 Billion as Import Ban Approaches",
-        "summary": "The European Union is on course to spend an estimated €10.3 billion on liquefied natural gas from Russia’s Yamal project in 2026 through November, marking another year of heavy purchases just weeks before the bloc’s long-awaited import ban takes effect.",
+        "headline": "Global Shipping Carbon Tax in Jeopardy as London Talks Stall",
+        "summary": "Plans for a global carbon tax on shipping are looking increasingly fragile, with little sign the industry’s regulator is gearing up to adopt new rules as it meets to discuss greenhouse gas emissions.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Coast Guard Turns to Commercial Shipbuilding Model for 11 New Domestic Icebreakers",
+      "link": "https://gcaptain.com/coast-guard-turns-to-commercial-shipbuilding-model-for-11-new-domestic-icebreakers/",
+      "pubDate": "Thu, 03 Dec 2026 20:06:05 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The U.S. Coast Guard plans to launch a competition in 2027 to build 11 new medium domestic icebreakers, adopting a commercial shipbuilding acquisition model similar to that used by the...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 15,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/RENEW-icebreaking.jpg",
+      "en": {
+        "headline": "Coast Guard Turns to Commercial Shipbuilding Model for 11 New Domestic Icebreakers",
+        "summary": "The U.S. Coast Guard plans to launch a competition in 2027 to build 11 new medium domestic icebreakers, adopting a commercial shipbuilding acquisition model similar to that used by the...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Panama Canal Cuts Draft Limit After Record-Low November Rainfall",
+      "link": "https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/",
+      "pubDate": "Thu, 03 Dec 2026 19:14:10 +0000",
+      "source": "gCaptain",
+      "category": "Dry Bulk",
+      "summary": "The Panama Canal Authority (ACP) is reinstating vessel draft restrictions less than a month after restoring full draft capacity at its Neopanamax locks, following exceptionally low rainfall that has renewed...",
+      "tag": "Dry Bulk",
+      "tagClass": "tag-trade",
+      "hoursAgo": 16,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/Neopanamax-locks.jpg",
+      "en": {
+        "headline": "Panama Canal Cuts Draft Limit After Record-Low November Rainfall",
+        "summary": "The Panama Canal Authority (ACP) is reinstating vessel draft restrictions less than a month after restoring full draft capacity at its Neopanamax locks, following exceptionally low rainfall that has renewed...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
+      "link": "https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding/",
+      "pubDate": "Thu, 03 Dec 2026 17:25:15 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "More than five months after British forces seized the sanctioned oil tanker&#160;Smyrtos&#160;in the English Channel, the vessel remains anchored off England’s southern coast with more than 113,000 metric tons of...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 17,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/Smyrtos-seizure-UK-800x533.jpeg",
+      "en": {
+        "headline": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
+        "summary": "More than five months after British forces seized the sanctioned oil tanker&#160;Smyrtos&#160;in the English Channel, the vessel remains anchored off England’s southern coast with more than 113,000 metric tons of...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Growing Ship Traffic Signals Acceptance of Iran’s Hormuz Toll Scheme",
+      "link": "https://gcaptain.com/people-are-willing-to-accept-the-iranian-traffic-system-lloyds-list-intelligence/",
+      "pubDate": "Thu, 03 Dec 2026 17:23:57 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Growing traffic on the Iranian-controlled northern route through the Strait of Hormuz signals wider acceptance of Tehran's toll scheme, according to Lloyd's List Intelligence.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 17,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/2026-06-18T090209Z_101156291_RC2TVKAQ3PYI_RTRMADP_3_IRAN-CRISIS-SHIPPING-ASIA-800x450.jpg",
+      "en": {
+        "headline": "Growing Ship Traffic Signals Acceptance of Iran’s Hormuz Toll Scheme",
+        "summary": "Growing traffic on the Iranian-controlled northern route through the Strait of Hormuz signals wider acceptance of Tehran's toll scheme, according to Lloyd's List Intelligence.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Germany Allows Energy Majors to Hand Back Costly Wind Leases",
+      "link": "https://gcaptain.com/germany-allows-energy-majors-to-hand-back-costly-wind-leases/",
+      "pubDate": "Thu, 03 Dec 2026 17:17:12 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Germany said it will allow energy companies to hand back certain offshore wind leases that were awarded at high prices in recent years.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 18,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/08/shutterstock_1091969441.jpg",
+      "en": {
+        "headline": "Germany Allows Energy Majors to Hand Back Costly Wind Leases",
+        "summary": "Germany said it will allow energy companies to hand back certain offshore wind leases that were awarded at high prices in recent years.",
         "source": "gCaptain"
       }
     }
