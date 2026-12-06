@@ -1,11 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T03:39:28.994Z",
-    "updatedAt": "2026-12-06T03:39:28.981Z",
+    "generatedAt": "2026-12-06T16:05:24.051Z",
+    "updatedAt": "2026-12-06T16:05:24.041Z",
     "benchmarkAsOf": "2026-12-04",
     "fetchStatus": "partial",
     "rssErrors": [
-      "Maritime Executive: HTTP 404"
+      "Maritime Executive: HTTP 404",
+      "Splash247: HTTP 415"
     ],
     "marketErrors": [
       "MGO_05S_KRPUS_USD: HTTP 400",
@@ -282,7 +283,7 @@
       "summary": "By&#160;Tassia Sipahutar and Weilun Soon Dec 5, 2026 (Bloomberg) &#8211;Heavy netting covers the empty swimming pool, there’s no-one manning the bars and the corridors are starting to smell moldy. Life...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 6,
+      "hoursAgo": 18,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-11-10T101039Z_1827286936_RC2OGOAIU8DN_RTRMADP_3_CAMBODIA-CRUISE-800x533.jpg",
       "en": {
         "headline": "Bored Crew On Stranded Odyssey Play Waiting Game Off Singapore",
@@ -299,7 +300,7 @@
       "summary": "Dec 5 (Reuters) &#8211; The construction of a part of QatarEnergy&#8217;s North Field gas expansion project will be delayed because shipping disruptions in the Strait of Hormuz, Energy Minister Saad al-Kaabi said on Saturday....",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 6,
+      "hoursAgo": 19,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2022/05/qatar-lng-rig-tanker.jpg",
       "en": {
         "headline": "Hormuz Disruption To Delay Qatar&#8217;s North Field Expansion",
@@ -316,7 +317,7 @@
       "summary": "DUBAI, Dec 5 (Reuters)&#160;&#8211;&#160;An unidentified projectile struck a tanker 18 nautical miles east of Fujairah in the United Arab Emirates, causing a fire that has since been extinguished, the United...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 9,
+      "hoursAgo": 22,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-04T153744Z_2081682655_RC231PA45TOH_RTRMADP_3_IRAN-CRISIS-SHIPPING-EMIRATES-800x446.jpg",
       "en": {
         "headline": "Tanker Struck By Unidentified Projectile Off UAE",
@@ -333,7 +334,7 @@
       "summary": "By Dave Sherwood PLAYA HERRADURA, Cuba, Dec 4 (Reuters)&#160;&#8211;&#160;Thousands of Cubans flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 9,
+      "hoursAgo": 22,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-04T160501Z_1176326101_RC2J0PA0ZPJK_RTRMADP_3_CUBA-SHIPWRECK-800x533.jpg",
       "en": {
         "headline": "Shipwreck Off Cuba Coast Kicks Off &#8216;Treasure&#8217; Hunt",
@@ -350,7 +351,7 @@
       "summary": "By&#160;Bloomberg News Dec 5, 2026 (Bloomberg) &#8211;China’s coast guard said it used a water cannon against a Philippine coast guard ship in the South China Sea on Saturday after it...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 10,
+      "hoursAgo": 22,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/12/2023-12-10T074359Z_1914319304_RC27U4AYI33I_RTRMADP_3_SOUTHCHINASEA-PHILIPPINES.jpg",
       "en": {
         "headline": "China Fires Water Cannon At Philippine Vessel In South China Sea",
@@ -367,7 +368,7 @@
       "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 30,
+      "hoursAgo": 43,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/08/shutterstock_33420973.jpg",
       "en": {
         "headline": "LNG Producers Bet on Floating Export Plants in Rush to Market",
@@ -384,7 +385,7 @@
       "summary": "The International Maritime Organization’s latest attempt to salvage a global shipping emissions agreement has drawn sharp criticism from environmental groups and climate-vulnerable Pacific Island nations, with some warning that the...",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 30,
+      "hoursAgo": 43,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/MEPC85-opening-remarks-800x600.jpg",
       "en": {
         "headline": "Climate Advocates Warn IMO Is Watering Down Landmark Shipping Emissions Deal",
@@ -401,7 +402,7 @@
       "summary": "The capsized tanker&#160;Med Emre&#160;entered Spain’s Port of Cartagena on Friday after completing a weeklong tow across the Mediterranean and passing a critical underwater inspection, paving the way for the removal...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 33,
+      "hoursAgo": 45,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HYtTezSW0AAwPxI-800x450.jpeg",
       "en": {
         "headline": "Capsized Tanker Med Emre Enters Spanish Port",
@@ -418,7 +419,7 @@
       "summary": "U.S. Central Command (CENTCOM) says American forces have destroyed a second Iranian mine-laying maritime drone, underscoring the continuing threat of renewed mining operations in the Strait of Hormuz despite months...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 33,
+      "hoursAgo": 45,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-12.11.43-PM-800x463.jpg",
       "en": {
         "headline": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
@@ -435,7 +436,7 @@
       "summary": "Saronic Technologies has awarded Finnish manufacturing automation specialist Pemamek a $60 million contract to supply automated steel fabrication lines for Port Alpha, its next-generation shipyard under construction in Brownsville, Texas....",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 33,
+      "hoursAgo": 45,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/07/Port_Alpha-2.jpg",
       "en": {
         "headline": "Saronic Advances Port Alpha Shipyard With $60 Million Automation Contract",
@@ -452,7 +453,7 @@
       "summary": "France, the United Kingdom and more than 20 partner nations have agreed to intensify vessel boardings, inspections and sanctions enforcement targeting Russia’s shadow fleet. The agreement emerged Friday from a...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 33,
+      "hoursAgo": 46,
       "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80",
       "en": {
         "headline": "More Than 20 Nations Agree to Step Up Boardings of Russia’s Shadow Fleet",
@@ -469,80 +470,12 @@
       "summary": "The U.S. Maritime Administration (MARAD) on Thursday awarded Captain Leonard Stewart the U.S. Merchant Marine Meritorious Service Medal for his extraordinary leadership during the November 13 sinking of the American-flagged...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 34,
+      "hoursAgo": 46,
       "imageUrl": "https://images.unsplash.com/photo-1569263979104-8659937a0c8c?auto=format&fit=crop&w=800&q=80",
       "en": {
         "headline": "MARAD Honors Riverboat Captain for Heroism in Mississippi River Disaster",
         "summary": "The U.S. Maritime Administration (MARAD) on Thursday awarded Captain Leonard Stewart the U.S. Merchant Marine Meritorious Service Medal for his extraordinary leadership during the November 13 sinking of the American-flagged...",
         "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Splash Crew latest: Freezing seafarers, $3.35 hourly wages and a captain turned entrepreneur",
-      "link": "https://splash247.com/splash-crew-latest-freezing-seafarers-3-35-hourly-wages-and-a-captain-turned-entrepreneur/",
-      "pubDate": "Fri, 04 Dec 2026 09:25:55 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "A desperate appeal sent directly to Splash Crew by seafarers stranded aboard an offshore vessel in Turkey provides a particularly grim illustration of the human cost of shipping’s growing abandonment crisis. Crewmembers aboard the GSP Falcon have spent more than six months withou",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 42,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2022/02/Ministry-of-Defense-Ukraine.jpeg",
-      "en": {
-        "headline": "Splash Crew latest: Freezing seafarers, $3.35 hourly wages and a captain turned entrepreneur",
-        "summary": "A desperate appeal sent directly to Splash Crew by seafarers stranded aboard an offshore vessel in Turkey provides a particularly grim illustration of the human cost of shipping’s growing abandonment crisis. Crewmembers aboard the GSP Falcon have spent more than six months withou",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Germany moves to let developers hand back offshore wind sites",
-      "link": "https://splash247.com/germany-moves-to-let-developers-hand-back-offshore-wind-sites/",
-      "pubDate": "Fri, 04 Dec 2026 09:00:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "The German government has approved proposed changes to its offshore wind legislation that would allow developers to relinquish previously awarded sites and pave the way for a new series of auctions. The legislative package, put forward by economy and energy minister Katherina Rei",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 42,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2024/07/RWE-off-wind.jpg",
-      "en": {
-        "headline": "Germany moves to let developers hand back offshore wind sites",
-        "summary": "The German government has approved proposed changes to its offshore wind legislation that would allow developers to relinquish previously awarded sites and pave the way for a new series of auctions. The legislative package, put forward by economy and energy minister Katherina Rei",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "IMO climate talks go backwards as petrostates tighten their grip",
-      "link": "https://splash247.com/imo-climate-talks-go-backwards-as-petrostates-tighten-their-grip/",
-      "pubDate": "Fri, 04 Dec 2026 07:30:53 +0000",
-      "source": "Splash247",
-      "category": "Carbon",
-      "summary": "Two weeks of fractious negotiations at the International Maritime Organization’s (IMO) headquarters in London have left shipping’s decarbonisation ambitions in tatters, with the industry facing another year of regulatory uncertainty and the prospect of a watered-down global clima",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 44,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/04/Jack-Hall-PA-Media-Assignments-2.jpg",
-      "en": {
-        "headline": "IMO climate talks go backwards as petrostates tighten their grip",
-        "summary": "Two weeks of fractious negotiations at the International Maritime Organization’s (IMO) headquarters in London have left shipping’s decarbonisation ambitions in tatters, with the industry facing another year of regulatory uncertainty and the prospect of a watered-down global clima",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "UN chief warns shipping insecurity risks fuelling further global conflict",
-      "link": "https://splash247.com/un-chief-warns-shipping-insecurity-risks-fuelling-further-global-conflict/",
-      "pubDate": "Fri, 04 Dec 2026 07:15:33 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "The growing threats to merchant shipping took centre stage at the United Nations Security Council yesterday, with UN secretary-general António Guterres warning that disruption to maritime trade risks sowing the seeds of further conflict around the world. The high-level debate, co",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 44,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg",
-      "en": {
-        "headline": "UN chief warns shipping insecurity risks fuelling further global conflict",
-        "summary": "The growing threats to merchant shipping took centre stage at the United Nations Security Council yesterday, with UN secretary-general António Guterres warning that disruption to maritime trade risks sowing the seeds of further conflict around the world. The high-level debate, co",
-        "source": "Splash247"
       }
     }
   ]
