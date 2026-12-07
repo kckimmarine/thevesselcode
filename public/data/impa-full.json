@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:34:16.748Z",
+  "generated_at": "2026-12-07T20:16:53.494Z",
   "chapters": [
     "00",
     "10",
@@ -38,9 +38,9 @@
     "87",
     "99"
   ],
-  "count": 53927,
+  "count": 53925,
   "merge_stats": {
-    "space_marine_baseline": 25462,
+    "space_marine_baseline": 25460,
     "berth_rows_ingested": 28639,
     "berth_added": 28465,
     "berth_enriched": 174,
@@ -419854,32 +419854,6 @@
         "Catalog Section": "Hand Tools",
         "Description": "Skr Grease Hose, H.P. 1/4 x 2 Mtr with Fitting PF1/4",
         "Reference": "Skr Grease Hose, H.P. 1/4 x 2 Mtr with Fitting PF1/4"
-      }
-    },
-    {
-      "c": "617553",
-      "n": "Skr Grease Hose, H.P. 1/4 x 2.5 Mtr with Fitting PF1/4",
-      "u": "LGH",
-      "g": "61",
-      "p": "62-430-01.jpg",
-      "category": "Hand Tools",
-      "specs": {
-        "Catalog Section": "Hand Tools",
-        "Description": "Skr Grease Hose, H.P. 1/4 x 2.5 Mtr with Fitting PF1/4",
-        "Reference": "Skr Grease Hose, H.P. 1/4 x 2.5 Mtr with Fitting PF1/4"
-      }
-    },
-    {
-      "c": "617554",
-      "n": "Skr Grease Hose, H.P. 1/4 x 3 Mtr with Fitting PF1/4",
-      "u": "LGH",
-      "g": "61",
-      "p": "62-430-01.jpg",
-      "category": "Hand Tools",
-      "specs": {
-        "Catalog Section": "Hand Tools",
-        "Description": "Skr Grease Hose, H.P. 1/4 x 3 Mtr with Fitting PF1/4",
-        "Reference": "Skr Grease Hose, H.P. 1/4 x 3 Mtr with Fitting PF1/4"
       }
     },
     {
