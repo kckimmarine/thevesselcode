@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T03:55:48.553Z",
-    "updatedAt": "2026-12-07T03:55:48.543Z",
+    "generatedAt": "2026-12-07T20:26:29.646Z",
+    "updatedAt": "2026-12-07T20:26:29.406Z",
     "benchmarkAsOf": "2026-12-07",
     "fetchStatus": "partial",
     "rssErrors": [
@@ -230,38 +230,38 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 742.85,
-        "deltaPct": 1.29,
-        "asOf": "2026-12-07T03:43:34.000Z",
+        "priceUsdMt": 713.22,
+        "deltaPct": -2.75,
+        "asOf": "2026-12-07T05:00:00.000Z",
         "source": "Energy benchmark proxy (indicative)",
         "provider": "Yahoo Finance",
         "indicative": true,
         "benchmarkSymbol": "HO=F",
-        "benchmarkPrice": 3.504499912261963
+        "benchmarkPrice": 3.3647000789642334
       }
     ]
   },
   "indices": {
     "bdi": {
-      "value": 3298,
-      "deltaPct": 0,
+      "value": 3295,
+      "deltaPct": -0.09,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-04T15:30:21.736Z"
+      "asOf": "2026-12-07T14:33:12.163Z"
     },
     "capesizeTc": {
-      "value": 5300,
-      "deltaPct": 0,
+      "value": 5256,
+      "deltaPct": -0.83,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-04T15:30:21.778Z"
+      "asOf": "2026-12-07T14:33:12.380Z"
     },
     "panamaxTc": {
-      "value": 2484,
-      "deltaPct": 0,
+      "value": 2513,
+      "deltaPct": 1.17,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-04T15:30:21.798Z"
+      "asOf": "2026-12-07T14:33:12.442Z"
     },
     "bdti": {
       "value": 1185,
@@ -274,274 +274,274 @@
   },
   "news": [
     {
-      "title": "Transnet declares force majeure after cyberattack hits five terminals",
-      "link": "https://splash247.com/transnet-declares-force-majeure-after-cyberattack-hits-five-terminals/",
-      "pubDate": "Sun, 06 Dec 2026 23:19:32 +0000",
-      "source": "Splash247",
-      "category": "Bunker",
-      "summary": "South Africa’s Transnet Port Terminals (TPT) has declared force majeure after a cybersecurity incident disrupted operations across all five of its container terminals. The terminals affected are located at Durban, Cape Town, Ngqura and Port Elizabeth. The state-owned port operato",
-      "tag": "Bunker",
-      "tagClass": "",
-      "hoursAgo": 4,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/07/Transnet-Cape-Town.jpeg",
-      "en": {
-        "headline": "Transnet declares force majeure after cyberattack hits five terminals",
-        "summary": "South Africa’s Transnet Port Terminals (TPT) has declared force majeure after a cybersecurity incident disrupted operations across all five of its container terminals. The terminals affected are located at Durban, Cape Town, Ngqura and Port Elizabeth. The state-owned port operato",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
-      "link": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/",
-      "pubDate": "Sun, 06 Dec 2026 22:41:01 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "By&#160;Se Young Lee Dec 6, 2026 (Bloomberg) &#8211;The US military said Sunday that the F-16 fighter jet downed near Iran on Dec. 4 was a friendly-fire incident and not a...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/05/fighter-jet-hormuz.jpeg",
-      "en": {
-        "headline": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
-        "summary": "By&#160;Se Young Lee Dec 6, 2026 (Bloomberg) &#8211;The US military said Sunday that the F-16 fighter jet downed near Iran on Dec. 4 was a friendly-fire incident and not a...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Anil Sharma sets sights on sanctioned supertankers",
-      "link": "https://splash247.com/anil-sharma-sets-sights-on-sanctioned-supertankers/",
-      "pubDate": "Sun, 06 Dec 2026 21:40:00 +0000",
+      "title": "Maritime Events: Show me the delegate list",
+      "link": "https://splash247.com/maritime-events-show-me-the-delegate-list/",
+      "pubDate": "Mon, 07 Dec 2026 20:00:00 +0000",
       "source": "Splash247",
       "category": "Carbon",
-      "summary": "Dubai-based Lila Global is exploring the acquisition of up to 26 sanctioned VLCCs in a move that could see blacklisted tankers return to mainstream commercial shipping. Anil Sharma, founder of Lila Global and ship recycling heavyweight GMS, revealed that the group had secured per",
+      "summary": "Splash co-founder Grant Rowles questions where maritime companies find value from conference sponsorships and why securing a speaking slot should not come at the expense of reaching the right audience. As maritime companies start finalising their event budgets for 2027, I wanted ",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/04/MarineTraffic-Rene-van-Quekelberghe-Kasagisan.jpg",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Conference-sponsorship.jpg",
       "en": {
-        "headline": "Anil Sharma sets sights on sanctioned supertankers",
-        "summary": "Dubai-based Lila Global is exploring the acquisition of up to 26 sanctioned VLCCs in a move that could see blacklisted tankers return to mainstream commercial shipping. Anil Sharma, founder of Lila Global and ship recycling heavyweight GMS, revealed that the group had secured per",
+        "headline": "Maritime Events: Show me the delegate list",
+        "summary": "Splash co-founder Grant Rowles questions where maritime companies find value from conference sponsorships and why securing a speaking slot should not come at the expense of reaching the right audience. As maritime companies start finalising their event budgets for 2027, I wanted ",
         "source": "Splash247"
       }
     },
     {
-      "title": "US bid to confiscate seized VLCC hits legal roadblock",
-      "link": "https://splash247.com/us-bid-to-confiscate-seized-vlcc-hits-legal-roadblock/",
-      "pubDate": "Sun, 06 Dec 2026 21:20:00 +0000",
+      "title": "Boxship orderbook swells to 50% of existing fleet",
+      "link": "https://splash247.com/boxship-orderbook-swells-to-50-of-existing-fleet/",
+      "pubDate": "Mon, 07 Dec 2026 19:07:00 +0000",
       "source": "Splash247",
       "category": "Trade",
-      "summary": "A US federal judge has thrown out Washington&#8217;s bid to take permanent ownership of the VLCC Skipper, nearly a year after the tanker was seized off Venezuela. Judge Carl Nichols of the US District Court for the District of Columbia has ruled that the government had brought it",
+      "summary": "The containership orderbook has reached the equivalent of half the existing global fleet in capacity terms just as fresh research suggests even exceptionally strong cargo growth may not be sufficient to prevent vessel demand contracting next year. The latest data from Arrow shows",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2025/12/Skipper2.jpeg",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/04/MSC-Migsan-MSC-Zivana-naming-ceremony.jpg",
       "en": {
-        "headline": "US bid to confiscate seized VLCC hits legal roadblock",
-        "summary": "A US federal judge has thrown out Washington&#8217;s bid to take permanent ownership of the VLCC Skipper, nearly a year after the tanker was seized off Venezuela. Judge Carl Nichols of the US District Court for the District of Columbia has ruled that the government had brought it",
+        "headline": "Boxship orderbook swells to 50% of existing fleet",
+        "summary": "The containership orderbook has reached the equivalent of half the existing global fleet in capacity terms just as fresh research suggests even exceptionally strong cargo growth may not be sufficient to prevent vessel demand contracting next year. The latest data from Arrow shows",
         "source": "Splash247"
       }
     },
     {
-      "title": "Shadow fleet crackdown turns to Russian oil imports",
-      "link": "https://splash247.com/shadow-fleet-crackdown-turns-to-russian-oil-imports/",
-      "pubDate": "Sun, 06 Dec 2026 21:00:00 +0000",
+      "title": "MISC puts pen to paper on 20-year FSRU deal",
+      "link": "https://splash247.com/misc-puts-pen-to-paper-on-20-year-fsru-deal/",
+      "pubDate": "Mon, 07 Dec 2026 17:50:00 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Malaysia’s MISC has finalised a 20-year deal with compatriot Petronas Gas for its first floating storage and regasification unit (FSRU). The Bursa Malaysia-listed shipping group said its wholly owned subsidiary, Southern Gas Terminal, had signed an agreement to supply, operate an",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 2,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/11/MISC-LNG.jpg",
+      "en": {
+        "headline": "MISC puts pen to paper on 20-year FSRU deal",
+        "summary": "Malaysia’s MISC has finalised a 20-year deal with compatriot Petronas Gas for its first floating storage and regasification unit (FSRU). The Bursa Malaysia-listed shipping group said its wholly owned subsidiary, Southern Gas Terminal, had signed an agreement to supply, operate an",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Diana boosts ultramax earnings with Fednav fixture",
+      "link": "https://splash247.com/diana-boosts-ultramax-earnings-with-fednav-fixture/",
+      "pubDate": "Mon, 07 Dec 2026 17:43:00 +0000",
       "source": "Splash247",
       "category": "Trade",
-      "summary": "Countries backing the crackdown on Russia’s shadow fleet have agreed to work on restrictions targeting petroleum product imports into Russia, opening another front in a sanctions campaign that has largely focused on Moscow’s oil exports. The move was outlined in a joint declarati",
+      "summary": "Greek bulker owner Diana Shipping has secured a near-39% increase in daily hire for one of its ultramaxes in a fresh charter deal with Canada&#8217;s Fednav. The New York-listed owner has fixed the 2017-built, 60,456 dwt DSI Phoenix at $18,750 per day, up from the $13,500 it was ",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2022/12/Oil-is-War-Greenpeace.jpg",
+      "hoursAgo": 2,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/DSI-Phoenix-likaJzuchiN-Marine-Traffic.jpg",
       "en": {
-        "headline": "Shadow fleet crackdown turns to Russian oil imports",
-        "summary": "Countries backing the crackdown on Russia’s shadow fleet have agreed to work on restrictions targeting petroleum product imports into Russia, opening another front in a sanctions campaign that has largely focused on Moscow’s oil exports. The move was outlined in a joint declarati",
+        "headline": "Diana boosts ultramax earnings with Fednav fixture",
+        "summary": "Greek bulker owner Diana Shipping has secured a near-39% increase in daily hire for one of its ultramaxes in a fresh charter deal with Canada&#8217;s Fednav. The New York-listed owner has fixed the 2017-built, 60,456 dwt DSI Phoenix at $18,750 per day, up from the $13,500 it was ",
         "source": "Splash247"
       }
     },
     {
-      "title": "Germany’s CST books MR tanker pair in China",
-      "link": "https://splash247.com/germanys-cst-books-mr-tanker-pair-in-china/",
-      "pubDate": "Sun, 06 Dec 2026 20:40:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "German tanker owner and shipmanager Chemikalien Seetransport (CST) has ordered two MR product tankers at China’s Nantong CIMC Sinopacific Offshore &#38; Engineering (CIMC SOE), stepping up its fleet renewal programme following a string of secondhand disposals. The Hamburg-based o",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 7,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/06/CIMC-SOE.jpg",
-      "en": {
-        "headline": "Germany’s CST books MR tanker pair in China",
-        "summary": "German tanker owner and shipmanager Chemikalien Seetransport (CST) has ordered two MR product tankers at China’s Nantong CIMC Sinopacific Offshore &#38; Engineering (CIMC SOE), stepping up its fleet renewal programme following a string of secondhand disposals. The Hamburg-based o",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Purus returns to Samsung for $248m LNG carrier",
-      "link": "https://splash247.com/purus-adds-to-samsung-lng-carrier-orderbook/",
-      "pubDate": "Sun, 06 Dec 2026 20:02:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Singapore-headquartered Purus has been linked to another LNG carrier newbuilding at Samsung Heavy Industries (SHI), extending its run of orders at the South Korean shipbuilder. Samsung Heavy disclosed last week a KRW332.6bn ($248m) contract for a single LNG carrier from an undisc",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 7,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/01/Purus-LNG.jpg",
-      "en": {
-        "headline": "Purus returns to Samsung for $248m LNG carrier",
-        "summary": "Singapore-headquartered Purus has been linked to another LNG carrier newbuilding at Samsung Heavy Industries (SHI), extending its run of orders at the South Korean shipbuilder. Samsung Heavy disclosed last week a KRW332.6bn ($248m) contract for a single LNG carrier from an undisc",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Diana locks in $53m Glencore charter",
-      "link": "https://splash247.com/diana-locks-in-53m-glencore-charter/",
-      "pubDate": "Sun, 06 Dec 2026 20:00:00 +0000",
-      "source": "Splash247",
+      "title": "U.S. Navy Supply Ship Completes Repairs in India as Maritime Partnership Deepens",
+      "link": "https://gcaptain.com/u-s-navy-supply-ship-completes-repairs-in-india-as-maritime-partnership-deepens/",
+      "pubDate": "Mon, 07 Dec 2026 17:28:47 +0000",
+      "source": "gCaptain",
       "category": "Trade",
-      "summary": "Greek bulker owner Diana Shipping has secured nearly five years of employment for one of its largest vessels in a deal with commodities giant Glencore worth at least $53.28m in gross revenue. The New York-listed owner has fixed the 2017-built, 208,021 dwt newcastlemax Newport New",
+      "summary": "A U.S. Navy Military Sealift Command vessel has completed maintenance and repair work at an Indian shipyard, marking another milestone in Washington’s efforts to expand its naval maintenance network across...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 7,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2021/12/Newport-News-Diana-Shipping.jpg",
+      "hoursAgo": 2,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HY3W0TkXQAAtUM5.jpeg",
       "en": {
-        "headline": "Diana locks in $53m Glencore charter",
-        "summary": "Greek bulker owner Diana Shipping has secured nearly five years of employment for one of its largest vessels in a deal with commodities giant Glencore worth at least $53.28m in gross revenue. The New York-listed owner has fixed the 2017-built, 208,021 dwt newcastlemax Newport New",
-        "source": "Splash247"
+        "headline": "U.S. Navy Supply Ship Completes Repairs in India as Maritime Partnership Deepens",
+        "summary": "A U.S. Navy Military Sealift Command vessel has completed maintenance and repair work at an Indian shipyard, marking another milestone in Washington’s efforts to expand its naval maintenance network across...",
+        "source": "gCaptain"
       }
     },
     {
-      "title": "Grimaldi firms up massive car carrier order in China",
-      "link": "https://splash247.com/grimaldi-firms-up-massive-car-carrier-order-in-china/",
-      "pubDate": "Sun, 06 Dec 2026 19:40:00 +0000",
+      "title": "Ocean Infinity Resumes Search for Missing Malaysia Airlines Flight MH370",
+      "link": "https://gcaptain.com/ocean-infinity-resumes-search-for-missing-malaysia-airlines-flight-mh370/",
+      "pubDate": "Mon, 07 Dec 2026 16:45:45 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "More than 12 years after Malaysia Airlines Flight MH370 disappeared, marine robotics company Ocean Infinity has resumed its search for the missing aircraft in the southern Indian Ocean, according to...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 3,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2017/10/2017-10-03T025042Z_320589386_RC1CE6B6DFF0_RTRMADP_3_MALAYSIA-AIRLINES-MH370.jpg",
+      "en": {
+        "headline": "Ocean Infinity Resumes Search for Missing Malaysia Airlines Flight MH370",
+        "summary": "More than 12 years after Malaysia Airlines Flight MH370 disappeared, marine robotics company Ocean Infinity has resumed its search for the missing aircraft in the southern Indian Ocean, according to...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Billionaire Bolloré Tried for Bribery Over African Port Deal",
+      "link": "https://gcaptain.com/billionaire-bollore-tried-for-bribery-over-african-port-deal/",
+      "pubDate": "Mon, 07 Dec 2026 16:39:13 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Billionaire Vincent Bolloré is fighting bribery allegations linked to a Togo port contract at a Paris trial after a deal to plead guilty fell apart.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 3,
+      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80",
+      "en": {
+        "headline": "Billionaire Bolloré Tried for Bribery Over African Port Deal",
+        "summary": "Billionaire Vincent Bolloré is fighting bribery allegations linked to a Togo port contract at a Paris trial after a deal to plead guilty fell apart.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
+      "link": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
+      "pubDate": "Mon, 07 Dec 2026 16:24:41 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Maritime security threat level raised in Gulf of Oman following a series of attacks on anchored tankers off the UAE. A fresh tanker attack in the Strait of Hormuz on...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/2026-11-10T010006Z_486300104_RC2L3LAZ4THB_RTRMADP_3_CLIMATE-COP31-EMISSIONS-800x533.jpg",
+      "en": {
+        "headline": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
+        "summary": "Maritime security threat level raised in Gulf of Oman following a series of attacks on anchored tankers off the UAE. A fresh tanker attack in the Strait of Hormuz on...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "U.S. Removes Eight Tankers From Sanctions List in Latest OFAC Review",
+      "link": "https://gcaptain.com/u-s-removes-eight-tankers-from-sanctions-list-in-latest-ofac-review/",
+      "pubDate": "Mon, 07 Dec 2026 16:20:25 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The U.S. Department of the Treasury on Monday removed eight tankers from its sanctions blacklist, including vessels previously targeted for their links to Iranian shipping and oil trading networks, as...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/03/shutterstock_665249254.jpg",
+      "en": {
+        "headline": "U.S. Removes Eight Tankers From Sanctions List in Latest OFAC Review",
+        "summary": "The U.S. Department of the Treasury on Monday removed eight tankers from its sanctions blacklist, including vessels previously targeted for their links to Iranian shipping and oil trading networks, as...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Weatherford expands subsea intervention deal with Petrobras",
+      "link": "https://splash247.com/weatherford-expands-subsea-intervention-deal-with-petrobras/",
+      "pubDate": "Mon, 07 Dec 2026 12:00:00 +0000",
       "source": "Splash247",
-      "category": "S&P",
-      "summary": "Italy&#8217;s Grimaldi Group is spending more than $600m on five of the world&#8217;s largest car carriers, firming up part of its latest newbuilding programme in China. The Naples-based owner has awarded Guangzhou Shipyard International (GSI) and China Shipbuilding Trading (CSTC",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
+      "category": "Bunker",
+      "summary": "US oilfield services firm Weatherford has secured an expansion of its existing subsea intervention contract with Brazilian state-owned oil and gas giant Petrobras. The contract amendment adds simplified 10,000 psi subsea intervention systems to Weatherford’s existing scope of wor",
+      "tag": "Bunker",
+      "tagClass": "",
       "hoursAgo": 8,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Grimaldi-car-carrier.jpg",
+      "imageUrl": "https://splash247.com/wp-content/uploads/2023/07/Weatherford.jpg",
       "en": {
-        "headline": "Grimaldi firms up massive car carrier order in China",
-        "summary": "Italy&#8217;s Grimaldi Group is spending more than $600m on five of the world&#8217;s largest car carriers, firming up part of its latest newbuilding programme in China. The Naples-based owner has awarded Guangzhou Shipyard International (GSI) and China Shipbuilding Trading (CSTC",
+        "headline": "Weatherford expands subsea intervention deal with Petrobras",
+        "summary": "US oilfield services firm Weatherford has secured an expansion of its existing subsea intervention contract with Brazilian state-owned oil and gas giant Petrobras. The contract amendment adds simplified 10,000 psi subsea intervention systems to Weatherford’s existing scope of wor",
         "source": "Splash247"
       }
     },
     {
-      "title": "Seacon lines up $30m bulker charter deal",
-      "link": "https://splash247.com/seacon-lines-up-30m-bulker-charter-deal/",
-      "pubDate": "Sun, 06 Dec 2026 19:20:00 +0000",
+      "title": "Shipping&#8217;s green lull is a gift to owners who use it",
+      "link": "https://splash247.com/shippings-green-lull-is-a-gift-to-owners-who-use-it/",
+      "pubDate": "Mon, 07 Dec 2026 11:27:00 +0000",
+      "source": "Splash247",
+      "category": "Carbon",
+      "summary": "Wolfgang Lehmacher and Mikael Lind write for Splash today. In 2022, we interviewed contributors from 13 companies and public enterprises, five international organisations and a university how shipping&#8217;s decarbonisation might unfold. Most believed the industry was living in ",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 8,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2025/02/Ammonia-fuelled-gas-carrier-NYK-Yara.jpg",
+      "en": {
+        "headline": "Shipping&#8217;s green lull is a gift to owners who use it",
+        "summary": "Wolfgang Lehmacher and Mikael Lind write for Splash today. In 2022, we interviewed contributors from 13 companies and public enterprises, five international organisations and a university how shipping&#8217;s decarbonisation might unfold. Most believed the industry was living in ",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History",
+      "link": "https://gcaptain.com/msc-buys-former-newnew-polar-bear-vessel-with-arctic-and-baltic-sea-incident-history/",
+      "pubDate": "Mon, 07 Dec 2026 11:04:42 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Mediterranean Shipping Company (MSC) has reportedly acquired the 1,638-TEU container ship Belle Aries, formerly known as Newnew Polar Bear, a vessel with an unusual history that includes multiple voyages along Russia's Northern Sea Route (NSR) and involvement in the 2023 Balticco",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 9,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/10/2023-10-24T145439Z_803620972_RC22Z3APNU6L_RTRMADP_3_FINLAND-ESTONIA-GAS-800x533.jpg",
+      "en": {
+        "headline": "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History",
+        "summary": "Mediterranean Shipping Company (MSC) has reportedly acquired the 1,638-TEU container ship Belle Aries, formerly known as Newnew Polar Bear, a vessel with an unusual history that includes multiple voyages along Russia's Northern Sea Route (NSR) and involvement in the 2023 Balticco",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Russia Launches 10th Nuclear Icebreaker, Eyes Year-Round Arctic Shipping",
+      "link": "https://gcaptain.com/russia-launches-10th-nuclear-icebreaker-eyes-year-round-arctic-shipping/",
+      "pubDate": "Mon, 07 Dec 2026 10:29:33 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Russian President Vladimir Putin on Saturday oversaw the launch of the nuclear-powered icebreaker Leningrad at the Baltic Shipyard in St. Petersburg. The vessel is slated to become Russia’s 10th nuclear icebreaker in service and a key milestone in the country's efforts to achieve",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 9,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/TBFPAP0DSbZAGikFUx6gAO0WALEiuA52.jpg",
+      "en": {
+        "headline": "Russia Launches 10th Nuclear Icebreaker, Eyes Year-Round Arctic Shipping",
+        "summary": "Russian President Vladimir Putin on Saturday oversaw the launch of the nuclear-powered icebreaker Leningrad at the Baltic Shipyard in St. Petersburg. The vessel is slated to become Russia’s 10th nuclear icebreaker in service and a key milestone in the country's efforts to achieve",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "HTK Shipping expands handysize fleet",
+      "link": "https://splash247.com/htk-shipping-expands-handysize-fleet/",
+      "pubDate": "Mon, 07 Dec 2026 10:14:00 +0000",
       "source": "Splash247",
       "category": "S&P",
-      "summary": "Hong Kong-listed Seacon Shipping has moved to bolster its dry bulk fleet with a forward charter of a kamsarmax newbuilding from a shipping subsidiary of Chinese state-owned energy giant Huaneng. The Qingdao-based group said that its Singapore-based Seacon Drybulk unit had taken a",
+      "summary": "Vietnam’s HTK Shipping &#38; Import Export has emerged as an active buyer in the handysize S&#38;P market, snapping up its third 2013-built bulker this year. Its latest acquisition is the HTK Sunflower (ex-Ansac Pride), acquired from Uni-Asia Shipping and built at Japan’s Onomich",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 8,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/06/Seacon.jpg",
+      "hoursAgo": 10,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2021/04/Articulate-handysize-bulker.jpg",
       "en": {
-        "headline": "Seacon lines up $30m bulker charter deal",
-        "summary": "Hong Kong-listed Seacon Shipping has moved to bolster its dry bulk fleet with a forward charter of a kamsarmax newbuilding from a shipping subsidiary of Chinese state-owned energy giant Huaneng. The Qingdao-based group said that its Singapore-based Seacon Drybulk unit had taken a",
+        "headline": "HTK Shipping expands handysize fleet",
+        "summary": "Vietnam’s HTK Shipping &#38; Import Export has emerged as an active buyer in the handysize S&#38;P market, snapping up its third 2013-built bulker this year. Its latest acquisition is the HTK Sunflower (ex-Ansac Pride), acquired from Uni-Asia Shipping and built at Japan’s Onomich",
         "source": "Splash247"
       }
     },
     {
-      "title": "Atlas and EMF cash out of car carriers in $275m-plus deal",
-      "link": "https://splash247.com/atlas-and-emf-cash-out-of-car-carriers-in-275m-plus-deal/",
-      "pubDate": "Sun, 06 Dec 2026 19:00:00 +0000",
+      "title": "Stop selling on the IMO timeline",
+      "link": "https://splash247.com/stop-selling-on-the-imo-timeline/",
+      "pubDate": "Mon, 07 Dec 2026 10:08:00 +0000",
       "source": "Splash247",
-      "category": "S&P",
-      "summary": "Greek shipowner Atlas Maritime and Danish investment partner European Maritime Finance (EMF) have struck a deal worth more than $275m to sell two of their recently built car carriers to an undisclosed Chinese buyer. The partners have lined up the sale of the 7,000 ceu Clean Star ",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 8,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Clean-Star-car-carrier-EMF.jpg",
+      "category": "Trade",
+      "summary": "Equipment makers who built their pitch around an IMO deadline need a new one, and the costs owners already pay are a better place to start. Anna Soboleva, the founder of Nebula, a marketing consultancy, explains. For the past two years, a good share of the marketing aimed at ship",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 10,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/04/Emissions-Rating.jpg",
       "en": {
-        "headline": "Atlas and EMF cash out of car carriers in $275m-plus deal",
-        "summary": "Greek shipowner Atlas Maritime and Danish investment partner European Maritime Finance (EMF) have struck a deal worth more than $275m to sell two of their recently built car carriers to an undisclosed Chinese buyer. The partners have lined up the sale of the 7,000 ceu Clean Star ",
+        "headline": "Stop selling on the IMO timeline",
+        "summary": "Equipment makers who built their pitch around an IMO deadline need a new one, and the costs owners already pay are a better place to start. Anna Soboleva, the founder of Nebula, a marketing consultancy, explains. For the past two years, a good share of the marketing aimed at ship",
         "source": "Splash247"
       }
     },
     {
-      "title": "Adani Ports Wins Approval to Buy Shipping Terminal Near Mumbai",
-      "link": "https://gcaptain.com/adani-ports-wins-approval-to-buy-shipping-terminal-near-mumbai/",
-      "pubDate": "Sun, 06 Dec 2026 16:47:48 +0000",
+      "title": "Norway&#8217;s Government Limits Future Arctic Oil Drilling to Secure Backing for Budget",
+      "link": "https://gcaptain.com/norways-government-limits-future-arctic-oil-drilling-to-secure-backing-for-budget/",
+      "pubDate": "Mon, 07 Dec 2026 10:01:00 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "By P R Sanjai Dec 6, 2026 (Bloomberg) &#8212;Adani Ports and Special Economic Zone Ltd. said Sunday it secured approval to acquire Karanja Terminal &#38; Logistics Pvt., strengthening billionaire Gautam Adani’s...",
+      "summary": "Norway will further restrict where oil companies can explore in the Arctic in future, under a fiscal budget deal the minority Labour government concluded on Monday with its partners to avoid a government collapse.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 11,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/08/shutterstock_1068850274.jpg",
+      "hoursAgo": 10,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/09/Johan-Castberg-FPSO.jpg",
       "en": {
-        "headline": "Adani Ports Wins Approval to Buy Shipping Terminal Near Mumbai",
-        "summary": "By P R Sanjai Dec 6, 2026 (Bloomberg) &#8212;Adani Ports and Special Economic Zone Ltd. said Sunday it secured approval to acquire Karanja Terminal &#38; Logistics Pvt., strengthening billionaire Gautam Adani’s...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "As Crisis Bites, Cuba`s Endangered Sea Turtles Fend For Themselves",
-      "link": "https://gcaptain.com/as-crisis-bites-cubas-endangered-sea-turtles-fend-for-themselves/",
-      "pubDate": "Sun, 06 Dec 2026 16:32:43 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "By Dave Sherwood and Ayose Naranjo BAHIA HONDA,&#160;Cuba, Dec 5 (Reuters)&#160;&#8211;&#160;Guillermo Quintana, a longtime&#160;Cuban inspection officer, helps lead the government&#8217;s efforts to stop the poaching of endangered sea turtles that...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 11,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-05T130556Z_1347574456_RC2MTNAA88RJ_RTRMADP_3_CUBA-CRISIS-SEA-TURTLES-800x534.jpg",
-      "en": {
-        "headline": "As Crisis Bites, Cuba`s Endangered Sea Turtles Fend For Themselves",
-        "summary": "By Dave Sherwood and Ayose Naranjo BAHIA HONDA,&#160;Cuba, Dec 5 (Reuters)&#160;&#8211;&#160;Guillermo Quintana, a longtime&#160;Cuban inspection officer, helps lead the government&#8217;s efforts to stop the poaching of endangered sea turtles that...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Bored Crew On Stranded Odyssey Play Waiting Game Off Singapore",
-      "link": "https://gcaptain.com/bored-crew-on-stranded-odyssey-play-waiting-game-off-singapore/",
-      "pubDate": "Sat, 05 Dec 2026 21:20:00 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "By&#160;Tassia Sipahutar and Weilun Soon Dec 5, 2026 (Bloomberg) &#8211;Heavy netting covers the empty swimming pool, there’s no-one manning the bars and the corridors are starting to smell moldy. Life...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 30,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-11-10T101039Z_1827286936_RC2OGOAIU8DN_RTRMADP_3_CAMBODIA-CRUISE-800x533.jpg",
-      "en": {
-        "headline": "Bored Crew On Stranded Odyssey Play Waiting Game Off Singapore",
-        "summary": "By&#160;Tassia Sipahutar and Weilun Soon Dec 5, 2026 (Bloomberg) &#8211;Heavy netting covers the empty swimming pool, there’s no-one manning the bars and the corridors are starting to smell moldy. Life...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Hormuz Disruption To Delay Qatar&#8217;s North Field Expansion",
-      "link": "https://gcaptain.com/hormuz-disruption-to-delay-qatars-north-field-expansion/",
-      "pubDate": "Sat, 05 Dec 2026 20:44:57 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Dec 5 (Reuters) &#8211; The construction of a part of QatarEnergy&#8217;s North Field gas expansion project will be delayed because shipping disruptions in the Strait of Hormuz, Energy Minister Saad al-Kaabi said on Saturday....",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 31,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2022/05/qatar-lng-rig-tanker.jpg",
-      "en": {
-        "headline": "Hormuz Disruption To Delay Qatar&#8217;s North Field Expansion",
-        "summary": "Dec 5 (Reuters) &#8211; The construction of a part of QatarEnergy&#8217;s North Field gas expansion project will be delayed because shipping disruptions in the Strait of Hormuz, Energy Minister Saad al-Kaabi said on Saturday....",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Tanker Struck By Unidentified Projectile Off UAE",
-      "link": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
-      "pubDate": "Sat, 05 Dec 2026 18:04:57 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "DUBAI, Dec 5 (Reuters)&#160;&#8211;&#160;An unidentified projectile struck a tanker 18 nautical miles east of Fujairah in the United Arab Emirates, causing a fire that has since been extinguished, the United...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 33,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-04T153744Z_2081682655_RC231PA45TOH_RTRMADP_3_IRAN-CRISIS-SHIPPING-EMIRATES-800x446.jpg",
-      "en": {
-        "headline": "Tanker Struck By Unidentified Projectile Off UAE",
-        "summary": "DUBAI, Dec 5 (Reuters)&#160;&#8211;&#160;An unidentified projectile struck a tanker 18 nautical miles east of Fujairah in the United Arab Emirates, causing a fire that has since been extinguished, the United...",
+        "headline": "Norway&#8217;s Government Limits Future Arctic Oil Drilling to Secure Backing for Budget",
+        "summary": "Norway will further restrict where oil companies can explore in the Arctic in future, under a fiscal budget deal the minority Labour government concluded on Monday with its partners to avoid a government collapse.",
         "source": "gCaptain"
       }
     }
