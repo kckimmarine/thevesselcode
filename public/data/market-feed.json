@@ -1,12 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T16:05:24.051Z",
-    "updatedAt": "2026-12-06T16:05:24.041Z",
-    "benchmarkAsOf": "2026-12-04",
+    "generatedAt": "2026-12-07T03:55:48.553Z",
+    "updatedAt": "2026-12-07T03:55:48.543Z",
+    "benchmarkAsOf": "2026-12-07",
     "fetchStatus": "partial",
     "rssErrors": [
-      "Maritime Executive: HTTP 404",
-      "Splash247: HTTP 415"
+      "Maritime Executive: HTTP 404"
     ],
     "marketErrors": [
       "MGO_05S_KRPUS_USD: HTTP 400",
@@ -18,8 +17,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 6",
-    "updatedLabelKo": "12월 6일"
+    "updatedLabelEn": "Dec 7",
+    "updatedLabelKo": "12월 7일"
   },
   "bunker": {
     "hubs": [
@@ -231,14 +230,14 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 733.42,
-        "deltaPct": -3.62,
-        "asOf": "2026-12-04T05:00:00.000Z",
+        "priceUsdMt": 742.85,
+        "deltaPct": 1.29,
+        "asOf": "2026-12-07T03:43:34.000Z",
         "source": "Energy benchmark proxy (indicative)",
         "provider": "Yahoo Finance",
         "indicative": true,
         "benchmarkSymbol": "HO=F",
-        "benchmarkPrice": 3.4600000381469727
+        "benchmarkPrice": 3.504499912261963
       }
     ]
   },
@@ -275,6 +274,227 @@
   },
   "news": [
     {
+      "title": "Transnet declares force majeure after cyberattack hits five terminals",
+      "link": "https://splash247.com/transnet-declares-force-majeure-after-cyberattack-hits-five-terminals/",
+      "pubDate": "Sun, 06 Dec 2026 23:19:32 +0000",
+      "source": "Splash247",
+      "category": "Bunker",
+      "summary": "South Africa’s Transnet Port Terminals (TPT) has declared force majeure after a cybersecurity incident disrupted operations across all five of its container terminals. The terminals affected are located at Durban, Cape Town, Ngqura and Port Elizabeth. The state-owned port operato",
+      "tag": "Bunker",
+      "tagClass": "",
+      "hoursAgo": 4,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/07/Transnet-Cape-Town.jpeg",
+      "en": {
+        "headline": "Transnet declares force majeure after cyberattack hits five terminals",
+        "summary": "South Africa’s Transnet Port Terminals (TPT) has declared force majeure after a cybersecurity incident disrupted operations across all five of its container terminals. The terminals affected are located at Durban, Cape Town, Ngqura and Port Elizabeth. The state-owned port operato",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
+      "link": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/",
+      "pubDate": "Sun, 06 Dec 2026 22:41:01 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "By&#160;Se Young Lee Dec 6, 2026 (Bloomberg) &#8211;The US military said Sunday that the F-16 fighter jet downed near Iran on Dec. 4 was a friendly-fire incident and not a...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 5,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/05/fighter-jet-hormuz.jpeg",
+      "en": {
+        "headline": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
+        "summary": "By&#160;Se Young Lee Dec 6, 2026 (Bloomberg) &#8211;The US military said Sunday that the F-16 fighter jet downed near Iran on Dec. 4 was a friendly-fire incident and not a...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Anil Sharma sets sights on sanctioned supertankers",
+      "link": "https://splash247.com/anil-sharma-sets-sights-on-sanctioned-supertankers/",
+      "pubDate": "Sun, 06 Dec 2026 21:40:00 +0000",
+      "source": "Splash247",
+      "category": "Carbon",
+      "summary": "Dubai-based Lila Global is exploring the acquisition of up to 26 sanctioned VLCCs in a move that could see blacklisted tankers return to mainstream commercial shipping. Anil Sharma, founder of Lila Global and ship recycling heavyweight GMS, revealed that the group had secured per",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/04/MarineTraffic-Rene-van-Quekelberghe-Kasagisan.jpg",
+      "en": {
+        "headline": "Anil Sharma sets sights on sanctioned supertankers",
+        "summary": "Dubai-based Lila Global is exploring the acquisition of up to 26 sanctioned VLCCs in a move that could see blacklisted tankers return to mainstream commercial shipping. Anil Sharma, founder of Lila Global and ship recycling heavyweight GMS, revealed that the group had secured per",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "US bid to confiscate seized VLCC hits legal roadblock",
+      "link": "https://splash247.com/us-bid-to-confiscate-seized-vlcc-hits-legal-roadblock/",
+      "pubDate": "Sun, 06 Dec 2026 21:20:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "A US federal judge has thrown out Washington&#8217;s bid to take permanent ownership of the VLCC Skipper, nearly a year after the tanker was seized off Venezuela. Judge Carl Nichols of the US District Court for the District of Columbia has ruled that the government had brought it",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2025/12/Skipper2.jpeg",
+      "en": {
+        "headline": "US bid to confiscate seized VLCC hits legal roadblock",
+        "summary": "A US federal judge has thrown out Washington&#8217;s bid to take permanent ownership of the VLCC Skipper, nearly a year after the tanker was seized off Venezuela. Judge Carl Nichols of the US District Court for the District of Columbia has ruled that the government had brought it",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Shadow fleet crackdown turns to Russian oil imports",
+      "link": "https://splash247.com/shadow-fleet-crackdown-turns-to-russian-oil-imports/",
+      "pubDate": "Sun, 06 Dec 2026 21:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Countries backing the crackdown on Russia’s shadow fleet have agreed to work on restrictions targeting petroleum product imports into Russia, opening another front in a sanctions campaign that has largely focused on Moscow’s oil exports. The move was outlined in a joint declarati",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/12/Oil-is-War-Greenpeace.jpg",
+      "en": {
+        "headline": "Shadow fleet crackdown turns to Russian oil imports",
+        "summary": "Countries backing the crackdown on Russia’s shadow fleet have agreed to work on restrictions targeting petroleum product imports into Russia, opening another front in a sanctions campaign that has largely focused on Moscow’s oil exports. The move was outlined in a joint declarati",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Germany’s CST books MR tanker pair in China",
+      "link": "https://splash247.com/germanys-cst-books-mr-tanker-pair-in-china/",
+      "pubDate": "Sun, 06 Dec 2026 20:40:00 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "German tanker owner and shipmanager Chemikalien Seetransport (CST) has ordered two MR product tankers at China’s Nantong CIMC Sinopacific Offshore &#38; Engineering (CIMC SOE), stepping up its fleet renewal programme following a string of secondhand disposals. The Hamburg-based o",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 7,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2023/06/CIMC-SOE.jpg",
+      "en": {
+        "headline": "Germany’s CST books MR tanker pair in China",
+        "summary": "German tanker owner and shipmanager Chemikalien Seetransport (CST) has ordered two MR product tankers at China’s Nantong CIMC Sinopacific Offshore &#38; Engineering (CIMC SOE), stepping up its fleet renewal programme following a string of secondhand disposals. The Hamburg-based o",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Purus returns to Samsung for $248m LNG carrier",
+      "link": "https://splash247.com/purus-adds-to-samsung-lng-carrier-orderbook/",
+      "pubDate": "Sun, 06 Dec 2026 20:02:00 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Singapore-headquartered Purus has been linked to another LNG carrier newbuilding at Samsung Heavy Industries (SHI), extending its run of orders at the South Korean shipbuilder. Samsung Heavy disclosed last week a KRW332.6bn ($248m) contract for a single LNG carrier from an undisc",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 7,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/01/Purus-LNG.jpg",
+      "en": {
+        "headline": "Purus returns to Samsung for $248m LNG carrier",
+        "summary": "Singapore-headquartered Purus has been linked to another LNG carrier newbuilding at Samsung Heavy Industries (SHI), extending its run of orders at the South Korean shipbuilder. Samsung Heavy disclosed last week a KRW332.6bn ($248m) contract for a single LNG carrier from an undisc",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Diana locks in $53m Glencore charter",
+      "link": "https://splash247.com/diana-locks-in-53m-glencore-charter/",
+      "pubDate": "Sun, 06 Dec 2026 20:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Greek bulker owner Diana Shipping has secured nearly five years of employment for one of its largest vessels in a deal with commodities giant Glencore worth at least $53.28m in gross revenue. The New York-listed owner has fixed the 2017-built, 208,021 dwt newcastlemax Newport New",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 7,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2021/12/Newport-News-Diana-Shipping.jpg",
+      "en": {
+        "headline": "Diana locks in $53m Glencore charter",
+        "summary": "Greek bulker owner Diana Shipping has secured nearly five years of employment for one of its largest vessels in a deal with commodities giant Glencore worth at least $53.28m in gross revenue. The New York-listed owner has fixed the 2017-built, 208,021 dwt newcastlemax Newport New",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Grimaldi firms up massive car carrier order in China",
+      "link": "https://splash247.com/grimaldi-firms-up-massive-car-carrier-order-in-china/",
+      "pubDate": "Sun, 06 Dec 2026 19:40:00 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Italy&#8217;s Grimaldi Group is spending more than $600m on five of the world&#8217;s largest car carriers, firming up part of its latest newbuilding programme in China. The Naples-based owner has awarded Guangzhou Shipyard International (GSI) and China Shipbuilding Trading (CSTC",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 8,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Grimaldi-car-carrier.jpg",
+      "en": {
+        "headline": "Grimaldi firms up massive car carrier order in China",
+        "summary": "Italy&#8217;s Grimaldi Group is spending more than $600m on five of the world&#8217;s largest car carriers, firming up part of its latest newbuilding programme in China. The Naples-based owner has awarded Guangzhou Shipyard International (GSI) and China Shipbuilding Trading (CSTC",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Seacon lines up $30m bulker charter deal",
+      "link": "https://splash247.com/seacon-lines-up-30m-bulker-charter-deal/",
+      "pubDate": "Sun, 06 Dec 2026 19:20:00 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Hong Kong-listed Seacon Shipping has moved to bolster its dry bulk fleet with a forward charter of a kamsarmax newbuilding from a shipping subsidiary of Chinese state-owned energy giant Huaneng. The Qingdao-based group said that its Singapore-based Seacon Drybulk unit had taken a",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 8,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/06/Seacon.jpg",
+      "en": {
+        "headline": "Seacon lines up $30m bulker charter deal",
+        "summary": "Hong Kong-listed Seacon Shipping has moved to bolster its dry bulk fleet with a forward charter of a kamsarmax newbuilding from a shipping subsidiary of Chinese state-owned energy giant Huaneng. The Qingdao-based group said that its Singapore-based Seacon Drybulk unit had taken a",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Atlas and EMF cash out of car carriers in $275m-plus deal",
+      "link": "https://splash247.com/atlas-and-emf-cash-out-of-car-carriers-in-275m-plus-deal/",
+      "pubDate": "Sun, 06 Dec 2026 19:00:00 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Greek shipowner Atlas Maritime and Danish investment partner European Maritime Finance (EMF) have struck a deal worth more than $275m to sell two of their recently built car carriers to an undisclosed Chinese buyer. The partners have lined up the sale of the 7,000 ceu Clean Star ",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 8,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Clean-Star-car-carrier-EMF.jpg",
+      "en": {
+        "headline": "Atlas and EMF cash out of car carriers in $275m-plus deal",
+        "summary": "Greek shipowner Atlas Maritime and Danish investment partner European Maritime Finance (EMF) have struck a deal worth more than $275m to sell two of their recently built car carriers to an undisclosed Chinese buyer. The partners have lined up the sale of the 7,000 ceu Clean Star ",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Adani Ports Wins Approval to Buy Shipping Terminal Near Mumbai",
+      "link": "https://gcaptain.com/adani-ports-wins-approval-to-buy-shipping-terminal-near-mumbai/",
+      "pubDate": "Sun, 06 Dec 2026 16:47:48 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "By P R Sanjai Dec 6, 2026 (Bloomberg) &#8212;Adani Ports and Special Economic Zone Ltd. said Sunday it secured approval to acquire Karanja Terminal &#38; Logistics Pvt., strengthening billionaire Gautam Adani’s...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 11,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/08/shutterstock_1068850274.jpg",
+      "en": {
+        "headline": "Adani Ports Wins Approval to Buy Shipping Terminal Near Mumbai",
+        "summary": "By P R Sanjai Dec 6, 2026 (Bloomberg) &#8212;Adani Ports and Special Economic Zone Ltd. said Sunday it secured approval to acquire Karanja Terminal &#38; Logistics Pvt., strengthening billionaire Gautam Adani’s...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "As Crisis Bites, Cuba`s Endangered Sea Turtles Fend For Themselves",
+      "link": "https://gcaptain.com/as-crisis-bites-cubas-endangered-sea-turtles-fend-for-themselves/",
+      "pubDate": "Sun, 06 Dec 2026 16:32:43 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "By Dave Sherwood and Ayose Naranjo BAHIA HONDA,&#160;Cuba, Dec 5 (Reuters)&#160;&#8211;&#160;Guillermo Quintana, a longtime&#160;Cuban inspection officer, helps lead the government&#8217;s efforts to stop the poaching of endangered sea turtles that...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 11,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-05T130556Z_1347574456_RC2MTNAA88RJ_RTRMADP_3_CUBA-CRISIS-SEA-TURTLES-800x534.jpg",
+      "en": {
+        "headline": "As Crisis Bites, Cuba`s Endangered Sea Turtles Fend For Themselves",
+        "summary": "By Dave Sherwood and Ayose Naranjo BAHIA HONDA,&#160;Cuba, Dec 5 (Reuters)&#160;&#8211;&#160;Guillermo Quintana, a longtime&#160;Cuban inspection officer, helps lead the government&#8217;s efforts to stop the poaching of endangered sea turtles that...",
+        "source": "gCaptain"
+      }
+    },
+    {
       "title": "Bored Crew On Stranded Odyssey Play Waiting Game Off Singapore",
       "link": "https://gcaptain.com/bored-crew-on-stranded-odyssey-play-waiting-game-off-singapore/",
       "pubDate": "Sat, 05 Dec 2026 21:20:00 +0000",
@@ -283,7 +503,7 @@
       "summary": "By&#160;Tassia Sipahutar and Weilun Soon Dec 5, 2026 (Bloomberg) &#8211;Heavy netting covers the empty swimming pool, there’s no-one manning the bars and the corridors are starting to smell moldy. Life...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 18,
+      "hoursAgo": 30,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-11-10T101039Z_1827286936_RC2OGOAIU8DN_RTRMADP_3_CAMBODIA-CRUISE-800x533.jpg",
       "en": {
         "headline": "Bored Crew On Stranded Odyssey Play Waiting Game Off Singapore",
@@ -300,7 +520,7 @@
       "summary": "Dec 5 (Reuters) &#8211; The construction of a part of QatarEnergy&#8217;s North Field gas expansion project will be delayed because shipping disruptions in the Strait of Hormuz, Energy Minister Saad al-Kaabi said on Saturday....",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 19,
+      "hoursAgo": 31,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2022/05/qatar-lng-rig-tanker.jpg",
       "en": {
         "headline": "Hormuz Disruption To Delay Qatar&#8217;s North Field Expansion",
@@ -317,164 +537,11 @@
       "summary": "DUBAI, Dec 5 (Reuters)&#160;&#8211;&#160;An unidentified projectile struck a tanker 18 nautical miles east of Fujairah in the United Arab Emirates, causing a fire that has since been extinguished, the United...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 22,
+      "hoursAgo": 33,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-04T153744Z_2081682655_RC231PA45TOH_RTRMADP_3_IRAN-CRISIS-SHIPPING-EMIRATES-800x446.jpg",
       "en": {
         "headline": "Tanker Struck By Unidentified Projectile Off UAE",
         "summary": "DUBAI, Dec 5 (Reuters)&#160;&#8211;&#160;An unidentified projectile struck a tanker 18 nautical miles east of Fujairah in the United Arab Emirates, causing a fire that has since been extinguished, the United...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Shipwreck Off Cuba Coast Kicks Off &#8216;Treasure&#8217; Hunt",
-      "link": "https://gcaptain.com/shipwreck-off-cuba-coast-kicks-off-treasure-hunt/",
-      "pubDate": "Sat, 05 Dec 2026 17:55:08 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "By Dave Sherwood PLAYA HERRADURA, Cuba, Dec 4 (Reuters)&#160;&#8211;&#160;Thousands of Cubans flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 22,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-04T160501Z_1176326101_RC2J0PA0ZPJK_RTRMADP_3_CUBA-SHIPWRECK-800x533.jpg",
-      "en": {
-        "headline": "Shipwreck Off Cuba Coast Kicks Off &#8216;Treasure&#8217; Hunt",
-        "summary": "By Dave Sherwood PLAYA HERRADURA, Cuba, Dec 4 (Reuters)&#160;&#8211;&#160;Thousands of Cubans flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "China Fires Water Cannon At Philippine Vessel In South China Sea",
-      "link": "https://gcaptain.com/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea/",
-      "pubDate": "Sat, 05 Dec 2026 17:34:10 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "By&#160;Bloomberg News Dec 5, 2026 (Bloomberg) &#8211;China’s coast guard said it used a water cannon against a Philippine coast guard ship in the South China Sea on Saturday after it...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 22,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/12/2023-12-10T074359Z_1914319304_RC27U4AYI33I_RTRMADP_3_SOUTHCHINASEA-PHILIPPINES.jpg",
-      "en": {
-        "headline": "China Fires Water Cannon At Philippine Vessel In South China Sea",
-        "summary": "By&#160;Bloomberg News Dec 5, 2026 (Bloomberg) &#8211;China’s coast guard said it used a water cannon against a Philippine coast guard ship in the South China Sea on Saturday after it...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
-      "link": "https://gcaptain.com/lng-producers-bet-on-floating-export-plants-in-rush-to-market/",
-      "pubDate": "Fri, 04 Dec 2026 20:46:33 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 43,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/08/shutterstock_33420973.jpg",
-      "en": {
-        "headline": "LNG Producers Bet on Floating Export Plants in Rush to Market",
-        "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Climate Advocates Warn IMO Is Watering Down Landmark Shipping Emissions Deal",
-      "link": "https://gcaptain.com/climate-advocates-warn-imo-is-watering-down-landmark-shipping-emissions-deal/",
-      "pubDate": "Fri, 04 Dec 2026 20:45:15 +0000",
-      "source": "gCaptain",
-      "category": "Carbon",
-      "summary": "The International Maritime Organization’s latest attempt to salvage a global shipping emissions agreement has drawn sharp criticism from environmental groups and climate-vulnerable Pacific Island nations, with some warning that the...",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 43,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/MEPC85-opening-remarks-800x600.jpg",
-      "en": {
-        "headline": "Climate Advocates Warn IMO Is Watering Down Landmark Shipping Emissions Deal",
-        "summary": "The International Maritime Organization’s latest attempt to salvage a global shipping emissions agreement has drawn sharp criticism from environmental groups and climate-vulnerable Pacific Island nations, with some warning that the...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Capsized Tanker Med Emre Enters Spanish Port",
-      "link": "https://gcaptain.com/capsized-tanker-med-emre-enters-spanish-port/",
-      "pubDate": "Fri, 04 Dec 2026 18:26:32 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The capsized tanker&#160;Med Emre&#160;entered Spain’s Port of Cartagena on Friday after completing a weeklong tow across the Mediterranean and passing a critical underwater inspection, paving the way for the removal...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 45,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HYtTezSW0AAwPxI-800x450.jpeg",
-      "en": {
-        "headline": "Capsized Tanker Med Emre Enters Spanish Port",
-        "summary": "The capsized tanker&#160;Med Emre&#160;entered Spain’s Port of Cartagena on Friday after completing a weeklong tow across the Mediterranean and passing a critical underwater inspection, paving the way for the removal...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
-      "link": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/",
-      "pubDate": "Fri, 04 Dec 2026 18:14:05 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "U.S. Central Command (CENTCOM) says American forces have destroyed a second Iranian mine-laying maritime drone, underscoring the continuing threat of renewed mining operations in the Strait of Hormuz despite months...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 45,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-12.11.43-PM-800x463.jpg",
-      "en": {
-        "headline": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
-        "summary": "U.S. Central Command (CENTCOM) says American forces have destroyed a second Iranian mine-laying maritime drone, underscoring the continuing threat of renewed mining operations in the Strait of Hormuz despite months...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Saronic Advances Port Alpha Shipyard With $60 Million Automation Contract",
-      "link": "https://gcaptain.com/saronic-advances-port-alpha-shipyard-with-60-million-automation-contract/",
-      "pubDate": "Fri, 04 Dec 2026 18:08:04 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Saronic Technologies has awarded Finnish manufacturing automation specialist Pemamek a $60 million contract to supply automated steel fabrication lines for Port Alpha, its next-generation shipyard under construction in Brownsville, Texas....",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 45,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/07/Port_Alpha-2.jpg",
-      "en": {
-        "headline": "Saronic Advances Port Alpha Shipyard With $60 Million Automation Contract",
-        "summary": "Saronic Technologies has awarded Finnish manufacturing automation specialist Pemamek a $60 million contract to supply automated steel fabrication lines for Port Alpha, its next-generation shipyard under construction in Brownsville, Texas....",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "More Than 20 Nations Agree to Step Up Boardings of Russia’s Shadow Fleet",
-      "link": "https://gcaptain.com/more-than-20-nations-agree-to-step-up-boardings-of-russias-shadow-fleet/",
-      "pubDate": "Fri, 04 Dec 2026 18:00:58 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "France, the United Kingdom and more than 20 partner nations have agreed to intensify vessel boardings, inspections and sanctions enforcement targeting Russia’s shadow fleet. The agreement emerged Friday from a...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 46,
-      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80",
-      "en": {
-        "headline": "More Than 20 Nations Agree to Step Up Boardings of Russia’s Shadow Fleet",
-        "summary": "France, the United Kingdom and more than 20 partner nations have agreed to intensify vessel boardings, inspections and sanctions enforcement targeting Russia’s shadow fleet. The agreement emerged Friday from a...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "MARAD Honors Riverboat Captain for Heroism in Mississippi River Disaster",
-      "link": "https://gcaptain.com/marad-honors-riverboat-captain-for-heroism-in-mississippi-river-disaster/",
-      "pubDate": "Fri, 04 Dec 2026 17:17:53 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The U.S. Maritime Administration (MARAD) on Thursday awarded Captain Leonard Stewart the U.S. Merchant Marine Meritorious Service Medal for his extraordinary leadership during the November 13 sinking of the American-flagged...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 46,
-      "imageUrl": "https://images.unsplash.com/photo-1569263979104-8659937a0c8c?auto=format&fit=crop&w=800&q=80",
-      "en": {
-        "headline": "MARAD Honors Riverboat Captain for Heroism in Mississippi River Disaster",
-        "summary": "The U.S. Maritime Administration (MARAD) on Thursday awarded Captain Leonard Stewart the U.S. Merchant Marine Meritorious Service Medal for his extraordinary leadership during the November 13 sinking of the American-flagged...",
         "source": "gCaptain"
       }
     }
