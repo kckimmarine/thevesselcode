@@ -10,7 +10,6 @@
     const T = {
         'nav.home': { en: 'Home', ko: '홈' },
         'nav.services': { en: 'Services', ko: '서비스' },
-        'nav.services.all': { en: 'Professional Services', ko: '전문 서비스' },
         'nav.services.repair': { en: 'Ship Repair', ko: '선박 수리' },
         'nav.services.underwater': { en: 'Underwater Services', ko: '수중 서비스' },
         'nav.services.tvcSm': { en: 'TVC-SM Fleet Management', ko: 'TVC-SM 선박 관리' },

@@ -14,7 +14,6 @@
             href: '/services',
             i18n: 'nav.services',
             submenu: [
-                { href: '/services', i18n: 'nav.services.all' },
                 { href: '/services#ship-repair-korea', i18n: 'nav.services.repair' },
                 { href: '/underwater-services', i18n: 'nav.services.underwater' },
                 { href: '/sm', i18n: 'nav.services.tvcSm' },
