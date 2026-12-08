@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T20:26:29.646Z",
-    "updatedAt": "2026-12-07T20:26:29.406Z",
-    "benchmarkAsOf": "2026-12-07",
+    "generatedAt": "2026-12-08T07:58:56.617Z",
+    "updatedAt": "2026-12-08T07:58:56.603Z",
+    "benchmarkAsOf": "2026-12-08",
     "fetchStatus": "partial",
     "rssErrors": [
       "Maritime Executive: HTTP 404"
@@ -17,8 +17,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 7",
-    "updatedLabelKo": "12월 7일"
+    "updatedLabelEn": "Dec 8",
+    "updatedLabelKo": "12월 8일"
   },
   "bunker": {
     "hubs": [
@@ -76,13 +76,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 838,
-        "deltaPct": -2.9,
-        "asOf": "2026-12-04T17:00:00.000Z",
+        "priceUsdMt": 848,
+        "deltaPct": 1.19,
+        "asOf": "2026-12-07T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 863,
-        "comparisonAsOf": "2026-12-03T17:00:00.000Z"
+        "previousPriceUsdMt": 838,
+        "comparisonAsOf": "2026-12-04T17:00:00.000Z"
       },
       {
         "port": "Singapore",
@@ -90,13 +90,13 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 1069,
-        "deltaPct": -2.24,
-        "asOf": "2026-12-04T17:00:00.000Z",
+        "priceUsdMt": 1089.5,
+        "deltaPct": 1.92,
+        "asOf": "2026-12-07T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 1093.5,
-        "comparisonAsOf": "2026-12-03T17:00:00.000Z"
+        "previousPriceUsdMt": 1069,
+        "comparisonAsOf": "2026-12-04T17:00:00.000Z"
       },
       {
         "port": "Singapore",
@@ -104,13 +104,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 591.5,
-        "deltaPct": -2.31,
-        "asOf": "2026-12-04T17:00:00.000Z",
+        "priceUsdMt": 595,
+        "deltaPct": 0.59,
+        "asOf": "2026-12-07T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 605.5,
-        "comparisonAsOf": "2026-12-03T17:00:00.000Z"
+        "previousPriceUsdMt": 591.5,
+        "comparisonAsOf": "2026-12-04T17:00:00.000Z"
       },
       {
         "port": "Rotterdam",
@@ -118,13 +118,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 655,
-        "deltaPct": -2.02,
-        "asOf": "2026-12-04T17:00:00.000Z",
+        "priceUsdMt": 663,
+        "deltaPct": 1.22,
+        "asOf": "2026-12-07T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 668.5,
-        "comparisonAsOf": "2026-12-03T17:00:00.000Z"
+        "previousPriceUsdMt": 655,
+        "comparisonAsOf": "2026-12-04T17:00:00.000Z"
       },
       {
         "port": "Rotterdam",
@@ -132,13 +132,13 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 1057.5,
-        "deltaPct": -2.67,
-        "asOf": "2026-12-04T17:00:00.000Z",
+        "priceUsdMt": 1032,
+        "deltaPct": -2.41,
+        "asOf": "2026-12-07T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 1086.5,
-        "comparisonAsOf": "2026-12-03T17:00:00.000Z"
+        "previousPriceUsdMt": 1057.5,
+        "comparisonAsOf": "2026-12-04T17:00:00.000Z"
       },
       {
         "port": "Rotterdam",
@@ -146,13 +146,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 565,
-        "deltaPct": -1.74,
-        "asOf": "2026-12-04T17:00:00.000Z",
+        "priceUsdMt": 559.5,
+        "deltaPct": -0.97,
+        "asOf": "2026-12-07T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 575,
-        "comparisonAsOf": "2026-12-03T17:00:00.000Z"
+        "previousPriceUsdMt": 565,
+        "comparisonAsOf": "2026-12-04T17:00:00.000Z"
       },
       {
         "port": "Busan",
@@ -160,13 +160,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 800,
-        "deltaPct": -2.44,
-        "asOf": "2026-12-04T00:00:00.000Z",
+        "priceUsdMt": 810,
+        "deltaPct": 1.25,
+        "asOf": "2026-12-07T00:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 820,
-        "comparisonAsOf": "2026-12-03T00:00:00.000Z"
+        "previousPriceUsdMt": 800,
+        "comparisonAsOf": "2026-12-04T00:00:00.000Z"
       },
       {
         "port": "Busan",
@@ -174,13 +174,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 610,
-        "deltaPct": -1.61,
-        "asOf": "2026-12-04T00:00:00.000Z",
+        "priceUsdMt": 600,
+        "deltaPct": -1.64,
+        "asOf": "2026-12-07T00:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 620,
-        "comparisonAsOf": "2026-12-03T00:00:00.000Z"
+        "previousPriceUsdMt": 610,
+        "comparisonAsOf": "2026-12-04T00:00:00.000Z"
       },
       {
         "port": "Houston",
@@ -188,13 +188,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 733.5,
-        "deltaPct": -3.61,
-        "asOf": "2026-12-04T17:00:00.000Z",
+        "priceUsdMt": 739,
+        "deltaPct": 0.75,
+        "asOf": "2026-12-07T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 761,
-        "comparisonAsOf": "2026-12-03T17:00:00.000Z"
+        "previousPriceUsdMt": 733.5,
+        "comparisonAsOf": "2026-12-04T17:00:00.000Z"
       },
       {
         "port": "Houston",
@@ -202,13 +202,13 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 1081,
-        "deltaPct": -6.24,
-        "asOf": "2026-12-04T17:00:00.000Z",
+        "priceUsdMt": 1071,
+        "deltaPct": -0.93,
+        "asOf": "2026-12-07T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 1153,
-        "comparisonAsOf": "2026-12-03T17:00:00.000Z"
+        "previousPriceUsdMt": 1081,
+        "comparisonAsOf": "2026-12-04T17:00:00.000Z"
       },
       {
         "port": "Houston",
@@ -216,13 +216,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 507,
-        "deltaPct": -5.76,
-        "asOf": "2026-12-04T17:00:00.000Z",
+        "priceUsdMt": 509,
+        "deltaPct": 0.39,
+        "asOf": "2026-12-07T17:00:00.000Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 538,
-        "comparisonAsOf": "2026-12-03T17:00:00.000Z"
+        "previousPriceUsdMt": 507,
+        "comparisonAsOf": "2026-12-04T17:00:00.000Z"
       },
       {
         "port": "Busan",
@@ -230,35 +230,35 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 713.22,
-        "deltaPct": -2.75,
-        "asOf": "2026-12-07T05:00:00.000Z",
+        "priceUsdMt": 715.4,
+        "deltaPct": 0.27,
+        "asOf": "2026-12-08T05:00:00.000Z",
         "source": "Energy benchmark proxy (indicative)",
         "provider": "Yahoo Finance",
         "indicative": true,
         "benchmarkSymbol": "HO=F",
-        "benchmarkPrice": 3.3647000789642334
+        "benchmarkPrice": 3.375
       }
     ]
   },
   "indices": {
     "bdi": {
       "value": 3295,
-      "deltaPct": -0.09,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-07T14:33:12.163Z"
     },
     "capesizeTc": {
       "value": 5256,
-      "deltaPct": -0.83,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-07T14:33:12.380Z"
     },
     "panamaxTc": {
       "value": 2513,
-      "deltaPct": 1.17,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-07T14:33:12.442Z"
@@ -274,15 +274,83 @@
   },
   "news": [
     {
+      "title": "Hudong-Zhonghua advances $760m expansion",
+      "link": "https://splash247.com/hudong-zhonghua-advances-760m-expansion/",
+      "pubDate": "Tue, 08 Dec 2026 07:28:45 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "China’s leading LNG carrier builder, Hudong-Zhonghua, is pressing ahead with a RMB5.08bn ($760m) expansion of its Shanghai shipyard as Chinese yards make unprecedented inroads into a market historically dominated by South Korea. A consortium comprising CSSC’s Ninth Design and Res",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/01/Hudong-Zhonghua.jpg",
+      "en": {
+        "headline": "Hudong-Zhonghua advances $760m expansion",
+        "summary": "China’s leading LNG carrier builder, Hudong-Zhonghua, is pressing ahead with a RMB5.08bn ($760m) expansion of its Shanghai shipyard as Chinese yards make unprecedented inroads into a market historically dominated by South Korea. A consortium comprising CSSC’s Ninth Design and Res",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "LNG carrier ablaze in Hormuz",
+      "link": "https://splash247.com/lng-carrier-ablaze-in-hormuz/",
+      "pubDate": "Tue, 08 Dec 2026 07:27:46 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "An LNG carrier caught fire in the Strait of Hormuz yesterday, the second attack on a gas carrier in the waterway in less than a week. United Kingdom Maritime Trade Operations (UKMTO) reported that the vessel was struck by an unidentified projectile off Oman while exiting the stra",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/06/Hormuz-IMO.jpg",
+      "en": {
+        "headline": "LNG carrier ablaze in Hormuz",
+        "summary": "An LNG carrier caught fire in the Strait of Hormuz yesterday, the second attack on a gas carrier in the waterway in less than a week. United Kingdom Maritime Trade Operations (UKMTO) reported that the vessel was struck by an unidentified projectile off Oman while exiting the stra",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Freight volatility drives $500m Glencore earnings upgrade",
+      "link": "https://splash247.com/freight-volatility-drives-500m-glencore-earnings-upgrade/",
+      "pubDate": "Tue, 08 Dec 2026 07:26:37 +0000",
+      "source": "Splash247",
+      "category": "Carbon",
+      "summary": "The extraordinary volatility in shipping markets this year has helped commodity trading giant Glencore raise its earnings forecast for its marketing division by another $500m. Speaking during the Swiss group’s annual investor update yesterday, CEO Gary Nagle identified freight as",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/09/Alpine-Amalia-Glencore.jpg",
+      "en": {
+        "headline": "Freight volatility drives $500m Glencore earnings upgrade",
+        "summary": "The extraordinary volatility in shipping markets this year has helped commodity trading giant Glencore raise its earnings forecast for its marketing division by another $500m. Speaking during the Swiss group’s annual investor update yesterday, CEO Gary Nagle identified freight as",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Boxship orderbook swells to 50% of existing fleet",
+      "link": "https://splash247.com/boxship-orderbook-swells-to-50-of-existing-fleet/",
+      "pubDate": "Tue, 08 Dec 2026 06:37:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "The containership orderbook has reached the equivalent of half the existing global fleet in capacity terms just as fresh research suggests even exceptionally strong cargo growth may not be sufficient to prevent vessel demand contracting next year. The latest data from broker Arro",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/04/MSC-Migsan-MSC-Zivana-naming-ceremony.jpg",
+      "en": {
+        "headline": "Boxship orderbook swells to 50% of existing fleet",
+        "summary": "The containership orderbook has reached the equivalent of half the existing global fleet in capacity terms just as fresh research suggests even exceptionally strong cargo growth may not be sufficient to prevent vessel demand contracting next year. The latest data from broker Arro",
+        "source": "Splash247"
+      }
+    },
+    {
       "title": "Maritime Events: Show me the delegate list",
       "link": "https://splash247.com/maritime-events-show-me-the-delegate-list/",
-      "pubDate": "Mon, 07 Dec 2026 20:00:00 +0000",
+      "pubDate": "Tue, 08 Dec 2026 03:00:00 +0000",
       "source": "Splash247",
       "category": "Carbon",
       "summary": "Splash co-founder Grant Rowles questions where maritime companies find value from conference sponsorships and why securing a speaking slot should not come at the expense of reaching the right audience. As maritime companies start finalising their event budgets for 2027, I wanted ",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 1,
+      "hoursAgo": 4,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Conference-sponsorship.jpg",
       "en": {
         "headline": "Maritime Events: Show me the delegate list",
@@ -291,20 +359,122 @@
       }
     },
     {
-      "title": "Boxship orderbook swells to 50% of existing fleet",
-      "link": "https://splash247.com/boxship-orderbook-swells-to-50-of-existing-fleet/",
-      "pubDate": "Mon, 07 Dec 2026 19:07:00 +0000",
+      "title": "Vestas hit by second offshore wind turbine blade failure",
+      "link": "https://splash247.com/vestas-hit-by-second-offshore-wind-turbine-blade-failure/",
+      "pubDate": "Tue, 08 Dec 2026 02:40:00 +0000",
       "source": "Splash247",
       "category": "Trade",
-      "summary": "The containership orderbook has reached the equivalent of half the existing global fleet in capacity terms just as fresh research suggests even exceptionally strong cargo growth may not be sufficient to prevent vessel demand contracting next year. The latest data from Arrow shows",
+      "summary": "Danish wind turbine manufacturer Vestas is investigating another blade failure involving its flagship 15MW offshore wind turbine, this time at the Hollandse Kust West VI wind farm off the Netherlands. The company said a blade broke during operation, with sections detaching from t",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/04/MSC-Migsan-MSC-Zivana-naming-ceremony.jpg",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Vestas-turbine.jpg",
       "en": {
-        "headline": "Boxship orderbook swells to 50% of existing fleet",
-        "summary": "The containership orderbook has reached the equivalent of half the existing global fleet in capacity terms just as fresh research suggests even exceptionally strong cargo growth may not be sufficient to prevent vessel demand contracting next year. The latest data from Arrow shows",
+        "headline": "Vestas hit by second offshore wind turbine blade failure",
+        "summary": "Danish wind turbine manufacturer Vestas is investigating another blade failure involving its flagship 15MW offshore wind turbine, this time at the Hollandse Kust West VI wind farm off the Netherlands. The company said a blade broke during operation, with sections detaching from t",
         "source": "Splash247"
+      }
+    },
+    {
+      "title": "Perenco readies jackup for North Sea platform removal",
+      "link": "https://splash247.com/perenco-readies-jackup-for-north-sea-platform-removal/",
+      "pubDate": "Tue, 08 Dec 2026 02:30:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Offshore decommissioning specialist Petrodec is set to deploy its heavy-lift jackup Obana for another platform removal campaign in the UK sector of the North Sea. An offshore operational notice issued on Monday revealed that the vessel would remove infrastructure at the Perenco-o",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2025/09/Obana.jpg",
+      "en": {
+        "headline": "Perenco readies jackup for North Sea platform removal",
+        "summary": "Offshore decommissioning specialist Petrodec is set to deploy its heavy-lift jackup Obana for another platform removal campaign in the UK sector of the North Sea. An offshore operational notice issued on Monday revealed that the vessel would remove infrastructure at the Perenco-o",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Woodside FPSO heads to Seatrium for repairs and upgrades",
+      "link": "https://splash247.com/woodside-fpso-heads-to-seatrium-for-repairs-and-upgrades/",
+      "pubDate": "Tue, 08 Dec 2026 02:20:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Australian energy major Woodside’s Pyrenees Venture FPSO is undergoing maintenance and life-extension work in Singapore amid continued regulatory scrutiny of its offshore Western Australia operations. Vessel tracking data places the FPSO at Seatrium’s Tuas Boulevard Yard, with Wo",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Pyrenees-Venture.jpg",
+      "en": {
+        "headline": "Woodside FPSO heads to Seatrium for repairs and upgrades",
+        "summary": "Australian energy major Woodside’s Pyrenees Venture FPSO is undergoing maintenance and life-extension work in Singapore amid continued regulatory scrutiny of its offshore Western Australia operations. Vessel tracking data places the FPSO at Seatrium’s Tuas Boulevard Yard, with Wo",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Seagems seals $427m Petrobras pipelay vessel deal",
+      "link": "https://splash247.com/seagems-seals-427m-petrobras-pipelay-vessel-deal/",
+      "pubDate": "Tue, 08 Dec 2026 02:10:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Paratus Energy Services has confirmed that its Seagems joint venture with Malaysia&#8217;s Vantris Energy has signed a four-year contract worth approximately $427m with Petrobras for the pipelay support vessel (PLSV) Jade. The agreement covers subsea engineering, installation and",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/09/Sapura-Jade-Seagems.jpg",
+      "en": {
+        "headline": "Seagems seals $427m Petrobras pipelay vessel deal",
+        "summary": "Paratus Energy Services has confirmed that its Seagems joint venture with Malaysia&#8217;s Vantris Energy has signed a four-year contract worth approximately $427m with Petrobras for the pipelay support vessel (PLSV) Jade. The agreement covers subsea engineering, installation and",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Congress Votes to Roll Back California’s Controversial Ship and Harbor Craft Emissions Rules",
+      "link": "https://gcaptain.com/congress-votes-to-roll-back-californias-controversial-ship-and-harbor-craft-emissions-rules/",
+      "pubDate": "Mon, 07 Dec 2026 23:42:42 +0000",
+      "source": "gCaptain",
+      "category": "Carbon",
+      "summary": "The U.S. Congress has voted to overturn federal approvals underpinning two of California’s controversial maritime emissions regulations, handing a major victory to maritime industry groups that have fought the requirements...",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/08/shutterstock_2095482682.jpg",
+      "en": {
+        "headline": "Congress Votes to Roll Back California’s Controversial Ship and Harbor Craft Emissions Rules",
+        "summary": "The U.S. Congress has voted to overturn federal approvals underpinning two of California’s controversial maritime emissions regulations, handing a major victory to maritime industry groups that have fought the requirements...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz",
+      "link": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
+      "pubDate": "Mon, 07 Dec 2026 22:27:56 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "A liquefied natural gas (LNG) carrier is battling an onboard fire after being struck by an unidentified projectile while exiting the Strait of Hormuz on Monday, marking the latest in...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 9,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/08/2026-07-31T061146Z_355163413_RC2ROMAOX291_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x522.jpg",
+      "en": {
+        "headline": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz",
+        "summary": "A liquefied natural gas (LNG) carrier is battling an onboard fire after being struck by an unidentified projectile while exiting the Strait of Hormuz on Monday, marking the latest in...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "U.S. Coast Guard Selects East Coast Homeport for Two New Arctic Icebreakers",
+      "link": "https://gcaptain.com/u-s-coast-guard-selects-east-coast-homeport-for-two-new-arctic-icebreakers/",
+      "pubDate": "Mon, 07 Dec 2026 20:17:51 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The U.S. Coast Guard announced Monday that Newport, Rhode Island, will serve as the homeport for two of its future Arctic Security Cutters (ASCs), establishing an East Coast base for...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 11,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/07/MPI-USCG-Ice1_Jul1-800x536.jpg",
+      "en": {
+        "headline": "U.S. Coast Guard Selects East Coast Homeport for Two New Arctic Icebreakers",
+        "summary": "The U.S. Coast Guard announced Monday that Newport, Rhode Island, will serve as the homeport for two of its future Arctic Security Cutters (ASCs), establishing an East Coast base for...",
+        "source": "gCaptain"
       }
     },
     {
@@ -316,28 +486,11 @@
       "summary": "Malaysia’s MISC has finalised a 20-year deal with compatriot Petronas Gas for its first floating storage and regasification unit (FSRU). The Bursa Malaysia-listed shipping group said its wholly owned subsidiary, Southern Gas Terminal, had signed an agreement to supply, operate an",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 2,
+      "hoursAgo": 14,
       "imageUrl": "https://splash247.com/wp-content/uploads/2022/11/MISC-LNG.jpg",
       "en": {
         "headline": "MISC puts pen to paper on 20-year FSRU deal",
         "summary": "Malaysia’s MISC has finalised a 20-year deal with compatriot Petronas Gas for its first floating storage and regasification unit (FSRU). The Bursa Malaysia-listed shipping group said its wholly owned subsidiary, Southern Gas Terminal, had signed an agreement to supply, operate an",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Diana boosts ultramax earnings with Fednav fixture",
-      "link": "https://splash247.com/diana-boosts-ultramax-earnings-with-fednav-fixture/",
-      "pubDate": "Mon, 07 Dec 2026 17:43:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Greek bulker owner Diana Shipping has secured a near-39% increase in daily hire for one of its ultramaxes in a fresh charter deal with Canada&#8217;s Fednav. The New York-listed owner has fixed the 2017-built, 60,456 dwt DSI Phoenix at $18,750 per day, up from the $13,500 it was ",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 2,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/DSI-Phoenix-likaJzuchiN-Marine-Traffic.jpg",
-      "en": {
-        "headline": "Diana boosts ultramax earnings with Fednav fixture",
-        "summary": "Greek bulker owner Diana Shipping has secured a near-39% increase in daily hire for one of its ultramaxes in a fresh charter deal with Canada&#8217;s Fednav. The New York-listed owner has fixed the 2017-built, 60,456 dwt DSI Phoenix at $18,750 per day, up from the $13,500 it was ",
         "source": "Splash247"
       }
     },
@@ -350,7 +503,7 @@
       "summary": "A U.S. Navy Military Sealift Command vessel has completed maintenance and repair work at an Indian shipyard, marking another milestone in Washington’s efforts to expand its naval maintenance network across...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 2,
+      "hoursAgo": 14,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HY3W0TkXQAAtUM5.jpeg",
       "en": {
         "headline": "U.S. Navy Supply Ship Completes Repairs in India as Maritime Partnership Deepens",
@@ -367,7 +520,7 @@
       "summary": "More than 12 years after Malaysia Airlines Flight MH370 disappeared, marine robotics company Ocean Infinity has resumed its search for the missing aircraft in the southern Indian Ocean, according to...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 3,
+      "hoursAgo": 15,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2017/10/2017-10-03T025042Z_320589386_RC1CE6B6DFF0_RTRMADP_3_MALAYSIA-AIRLINES-MH370.jpg",
       "en": {
         "headline": "Ocean Infinity Resumes Search for Missing Malaysia Airlines Flight MH370",
@@ -384,164 +537,11 @@
       "summary": "Billionaire Vincent Bolloré is fighting bribery allegations linked to a Togo port contract at a Paris trial after a deal to plead guilty fell apart.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 3,
-      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80",
+      "hoursAgo": 15,
+      "imageUrl": "https://images.unsplash.com/photo-1569263979104-8659937a0c8c?auto=format&fit=crop&w=800&q=80",
       "en": {
         "headline": "Billionaire Bolloré Tried for Bribery Over African Port Deal",
         "summary": "Billionaire Vincent Bolloré is fighting bribery allegations linked to a Togo port contract at a Paris trial after a deal to plead guilty fell apart.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
-      "link": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
-      "pubDate": "Mon, 07 Dec 2026 16:24:41 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Maritime security threat level raised in Gulf of Oman following a series of attacks on anchored tankers off the UAE. A fresh tanker attack in the Strait of Hormuz on...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 4,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/2026-11-10T010006Z_486300104_RC2L3LAZ4THB_RTRMADP_3_CLIMATE-COP31-EMISSIONS-800x533.jpg",
-      "en": {
-        "headline": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
-        "summary": "Maritime security threat level raised in Gulf of Oman following a series of attacks on anchored tankers off the UAE. A fresh tanker attack in the Strait of Hormuz on...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "U.S. Removes Eight Tankers From Sanctions List in Latest OFAC Review",
-      "link": "https://gcaptain.com/u-s-removes-eight-tankers-from-sanctions-list-in-latest-ofac-review/",
-      "pubDate": "Mon, 07 Dec 2026 16:20:25 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The U.S. Department of the Treasury on Monday removed eight tankers from its sanctions blacklist, including vessels previously targeted for their links to Iranian shipping and oil trading networks, as...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 4,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/03/shutterstock_665249254.jpg",
-      "en": {
-        "headline": "U.S. Removes Eight Tankers From Sanctions List in Latest OFAC Review",
-        "summary": "The U.S. Department of the Treasury on Monday removed eight tankers from its sanctions blacklist, including vessels previously targeted for their links to Iranian shipping and oil trading networks, as...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Weatherford expands subsea intervention deal with Petrobras",
-      "link": "https://splash247.com/weatherford-expands-subsea-intervention-deal-with-petrobras/",
-      "pubDate": "Mon, 07 Dec 2026 12:00:00 +0000",
-      "source": "Splash247",
-      "category": "Bunker",
-      "summary": "US oilfield services firm Weatherford has secured an expansion of its existing subsea intervention contract with Brazilian state-owned oil and gas giant Petrobras. The contract amendment adds simplified 10,000 psi subsea intervention systems to Weatherford’s existing scope of wor",
-      "tag": "Bunker",
-      "tagClass": "",
-      "hoursAgo": 8,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/07/Weatherford.jpg",
-      "en": {
-        "headline": "Weatherford expands subsea intervention deal with Petrobras",
-        "summary": "US oilfield services firm Weatherford has secured an expansion of its existing subsea intervention contract with Brazilian state-owned oil and gas giant Petrobras. The contract amendment adds simplified 10,000 psi subsea intervention systems to Weatherford’s existing scope of wor",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Shipping&#8217;s green lull is a gift to owners who use it",
-      "link": "https://splash247.com/shippings-green-lull-is-a-gift-to-owners-who-use-it/",
-      "pubDate": "Mon, 07 Dec 2026 11:27:00 +0000",
-      "source": "Splash247",
-      "category": "Carbon",
-      "summary": "Wolfgang Lehmacher and Mikael Lind write for Splash today. In 2022, we interviewed contributors from 13 companies and public enterprises, five international organisations and a university how shipping&#8217;s decarbonisation might unfold. Most believed the industry was living in ",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 8,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2025/02/Ammonia-fuelled-gas-carrier-NYK-Yara.jpg",
-      "en": {
-        "headline": "Shipping&#8217;s green lull is a gift to owners who use it",
-        "summary": "Wolfgang Lehmacher and Mikael Lind write for Splash today. In 2022, we interviewed contributors from 13 companies and public enterprises, five international organisations and a university how shipping&#8217;s decarbonisation might unfold. Most believed the industry was living in ",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History",
-      "link": "https://gcaptain.com/msc-buys-former-newnew-polar-bear-vessel-with-arctic-and-baltic-sea-incident-history/",
-      "pubDate": "Mon, 07 Dec 2026 11:04:42 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Mediterranean Shipping Company (MSC) has reportedly acquired the 1,638-TEU container ship Belle Aries, formerly known as Newnew Polar Bear, a vessel with an unusual history that includes multiple voyages along Russia's Northern Sea Route (NSR) and involvement in the 2023 Balticco",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 9,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/10/2023-10-24T145439Z_803620972_RC22Z3APNU6L_RTRMADP_3_FINLAND-ESTONIA-GAS-800x533.jpg",
-      "en": {
-        "headline": "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History",
-        "summary": "Mediterranean Shipping Company (MSC) has reportedly acquired the 1,638-TEU container ship Belle Aries, formerly known as Newnew Polar Bear, a vessel with an unusual history that includes multiple voyages along Russia's Northern Sea Route (NSR) and involvement in the 2023 Balticco",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Russia Launches 10th Nuclear Icebreaker, Eyes Year-Round Arctic Shipping",
-      "link": "https://gcaptain.com/russia-launches-10th-nuclear-icebreaker-eyes-year-round-arctic-shipping/",
-      "pubDate": "Mon, 07 Dec 2026 10:29:33 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Russian President Vladimir Putin on Saturday oversaw the launch of the nuclear-powered icebreaker Leningrad at the Baltic Shipyard in St. Petersburg. The vessel is slated to become Russia’s 10th nuclear icebreaker in service and a key milestone in the country's efforts to achieve",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 9,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/TBFPAP0DSbZAGikFUx6gAO0WALEiuA52.jpg",
-      "en": {
-        "headline": "Russia Launches 10th Nuclear Icebreaker, Eyes Year-Round Arctic Shipping",
-        "summary": "Russian President Vladimir Putin on Saturday oversaw the launch of the nuclear-powered icebreaker Leningrad at the Baltic Shipyard in St. Petersburg. The vessel is slated to become Russia’s 10th nuclear icebreaker in service and a key milestone in the country's efforts to achieve",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "HTK Shipping expands handysize fleet",
-      "link": "https://splash247.com/htk-shipping-expands-handysize-fleet/",
-      "pubDate": "Mon, 07 Dec 2026 10:14:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Vietnam’s HTK Shipping &#38; Import Export has emerged as an active buyer in the handysize S&#38;P market, snapping up its third 2013-built bulker this year. Its latest acquisition is the HTK Sunflower (ex-Ansac Pride), acquired from Uni-Asia Shipping and built at Japan’s Onomich",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 10,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2021/04/Articulate-handysize-bulker.jpg",
-      "en": {
-        "headline": "HTK Shipping expands handysize fleet",
-        "summary": "Vietnam’s HTK Shipping &#38; Import Export has emerged as an active buyer in the handysize S&#38;P market, snapping up its third 2013-built bulker this year. Its latest acquisition is the HTK Sunflower (ex-Ansac Pride), acquired from Uni-Asia Shipping and built at Japan’s Onomich",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Stop selling on the IMO timeline",
-      "link": "https://splash247.com/stop-selling-on-the-imo-timeline/",
-      "pubDate": "Mon, 07 Dec 2026 10:08:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Equipment makers who built their pitch around an IMO deadline need a new one, and the costs owners already pay are a better place to start. Anna Soboleva, the founder of Nebula, a marketing consultancy, explains. For the past two years, a good share of the marketing aimed at ship",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 10,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2022/04/Emissions-Rating.jpg",
-      "en": {
-        "headline": "Stop selling on the IMO timeline",
-        "summary": "Equipment makers who built their pitch around an IMO deadline need a new one, and the costs owners already pay are a better place to start. Anna Soboleva, the founder of Nebula, a marketing consultancy, explains. For the past two years, a good share of the marketing aimed at ship",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Norway&#8217;s Government Limits Future Arctic Oil Drilling to Secure Backing for Budget",
-      "link": "https://gcaptain.com/norways-government-limits-future-arctic-oil-drilling-to-secure-backing-for-budget/",
-      "pubDate": "Mon, 07 Dec 2026 10:01:00 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Norway will further restrict where oil companies can explore in the Arctic in future, under a fiscal budget deal the minority Labour government concluded on Monday with its partners to avoid a government collapse.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 10,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/09/Johan-Castberg-FPSO.jpg",
-      "en": {
-        "headline": "Norway&#8217;s Government Limits Future Arctic Oil Drilling to Secure Backing for Budget",
-        "summary": "Norway will further restrict where oil companies can explore in the Arctic in future, under a fiscal budget deal the minority Labour government concluded on Monday with its partners to avoid a government collapse.",
         "source": "gCaptain"
       }
     }
