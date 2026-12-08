@@ -165,6 +165,16 @@ const server = createServer((req, res) => {
         return;
     }
 
+    if (url.pathname === '/store' || url.pathname === '/store/') {
+        res.writeHead(302, { Location: `/impa${url.search}` });
+        res.end();
+        return;
+    }
+    if (url.pathname === '/toolkit') {
+        sendStatic(res, join(ROOT, 'toolkit.html'));
+        return;
+    }
+
     let abs = safePath(url.pathname);
     if (abs && existsSync(abs) && statSync(abs).isDirectory()) {
         abs = join(abs, 'index.html');

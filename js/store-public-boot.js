@@ -15,9 +15,6 @@
                     item = (search.items || []).find((i) => (i.impa_code || i.code) === route.impa);
                 }
                 if (item) {
-                    if (typeof TVC_MaritimeToolkit !== 'undefined') {
-                        TVC_MaritimeToolkit.setActiveTool('catalog');
-                    }
                     TVC_StoreMenu.openImpaDetailModal(item);
                     return true;
                 }
@@ -26,10 +23,6 @@
             }
         }
 
-        if (globalThis.TVC_SearchPortal?.executePortalSearch) {
-            await globalThis.TVC_SearchPortal.executePortalSearch(q);
-            return true;
-        }
         return false;
     }
 
@@ -44,18 +37,7 @@
         TVC_StoreMenu.setPublicMode(true);
         TVC_StoreManager.bootstrapInstantCatalog();
 
-        if (typeof TVC_MaritimeToolkit !== 'undefined') {
-            await TVC_MaritimeToolkit.init();
-        }
-
         const params = new URLSearchParams(window.location.search);
-        const toolTab = typeof TVC_MaritimeToolkit?.resolveToolkitToolFromLocation === 'function'
-            ? TVC_MaritimeToolkit.resolveToolkitToolFromLocation()
-            : params.get('tool');
-        if (toolTab && typeof TVC_MaritimeToolkit !== 'undefined') {
-            TVC_MaritimeToolkit.openToolkitModule(toolTab, { scroll: false, syncUrl: true });
-        }
-
         await TVC_StoreMenu.render();
         const fullIngest = TVC_StoreManager.scheduleFullCatalogIngest();
 
@@ -70,9 +52,6 @@
         if (searchQ && String(searchQ).trim()) {
             const handled = await applyQueryDirectAnswer(params);
             if (!handled) {
-                if (typeof TVC_MaritimeToolkit !== 'undefined') {
-                    TVC_MaritimeToolkit.setActiveTool('catalog');
-                }
                 await TVC_StoreManager.searchCatalog(String(searchQ).trim());
                 await TVC_StoreMenu.render();
             }
@@ -82,9 +61,6 @@
             try {
                 const item = await TVC_StoreManager.getItemByCode(impaCode);
                 if (item) {
-                    if (typeof TVC_MaritimeToolkit !== 'undefined') {
-                        TVC_MaritimeToolkit.setActiveTool('catalog');
-                    }
                     TVC_StoreMenu.openImpaDetailModal(item);
                 }
             } catch (err) {

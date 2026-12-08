@@ -19,6 +19,7 @@ const HIGH_IMPRESSION_STORE_CODES = new Set([
 const CORE_PAGES = [
   { path: '/', changefreq: 'weekly', priority: '1.0' },
   { path: '/toolkit', changefreq: 'weekly', priority: '0.9' },
+  { path: '/impa', changefreq: 'weekly', priority: '0.9' },
   { path: '/mro/valves', changefreq: 'weekly', priority: '0.88' },
   { path: '/mro/pipes-fittings', changefreq: 'weekly', priority: '0.88' },
   { path: '/mro/bearings', changefreq: 'weekly', priority: '0.88' },

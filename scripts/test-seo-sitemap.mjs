@@ -108,10 +108,10 @@ check('html rating row', html.includes('<th scope="row">Rating</th>'));
 check('html material row', html.includes('<th scope="row">Material</th>'));
 check('html standard unit row', html.includes('<th scope="row">Standard Unit</th>'));
 check(
-    'html toolkit cta',
+    'html catalog cta',
     html.includes('class="btn-toolkit"')
-        && html.includes(`href="https://www.thevesselcode.com/toolkit?impa=${TEST_CODE}"`)
-        && html.includes('Open Maritime Toolkit'),
+        && html.includes(`href="https://www.thevesselcode.com/impa?impa=${TEST_CODE}"`)
+        && html.includes('Open IMPA Catalog'),
 );
 check('html tvc-sm conversion banner', html.includes('class="tvc-sm-banner"'));
 check('html fleet pilot cta', html.includes('inquiry=poc') || html.includes('14-Day Free PoC'));
@@ -342,22 +342,23 @@ GSC_HUB_CODES.forEach((code) => {
 });
 
 const toolkit = readFileSync(join(root, 'toolkit.html'), 'utf8');
-check('toolkit high-intent impa grid', toolkit.includes('class="high-intent-impa-grid"'));
+const catalog = readFileSync(join(root, 'impa', 'index.html'), 'utf8');
+check('catalog high-intent impa grid', catalog.includes('class="high-intent-impa-grid"'));
 GSC_HUB_CODES.forEach((code) => {
-    check(`toolkit links /store/${code}`, toolkit.includes(`href="/store/${code}"`));
+    check(`catalog links /store/${code}`, catalog.includes(`href="/store/${code}"`));
 });
 check(
-    'toolkit catalog tab',
-    toolkit.includes('data-tool-tab="catalog"') || toolkit.includes('mkt-module-card--catalog'),
+    'toolkit has no catalog tab',
+    !toolkit.includes('data-tool-tab="catalog"') && !toolkit.includes('data-tool-panel="catalog"'),
 );
 check('toolkit canonical', toolkit.includes('rel="canonical" href="https://www.thevesselcode.com/toolkit"'));
-check('toolkit ship repair korea pillar link', toolkit.includes('href="/services#ship-repair-korea"') && toolkit.includes('Ship Repair in Korea'));
+check('catalog ship repair korea pillar link', catalog.includes('href="/services#ship-repair-korea"') && catalog.includes('Ship Repair in Korea'));
 check(
-    'toolkit industrial specs hub links',
-    toolkit.includes('href="/mro/valves"')
-        && toolkit.includes('href="/mro/pipes-fittings"')
-        && toolkit.includes('href="/mro/bearings"')
-        && toolkit.includes('href="/mro/tools"'),
+    'catalog industrial specs hub links',
+    catalog.includes('href="/mro/valves"')
+        && catalog.includes('href="/mro/pipes-fittings"')
+        && catalog.includes('href="/mro/bearings"')
+        && catalog.includes('href="/mro/tools"'),
 );
 check(
     'store page korea chandler hub footer link',
@@ -365,10 +366,10 @@ check(
         && html.includes('Ship Chandler'),
 );
 check(
-    'store page footer toolkit bridge',
+    'store page footer catalog bridge',
     html.includes('class="store-seo-footer-bridge"')
-        && html.includes('href="https://www.thevesselcode.com/toolkit"')
-        && html.includes('Maritime Toolkit'),
+        && html.includes('href="https://www.thevesselcode.com/impa"')
+        && html.includes('IMPA Catalog'),
 );
 check(
     'store page ship repair korea footer link',

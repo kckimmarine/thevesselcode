@@ -343,7 +343,7 @@
             <div class="tvc-vessel-lookup-actions">
                 <button type="button" class="tvc-vessel-lookup-ais home-btn home-btn-primary" data-ais-imo="${esc(v.imo)}" data-ais-name="${esc(v.name)}" data-ais-mmsi="${esc(v.mmsi || '')}">🗺️ View Live Position</button>
                 <a class="tvc-vessel-lookup-tool-link" href="/toolkit?tool=bunker#tab-bunker">⛽ Voyage Fuel &amp; CO2 Calc</a>
-                <a class="tvc-vessel-lookup-tool-link" href="/toolkit?tool=catalog#tab-impa">📦 Verified Stores (IMPA)</a>
+                <a class="tvc-vessel-lookup-tool-link" href="/impa">📦 Verified Stores (IMPA)</a>
             </div>
         </article>`;
     }

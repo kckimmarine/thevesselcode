@@ -12,6 +12,12 @@
         'nav.services': { en: 'Services', ko: '서비스' },
         'nav.services.repair': { en: 'Ship Repair', ko: '선박 수리' },
         'nav.services.underwater': { en: 'Underwater Services', ko: '수중 서비스' },
+        'nav.services.impa': { en: 'IMPA Catalog', ko: 'IMPA 카탈로그' },
+        'impa.document.title': { en: 'IMPA Catalog | THE VESSEL CODE', ko: 'IMPA 카탈로그 | THE VESSEL CODE' },
+        'impa.meta.description': {
+            en: 'Search the IMPA marine stores catalog by code, name, or category and view item specifications.',
+            ko: 'IMPA 선용품 카탈로그에서 코드, 이름 또는 카테고리로 검색하고 품목 규격을 확인하세요.',
+        },
         'nav.services.tvcSm': { en: 'TVC-SM Fleet Management', ko: 'TVC-SM 선박 관리' },
         'nav.services.globalHubs': { en: 'Korea Port & Global Hubs', ko: '한국 항만·글로벌 허브' },
         'nav.underwater': { en: 'Underwater Services', ko: '수중 서비스' },
@@ -383,8 +389,8 @@
         },
         'home.impa.title': { en: 'Popular Marine Stores & Critical Parts', ko: '인기 선용품 · 핵심 부품' },
         'home.impa.lead': {
-            en: 'Tap a code — open the IMPA plate in the Toolkit viewer instantly.',
-            ko: '코드를 누르면 Toolkit 도판 뷰어에서 즉시 열립니다.',
+            en: 'Tap a code — open its IMPA specification page instantly.',
+            ko: '코드를 누르면 IMPA 품목 규격 페이지가 즉시 열립니다.',
         },
         'home.impa.hub.title': {
             en: 'High-traffic IMPA catalog pages',
@@ -719,8 +725,8 @@
         'billing.portal.cta': { en: 'Manage subscription & invoices', ko: '구독·청구서 관리' },
 
         'tk.meta.description': {
-            en: 'Maritime Toolkit — IMPA catalog, bunker, flange, lube and paint cross-reference tools. Free for global seafarers.',
-            ko: '해운 실무 공구함 — IMPA·벙커·플랜지·윤활·페인트 조견. 선원·공무 모두 무료.',
+            en: 'Maritime Toolkit — bunker, flange, lube and paint cross-reference tools. Free for global seafarers.',
+            ko: '해운 실무 공구함 — 벙커·플랜지·윤활·페인트 조견. 선원·공무 모두 무료.',
         },
         'tk.document.title': {
             en: 'Maritime Toolkit | THE VESSEL CODE',
@@ -1389,6 +1395,7 @@
         home: 'home.meta.description',
         sm: 'sm.meta.description',
         toolkit: 'tk.meta.description',
+        impa: 'impa.meta.description',
         services: 'services.meta.description',
         contact: 'contact.meta.description',
         forum: 'forum.meta.description',
@@ -1398,6 +1405,7 @@
         home: 'home.document.title',
         sm: 'sm.document.title',
         toolkit: 'tk.document.title',
+        impa: 'impa.document.title',
         services: 'services.document.title',
         contact: 'contact.document.title',
         forum: 'forum.document.title',

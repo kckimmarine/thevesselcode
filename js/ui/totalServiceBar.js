@@ -26,7 +26,7 @@
             emoji: '📦',
             title: 'IMPA Stores Sourcing',
             subtitle: 'Direct Berth &amp; Anchorage Supply',
-            href: '/toolkit',
+            href: '/impa',
         },
         {
             id: 'repair',
@@ -61,7 +61,7 @@
         const cards = PILLARS.map((p) => {
             let href = p.href;
             if (p.id === 'impa' && impaCode) {
-                href = `/toolkit?impa=${encodeURIComponent(options.impaCode)}`;
+                href = `/impa?impa=${encodeURIComponent(options.impaCode)}`;
             }
             if (p.id === 'repair' && (options.impaCode || options.itemName)) {
                 const q = new URLSearchParams();

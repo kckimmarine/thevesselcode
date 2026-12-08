@@ -85,7 +85,7 @@ check('html json-ld breadcrumb', html.includes('BreadcrumbList'));
 check('html json-ld order action', html.includes('OrderAction'));
 check('html has og:image', html.includes('property="og:image"'));
 check('html has spec table', html.includes('spec-table'));
-check('html has toolkit link', html.includes('toolkit?impa='));
+check('html has catalog deep link', html.includes('impa?impa='));
 check('html has json-ld', html.includes('application/ld+json'));
 check('html has tvc-sm banner', html.includes('class="tvc-sm-banner"'));
 check('html has rfq lead block', html.includes('store-rfq-lead'));

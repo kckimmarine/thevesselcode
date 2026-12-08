@@ -16,6 +16,7 @@
             submenu: [
                 { href: '/services#ship-repair-korea', i18n: 'nav.services.repair' },
                 { href: '/underwater-services', i18n: 'nav.services.underwater' },
+                { href: '/impa', i18n: 'nav.services.impa' },
                 { href: '/sm', i18n: 'nav.services.tvcSm' },
                 { href: '/services/korea-ports-hub', i18n: 'nav.services.globalHubs' },
             ],
@@ -31,6 +32,7 @@
         { href: '/contact-us', i18n: 'nav.contact' },
         { href: '/services', i18n: 'nav.services' },
         { href: '/underwater-services', i18n: 'nav.underwater' },
+        { href: '/impa', i18n: 'nav.services.impa' },
     ];
 
     const LOGO = '/icons/company-logo.png?v=20260804-logo-no-ring';
@@ -302,7 +304,7 @@
         ensureMarketingSocialMeta();
         const active = document.body.getAttribute('data-mkt-active') || '';
         const topbarEl = document.getElementById('marketing-topbar');
-        if (topbarEl) topbarEl.innerHTML = renderTopbar(active);
+        if (topbarEl) topbarEl.innerHTML = renderTopbar(active === 'impa' ? 'services' : active);
         const footerEl = document.getElementById('marketing-footer');
         if (footerEl) footerEl.innerHTML = renderFooter();
         ensureFloatingHotline();

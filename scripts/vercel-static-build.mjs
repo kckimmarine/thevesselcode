@@ -24,6 +24,7 @@ const STATIC_PATHS = [
   'forum',
   'insights',
   'toolkit.html',
+  'impa',
   'store-public.html',
   'manifest.json',
   'manifest-sm.json',

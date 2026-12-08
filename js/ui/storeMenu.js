@@ -292,7 +292,7 @@ const TVC_StoreMenu = (function () {
         const params = new URLSearchParams(window.location.search);
         params.delete('impa');
         const qs = params.toString();
-        return qs ? `/toolkit?${qs}` : '/toolkit';
+        return qs ? `/impa?${qs}` : '/impa';
     }
 
     function setPublicMode(enabled) {
@@ -1370,9 +1370,6 @@ const TVC_StoreMenu = (function () {
                 item = (search.items || []).find((i) => (i.impa_code || i.code) === code);
             }
             if (item) {
-                if (typeof TVC_MaritimeToolkit !== 'undefined') {
-                    TVC_MaritimeToolkit.setActiveTool('catalog');
-                }
                 openImpaDetailModal(item);
                 return true;
             }
@@ -1497,7 +1494,7 @@ const TVC_StoreMenu = (function () {
                 await runSearch(root, q);
                 return;
             }
-            if (globalThis.TVC_SearchPortal?.executePortalSearch && route?.direct && route.type !== 'catalog') {
+            if (!_publicMode && globalThis.TVC_SearchPortal?.executePortalSearch && route?.direct && route.type !== 'catalog') {
                 await globalThis.TVC_SearchPortal.executePortalSearch(q);
                 return;
             }
