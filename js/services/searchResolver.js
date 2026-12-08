@@ -197,6 +197,9 @@
             return { type: 'toolkit', href: `/toolkit?${param}` };
         }
         if (c.type === 'toolkit') {
+            if (c.tool === 'catalog') {
+                return { type: 'toolkit', href: `/impa?q=${encodeURIComponent(c.query || q)}` };
+            }
             const tool = c.tool && c.tool !== 'catalog' ? c.tool : null;
             const qs = tool ? `tool=${encodeURIComponent(tool)}&q=${encodeURIComponent(c.query || q)}` : `q=${encodeURIComponent(c.query || q)}`;
             return { type: 'toolkit', href: `/toolkit?${qs}` };

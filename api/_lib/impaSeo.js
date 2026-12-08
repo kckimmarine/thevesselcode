@@ -498,12 +498,12 @@ function buildTechArticleJsonLd(item, pageUrl, imageUrl) {
 }
 
 function buildBreadcrumbJsonLd(item, pageUrl, base) {
-    const toolkit = `${base.replace(/\/$/, '')}/toolkit`;
+    const catalog = `${base.replace(/\/$/, '')}/impa`;
     return {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
         itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Maritime Toolkit', item: toolkit },
+            { '@type': 'ListItem', position: 1, name: 'IMPA Catalog', item: catalog },
             { '@type': 'ListItem', position: 2, name: `IMPA ${item.impa_code}`, item: pageUrl },
         ],
     };
@@ -532,7 +532,7 @@ function buildRelatedItemsSectionHtml(item, related, base) {
         <ul class="related-list">
           ${list}
         </ul>
-        <p class="related-toolkit"><a href="${escapeHtml(`${base}/toolkit`)}">Maritime Toolkit — search all IMPA codes</a></p>
+        <p class="related-toolkit"><a href="${escapeHtml(`${base}/impa`)}">IMPA Catalog — search all IMPA codes</a></p>
       </section>`;
 }
 
@@ -593,7 +593,7 @@ function buildTvcSmConversionBannerHtml(base) {
 function buildStoreItemHtml(item, { origin } = {}) {
     const base = (origin || storeSeoOrigin()).replace(/\/$/, '');
     const pageUrl = `${base}/store/${item.impa_code}`;
-    const toolkitUrl = `${base}/toolkit?impa=${encodeURIComponent(item.impa_code)}`;
+    const catalogUrl = `${base}/impa?impa=${encodeURIComponent(item.impa_code)}`;
     const title = buildPageTitle(item);
     const ogTitle = buildOgTitle(item);
     const heading = buildPrimaryHeading(item);
@@ -700,14 +700,14 @@ function buildStoreItemHtml(item, { origin } = {}) {
         ${buildEnterprisePreviewSlateHtml(item, base)}
         <div class="impa-detail-actions">
           <button type="button" class="btn-share-spec" data-impa-share-code="${escapeHtml(item.impa_code)}">📋 Share Spec Link</button>
-          <a class="btn-toolkit" href="${escapeHtml(toolkitUrl)}">Open Maritime Toolkit</a>
+          <a class="btn-toolkit" href="${escapeHtml(catalogUrl)}">Open IMPA Catalog</a>
         </div>
         ${relatedHtml}
         ${tvcSmRetentionHtml}
         <nav class="store-seo-footer-bridge" aria-label="Site navigation">
           <a href="${escapeHtml(`${base}/ship-repair-chandler-korea`)}">Ship Repair &amp; Chandler — Korea</a>
           <span aria-hidden="true"> · </span>
-          <a href="${escapeHtml(`${base}/toolkit`)}">Maritime Toolkit (IMPA catalog)</a>
+          <a href="${escapeHtml(`${base}/impa`)}">IMPA Catalog</a>
           <span aria-hidden="true"> · </span>
           <a href="${escapeHtml(`${base}/underwater-services`)}">🤿 Underwater Survey &amp; Hull Cleaning Korea (Busan · Ulsan · Yeosu)</a>
         </nav>
@@ -730,8 +730,8 @@ function buildNotFoundHtml(code, { origin } = {}) {
     const base = (origin || storeSeoOrigin()).replace(/\/$/, '');
     const normalized = normalizeCode(code);
     const searchUrl = normalized && normalized !== '000000'
-        ? `${base}/toolkit?impa=${encodeURIComponent(normalized)}`
-        : `${base}/toolkit`;
+        ? `${base}/impa?impa=${encodeURIComponent(normalized)}`
+        : `${base}/impa`;
     const title = `IMPA ${escapeHtml(code || 'Item')} Not Found | The Vessel Code`;
     return `<!DOCTYPE html>
 <html lang="en">
@@ -740,13 +740,13 @@ function buildNotFoundHtml(code, { origin } = {}) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${title}</title>
   <meta name="robots" content="noindex,follow">
-  <link rel="canonical" href="${escapeHtml(`${base}/toolkit`)}">
+  <link rel="canonical" href="${escapeHtml(`${base}/impa`)}">
 </head>
 <body style="font-family:system-ui,sans-serif;padding:32px;">
   <h1>IMPA item not found</h1>
   <p>No catalog entry matched code <strong>${escapeHtml(code || '')}</strong>.</p>
   <p><a href="${escapeHtml(searchUrl)}">Search catalog for IMPA ${escapeHtml(normalized || code || '')}</a></p>
-  <p><a href="${escapeHtml(`${base}/toolkit`)}">Open Maritime Toolkit</a></p>
+  <p><a href="${escapeHtml(`${base}/impa`)}">Open IMPA Catalog</a></p>
 </body>
 </html>`;
 }

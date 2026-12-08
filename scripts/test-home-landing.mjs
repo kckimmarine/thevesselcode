@@ -33,6 +33,10 @@ check('no / -> /home/ redirect', !redirects.some((r) => r.destination === '/home
 check('app host root rewrite', rewrites.some((r) => r.source === '/' && r.destination === '/app.html'));
 check('marketing host root rewrite', rewrites.some((r) => r.source === '/' && r.destination === '/home/index.html'));
 check('services rewrite', rewrites.some((r) => r.destination === '/services/index.html'));
+check('catalog rewrite', rewrites.some((r) => r.source === '/impa' && r.destination === '/impa/index.html'));
+check('store index redirects to catalog', redirects.some((r) => r.source === '/store' && r.destination === '/impa'));
+check('store item rewrite remains intact', rewrites.some((r) => r.source === '/store/:code' && r.destination === '/api/store/:code'));
+check('catalog does not redirect to toolkit', !redirects.some((r) => r.source === '/impa' && r.destination === '/toolkit'));
 check('sm rewrite', rewrites.some((r) => r.destination === '/sm/index.html'));
 check('no pms redirect to sm', !redirects.some((r) => r.source === '/pms' || r.source === '/pms/'));
 check('pms not rewritten to app', !rewrites.some((r) => r.destination === '/pms/index.html'));
@@ -82,6 +86,11 @@ check(
 );
 check('marketing readability css', home.includes('marketing-readability.css'));
 const toolkitHtml = readFileSync(join(ROOT, 'toolkit.html'), 'utf8');
+const catalogHtml = readFileSync(join(ROOT, 'impa/index.html'), 'utf8');
+const tabs = [...toolkitHtml.matchAll(/<button[^>]+data-tool-tab="([^"]+)"[^>]+role="tab"/g)].map((m) => m[1]);
+check('toolkit has nine engineering tabs in order', tabs.join(',') === 'bunker,engineering,mechanical,combustion,lube,paint,electrical,compliance,auxiliary');
+check('bunker is the default tab', /class="store-tool-chip active" data-tool-tab="bunker"[^>]+aria-selected="true"/.test(toolkitHtml));
+check('catalog has shared shell and search mount', catalogHtml.includes('id="marketing-topbar"') && catalogHtml.includes('id="marketing-footer"') && catalogHtml.includes('id="storeMenuBody"'));
 check('toolkit no promo clutter', !toolkitHtml.includes('mkt-pricing-band') && !toolkitHtml.includes('toolkit-plg-band') && !toolkitHtml.includes('toolkit-popular-impa') && !toolkitHtml.includes('mkt-plg-locks'));
 check('toolkit no enterprise slate in hero', !toolkitHtml.includes('impa-enterprise-preview-slate'));
 check(
@@ -221,6 +230,8 @@ check(
         && !primaryNav.includes("id: 'sm'"),
 );
 check('TVC-SM remains available under Services', primaryNav.includes("i18n: 'nav.services.tvcSm'"));
+const serviceKeys = ['repair', 'underwater', 'impa', 'tvcSm', 'globalHubs'].map((key) => primaryNav.indexOf(`nav.services.${key}`));
+check('services menu includes catalog in order', serviceKeys.every((pos, i) => pos >= 0 && (i === 0 || pos > serviceKeys[i - 1])) && primaryNav.includes("href: '/impa'"));
 check('home hero no photo background', !home.includes('mkt-hero-smart-vessel') && !home.includes('home-hero-variant-picker'));
 check('sync-public-assets script exists', existsSync(join(ROOT, 'scripts/sync-public-assets.mjs')));
 check('home hero eyebrow removed', !home.includes('Former C/E') && !home.includes('home-eyebrow'));

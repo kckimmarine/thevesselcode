@@ -88,7 +88,7 @@ const TVC_MaritimeToolkit = (function () {
         { type: 'Anticorrosive (A/C)', product: 'Epoxy A/C', chugoku: 'Epicon A/C', jotun: 'Penguard Express', hempel: 'Hempadur 45143', ip: 'Intergard 269' },
     ];
 
-    let _activeTool = 'catalog';
+    let _activeTool = 'bunker';
 
     function esc(text) {
         return String(text ?? '')
@@ -968,7 +968,6 @@ const TVC_MaritimeToolkit = (function () {
         electrical: 'tab-electrical',
         compliance: 'tab-psc-guard',
         auxiliary: 'tab-auxiliary',
-        catalog: 'tab-impa',
     };
     const HASH_TO_TOOL = Object.fromEntries(
         Object.entries(TOOL_PANEL_HASH).map(([tool, hash]) => [hash, tool]),
@@ -984,7 +983,7 @@ const TVC_MaritimeToolkit = (function () {
     }
 
     function syncToolkitLocation(tool) {
-        const tab = tool || 'catalog';
+        const tab = tool || 'bunker';
         if (!TOOL_PANEL_HASH[tab] || !globalThis.history?.replaceState) return;
         const params = new URLSearchParams(globalThis.location?.search || '');
         params.set('tool', tab);
@@ -995,7 +994,7 @@ const TVC_MaritimeToolkit = (function () {
     }
 
     function openToolkitModule(tool, { scroll = true, syncUrl = true } = {}) {
-        const tab = TOOL_PANEL_HASH[tool] ? tool : 'catalog';
+        const tab = TOOL_PANEL_HASH[tool] ? tool : 'bunker';
         setActiveTool(tab);
         if (syncUrl) syncToolkitLocation(tab);
         if (tab === 'bunker') {
@@ -1023,7 +1022,7 @@ const TVC_MaritimeToolkit = (function () {
 
     function jumpToEngineeringCalculator(tab, entryId) {
         _engSearchHighlightId = entryId || null;
-        openToolkitModule(tab || 'catalog', { scroll: true, syncUrl: true });
+        openToolkitModule(tab || 'bunker', { scroll: true, syncUrl: true });
         const panel = document.querySelector(`[data-tool-panel="${tab}"]`);
         if (panel) {
             panel.classList.add('mkt-tool-panel--search-focus');
@@ -1088,7 +1087,7 @@ const TVC_MaritimeToolkit = (function () {
     }
 
     function setActiveTool(tool) {
-        _activeTool = tool || 'catalog';
+        _activeTool = TOOL_PANEL_HASH[tool] ? tool : 'bunker';
         document.querySelectorAll('[data-tool-tab]').forEach(btn => {
             const active = btn.dataset.toolTab === _activeTool;
             btn.classList.toggle('active', active);
@@ -1181,7 +1180,7 @@ const TVC_MaritimeToolkit = (function () {
             renderConversionBanner();
         });
         const deeplinkTool = resolveToolkitToolFromLocation();
-        setActiveTool(deeplinkTool || 'catalog');
+        setActiveTool(deeplinkTool || 'bunker');
         if (deeplinkTool) syncToolkitLocation(deeplinkTool);
     }
 

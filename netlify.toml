@@ -63,8 +63,13 @@
 
 [[redirects]]
   from = "/impa"
-  to = "/toolkit"
-  status = 301
+  to = "/impa/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/store"
+  to = "/impa"
+  status = 302
 
 [[redirects]]
   from = "/maritime-pms"

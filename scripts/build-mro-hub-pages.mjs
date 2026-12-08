@@ -225,7 +225,7 @@ function buildHubHtml(hub) {
           <a href="${trialUrl}" class="preview-link" data-analytics="poc_cta_click">Start 30-Day Fleet Trial ↗</a>
         </div>
       </div>
-      <p class="mro-hub-links"><a href="/toolkit">← Maritime Toolkit &amp; IMPA catalog</a> · <a href="/">THE VESSEL CODE home</a></p>
+      <p class="mro-hub-links"><a href="/toolkit">Maritime Toolkit</a> · <a href="/impa">IMPA Catalog</a> · <a href="/">THE VESSEL CODE home</a></p>
     </main>
   </div>
   <script src="/js/marketing-shell.js?v=20260919-conversion-network"></script>

@@ -46,9 +46,6 @@
 
         if (global.TVC_StoreManager?.getItemByCode && global.TVC_StoreMenu?.openImpaDetailModal) {
             try {
-                if (global.TVC_MaritimeToolkit?.setActiveTool) {
-                    global.TVC_MaritimeToolkit.setActiveTool('catalog');
-                }
                 let item = await global.TVC_StoreManager.getItemByCode(code);
                 if (!item && global.TVC_StoreManager.searchCatalog) {
                     const search = await global.TVC_StoreManager.searchCatalog(code, { limit: 8 });
@@ -101,13 +98,14 @@
     }
 
     function openToolkitModule(classification) {
-        const tool = classification.tool || 'catalog';
+        const tool = classification.tool || 'bunker';
         const q = classification.query || '';
+        if (tool === 'catalog') {
+            navigate(`/impa${q ? `?q=${encodeURIComponent(q)}` : ''}`);
+            return Promise.resolve(true);
+        }
         if (global.TVC_MaritimeToolkit?.openToolkitModule) {
             global.TVC_MaritimeToolkit.openToolkitModule(tool, { scroll: true, syncUrl: true });
-            if (tool === 'catalog' && q && global.TVC_StoreManager?.searchCatalog) {
-                return global.TVC_StoreManager.searchCatalog(q).then(() => false);
-            }
             return Promise.resolve(true);
         }
         const R = resolver();
