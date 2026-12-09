@@ -1,13 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T19:15:09.957Z",
-    "updatedAt": "2026-12-08T19:15:09.944Z",
+    "generatedAt": "2026-12-09T07:24:50.096Z",
+    "updatedAt": "2026-12-09T07:24:50.069Z",
     "benchmarkAsOf": "2026-12-08",
     "fetchStatus": "partial",
     "rssErrors": [
       "Maritime Executive: HTTP 404"
     ],
     "marketErrors": [
+      "bunker-marine: Missing or invalid API key. Include header: Authorization: Token YOUR_API_KEY",
       "MGO_05S_KRPUS_USD: HTTP 400",
       "BALTIC_DIRTY_TANKER_INDEX: HTTP 400",
       "BALTIC_CLEAN_TANKER_INDEX: HTTP 400"
@@ -17,8 +18,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 8",
-    "updatedLabelKo": "12월 8일"
+    "updatedLabelEn": "Dec 9",
+    "updatedLabelKo": "12월 9일"
   },
   "bunker": {
     "hubs": [
@@ -70,6 +71,34 @@
       }
     },
     "quotes": [
+      {
+        "port": "Busan",
+        "gradeKey": "VLSFO",
+        "gradeLabel": "VLSFO",
+        "fuel": "VLSFO",
+        "defaultDensity": 991,
+        "priceUsdMt": 810,
+        "deltaPct": 0,
+        "asOf": "2026-12-08T22:41:14.490Z",
+        "source": "market_reporting",
+        "provider": "OilPriceAPI",
+        "previousPriceUsdMt": 810,
+        "comparisonAsOf": "2026-12-07T00:00:00.000Z"
+      },
+      {
+        "port": "Busan",
+        "gradeKey": "HSFO380",
+        "gradeLabel": "HSFO 380",
+        "fuel": "HSFO",
+        "defaultDensity": 991,
+        "priceUsdMt": 600,
+        "deltaPct": 0,
+        "asOf": "2026-12-08T22:41:14.405Z",
+        "source": "market_reporting",
+        "provider": "OilPriceAPI",
+        "previousPriceUsdMt": 600,
+        "comparisonAsOf": "2026-12-07T00:00:00.000Z"
+      },
       {
         "port": "Singapore",
         "gradeKey": "VLSFO",
@@ -155,34 +184,6 @@
         "comparisonAsOf": "2026-12-04T17:00:00.000Z"
       },
       {
-        "port": "Busan",
-        "gradeKey": "VLSFO",
-        "gradeLabel": "VLSFO",
-        "fuel": "VLSFO",
-        "defaultDensity": 991,
-        "priceUsdMt": 810,
-        "deltaPct": 1.25,
-        "asOf": "2026-12-07T00:00:00.000Z",
-        "source": "market_reporting",
-        "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 800,
-        "comparisonAsOf": "2026-12-04T00:00:00.000Z"
-      },
-      {
-        "port": "Busan",
-        "gradeKey": "HSFO380",
-        "gradeLabel": "HSFO 380",
-        "fuel": "HSFO",
-        "defaultDensity": 991,
-        "priceUsdMt": 600,
-        "deltaPct": -1.64,
-        "asOf": "2026-12-07T00:00:00.000Z",
-        "source": "market_reporting",
-        "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 610,
-        "comparisonAsOf": "2026-12-04T00:00:00.000Z"
-      },
-      {
         "port": "Houston",
         "gradeKey": "VLSFO",
         "gradeLabel": "VLSFO",
@@ -244,21 +245,21 @@
   "indices": {
     "bdi": {
       "value": 3336,
-      "deltaPct": 1.24,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-08T15:30:24.219Z"
     },
     "capesizeTc": {
       "value": 5318,
-      "deltaPct": 1.18,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-08T15:30:24.501Z"
     },
     "panamaxTc": {
       "value": 2545,
-      "deltaPct": 1.27,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-08T15:30:24.625Z"
@@ -274,100 +275,83 @@
   },
   "news": [
     {
-      "title": "You are involved in a “minor” Marine Incident…So you think!",
-      "link": "https://gcaptain.com/you-are-involved-in-a-minor-marine-incidentso-you-think/",
-      "pubDate": "Tue, 08 Dec 2026 16:14:35 +0000",
-      "source": "gCaptain",
+      "title": "Icebound ships take gloss off record Arctic shipping season",
+      "link": "https://splash247.com/icebound-ships-take-gloss-off-record-arctic-shipping-season/",
+      "pubDate": "Wed, 09 Dec 2026 06:58:42 +0000",
+      "source": "Splash247",
       "category": "Trade",
-      "summary": "The Coast Guard is looking for answers….Who You&#160;Gonna&#160;Call? We receive many calls from mariners asking whether they should report a marine incident to the U.S. Coast Guard.&#160;Not surprising, as most...",
+      "summary": "Russia’s ambitions to turn the Northern Sea Route (NSR) into a year-round shipping artery have been given a reality check, with four ice-strengthened cargo ships reported to have been drifting in ice in the East Siberian Sea since December 1. The Mys Dezhneva, Georgy Sedov, Arcti",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 3,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/32232876-2-1.jpg",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/02/Arctic-LNG-2.jpg",
       "en": {
-        "headline": "You are involved in a “minor” Marine Incident…So you think!",
-        "summary": "The Coast Guard is looking for answers….Who You&#160;Gonna&#160;Call? We receive many calls from mariners asking whether they should report a marine incident to the U.S. Coast Guard.&#160;Not surprising, as most...",
-        "source": "gCaptain"
+        "headline": "Icebound ships take gloss off record Arctic shipping season",
+        "summary": "Russia’s ambitions to turn the Northern Sea Route (NSR) into a year-round shipping artery have been given a reality check, with four ice-strengthened cargo ships reported to have been drifting in ice in the East Siberian Sea since December 1. The Mys Dezhneva, Georgy Sedov, Arcti",
+        "source": "Splash247"
       }
     },
     {
-      "title": "Four Cargo Ships Trapped in Ice as Winter Conditions Tighten on Russia&#8217;s Northern Sea Route",
-      "link": "https://gcaptain.com/four-cargo-ships-trapped-in-ice-as-winter-conditions-tighten-on-russias-northern-sea-route/",
-      "pubDate": "Tue, 08 Dec 2026 13:24:49 +0000",
-      "source": "gCaptain",
+      "title": "Shipping helps propel Trafigura to record $8.3bn profit",
+      "link": "https://splash247.com/shipping-helps-propel-trafigura-to-record-8-3bn-profit/",
+      "pubDate": "Wed, 09 Dec 2026 06:57:17 +0000",
+      "source": "Splash247",
       "category": "Trade",
-      "summary": "Four cargo vessels have been drifting in sea ice in the East Siberian Sea for more than a week after their nuclear icebreaker escort departed, highlighting the operational challenges facing Russia's ambitions to establish year-round shipping along the Northern Sea Route (NSR).",
+      "summary": "Commodity trading giant Trafigura has more than trebled its annual net profit to a record $8.3bn, with its vast shipping operation among the principal beneficiaries of the extraordinary disruption to global energy flows this year. Results published yesterday for the financial yea",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/10/Source-Courtesy-of-ESL-Shipping-800x418.png",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/09/Andrea-Olivi-Trafigura.jpg",
       "en": {
-        "headline": "Four Cargo Ships Trapped in Ice as Winter Conditions Tighten on Russia&#8217;s Northern Sea Route",
-        "summary": "Four cargo vessels have been drifting in sea ice in the East Siberian Sea for more than a week after their nuclear icebreaker escort departed, highlighting the operational challenges facing Russia's ambitions to establish year-round shipping along the Northern Sea Route (NSR).",
-        "source": "gCaptain"
+        "headline": "Shipping helps propel Trafigura to record $8.3bn profit",
+        "summary": "Commodity trading giant Trafigura has more than trebled its annual net profit to a record $8.3bn, with its vast shipping operation among the principal beneficiaries of the extraordinary disruption to global energy flows this year. Results published yesterday for the financial yea",
+        "source": "Splash247"
       }
     },
     {
-      "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports",
-      "link": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/",
-      "pubDate": "Tue, 08 Dec 2026 13:20:20 +0000",
-      "source": "gCaptain",
+      "title": "Swedish Orient Line moves into coasters with six-ship acquisition",
+      "link": "https://splash247.com/swedish-orient-line-moves-into-coasters-with-six-ship-acquisition/",
+      "pubDate": "Wed, 09 Dec 2026 06:55:30 +0000",
+      "source": "Splash247",
       "category": "Trade",
-      "summary": "A Qatari liquefied natural gas tanker caught fire in the Strait of Hormuz after being struck late on Monday, increasing concerns in the market that a fresh spate of attacks could threaten a revival of shipments to Europe and Asia.",
+      "summary": "Swedish Orient Line (SOL) is expanding its breakbulk business with the acquisition of the entire fleet of compatriot shipowner Swedish Bulk, marking its entry into the coaster segment. The Gothenburg-based company is taking over five Cyprus-registered companies controlling six ic",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/09/2026-09-11T150156Z_1227186291_RC2EWJAUHNHV_RTRMADP_3_IRAN-CRISIS-QATAR-LNG-800x533.jpg",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/04/Wallenius-SOL.jpg",
       "en": {
-        "headline": "Qatari LNG Tanker Attack Threatens Recovery in Exports",
-        "summary": "A Qatari liquefied natural gas tanker caught fire in the Strait of Hormuz after being struck late on Monday, increasing concerns in the market that a fresh spate of attacks could threaten a revival of shipments to Europe and Asia.",
-        "source": "gCaptain"
+        "headline": "Swedish Orient Line moves into coasters with six-ship acquisition",
+        "summary": "Swedish Orient Line (SOL) is expanding its breakbulk business with the acquisition of the entire fleet of compatriot shipowner Swedish Bulk, marking its entry into the coaster segment. The Gothenburg-based company is taking over five Cyprus-registered companies controlling six ic",
+        "source": "Splash247"
       }
     },
     {
-      "title": "China Unveils New Submarine Hunting Capabilities as it Seeks to Protect Aircraft Carriers",
-      "link": "https://gcaptain.com/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
-      "pubDate": "Tue, 08 Dec 2026 13:17:58 +0000",
-      "source": "gCaptain",
+      "title": "Darren Shelton: How Houston became America’s maritime capital",
+      "link": "https://splash247.com/darren-shelton-how-houston-became-americas-maritime-capital/",
+      "pubDate": "Wed, 09 Dec 2026 06:41:06 +0000",
+      "source": "Splash247",
       "category": "Trade",
-      "summary": "China unveiled a long-awaited shipborne anti-submarine helicopter at its biggest air show in Zhuhai, a sign of its push to give its growing aircraft carrier fleet the kind of airborne protection from submarines that US carriers use, analysts say.",
+      "summary": "How a shallow, winding Texas bayou became one of the most important arteries of American commerce is the subject of a new book by Darren Shelton, a 30-year veteran of the shipping industry and vice president at Moran Shipping. Freedom Needed a Harbor: How the Houston Ship Channel",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2021/05/China-Shandong_aircraft_carrier_of_Peoples_Liberation_Army_Navy-800x534.jpg",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Darren.jpg",
       "en": {
-        "headline": "China Unveils New Submarine Hunting Capabilities as it Seeks to Protect Aircraft Carriers",
-        "summary": "China unveiled a long-awaited shipborne anti-submarine helicopter at its biggest air show in Zhuhai, a sign of its push to give its growing aircraft carrier fleet the kind of airborne protection from submarines that US carriers use, analysts say.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Damen MultiCat 2712 named Protunus in Rotterdam ceremony",
-      "link": "https://gcaptain.com/damen-multicat-2712-named-protunus-in-rotterdam-ceremony/",
-      "pubDate": "Tue, 08 Dec 2026 12:52:47 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Damen Shipyards Group has delivered a Multi Cat 2712 to Protunus B.V.. During a handover ceremony on 3 December in the Port of Rotterdam, the vessel was named Protunus.&#160; The...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 6,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/MultiCat-2712-Protunus-2.jpg",
-      "en": {
-        "headline": "Damen MultiCat 2712 named Protunus in Rotterdam ceremony",
-        "summary": "Damen Shipyards Group has delivered a Multi Cat 2712 to Protunus B.V.. During a handover ceremony on 3 December in the Port of Rotterdam, the vessel was named Protunus.&#160; The...",
-        "source": "gCaptain"
+        "headline": "Darren Shelton: How Houston became America’s maritime capital",
+        "summary": "How a shallow, winding Texas bayou became one of the most important arteries of American commerce is the subject of a new book by Darren Shelton, a 30-year veteran of the shipping industry and vice president at Moran Shipping. Freedom Needed a Harbor: How the Houston Ship Channel",
+        "source": "Splash247"
       }
     },
     {
       "title": "DHT swoops on 10 VLCCs in $1.38bn deal with Eastern Pacific",
       "link": "https://splash247.com/dht-swoops-on-10-vlccs-in-1-38bn-deal-with-eastern-pacific/",
-      "pubDate": "Tue, 08 Dec 2026 12:32:51 +0000",
+      "pubDate": "Wed, 09 Dec 2026 04:32:51 +0000",
       "source": "Splash247",
       "category": "S&P",
       "summary": "New York-listed tanker owner DHT Holdings has struck a blockbuster deal for 10 VLCC newbuilding resales from Idan Ofer’s Eastern Pacific Shipping (EPS), bringing the Singapore-based shipping heavyweight on board as a major shareholder. The Svein Moxnes Harfjeld-led owner has acqu",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 6,
+      "hoursAgo": 2,
       "imageUrl": "https://splash247.com/wp-content/uploads/2025/11/EPS-Tanker.jpg",
       "en": {
         "headline": "DHT swoops on 10 VLCCs in $1.38bn deal with Eastern Pacific",
@@ -376,172 +360,189 @@
       }
     },
     {
-      "title": "Greece and Bahrain rally nations to defend freedom of navigation",
-      "link": "https://splash247.com/greece-and-bahrain-rally-nations-to-defend-freedom-of-navigation/",
-      "pubDate": "Tue, 08 Dec 2026 12:23:28 +0000",
+      "title": "The Suez shortcut that will strand shipping’s empty containers",
+      "link": "https://splash247.com/the-suez-shortcut-that-will-strand-shippings-empty-containers/",
+      "pubDate": "Wed, 09 Dec 2026 03:00:00 +0000",
       "source": "Splash247",
       "category": "Trade",
-      "summary": "Greece and Bahrain have rallied more than 20 countries behind a new maritime security initiative at the United Nations amid mounting threats to commercial shipping and disruption to some of the world’s most important trade arteries. The two countries will co-chair the Group of Fr",
+      "summary": "Carriers are moving services back to Suez, cutting up to two weeks off Asia-Europe round trips. Every empty container plan built on the old transit times is about to break, at both ends of the trade. Asparuh Koev, CEO of Transmetrics, explains. Container plans depend to a large e",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/UNIFEED.jpg",
+      "hoursAgo": 4,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2016/10/Suez-Canal-Container-Ship-Wilhelmsen-e1603770949713.jpg",
       "en": {
-        "headline": "Greece and Bahrain rally nations to defend freedom of navigation",
-        "summary": "Greece and Bahrain have rallied more than 20 countries behind a new maritime security initiative at the United Nations amid mounting threats to commercial shipping and disruption to some of the world’s most important trade arteries. The two countries will co-chair the Group of Fr",
+        "headline": "The Suez shortcut that will strand shipping’s empty containers",
+        "summary": "Carriers are moving services back to Suez, cutting up to two weeks off Asia-Europe round trips. Every empty container plan built on the old transit times is about to break, at both ends of the trade. Asparuh Koev, CEO of Transmetrics, explains. Container plans depend to a large e",
         "source": "Splash247"
       }
     },
     {
-      "title": "DOF seals four-year Petrobras deals for pipelay trio",
-      "link": "https://splash247.com/dof-seals-four-year-petrobras-deals-for-pipelay-trio/",
-      "pubDate": "Tue, 08 Dec 2026 11:33:00 +0000",
+      "title": "Bumi Armada extends Vietnam FPSO charter",
+      "link": "https://splash247.com/bumi-armada-extends-vietnam-fpso-charter/",
+      "pubDate": "Wed, 09 Dec 2026 02:40:00 +0000",
       "source": "Splash247",
       "category": "Trade",
-      "summary": "Norwegian offshore vessel owner DOF Group has secured three long-term pipelay vessel contracts with Petrobras, taking its firm backlog to a record $7.9bn. The Oslo-listed company has landed four-year deals for the Skandi Buzios, Skandi Olinda and Skandi Recife under the Brazilian",
+      "summary": "Malaysian offshore services player Bumi Armada has secured a two-month charter extension for its floating production, storage and offloading vessel operating at the Te Giac Trang oilfield offshore Vietnam. The company’s wholly owned subsidiary Armada TGT has agreed with Hoang Lon",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 7,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2025/03/Skandi-Buzios-DOF.jpg",
+      "hoursAgo": 4,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Armada-TGT1-Bumi-Armada.jpg",
       "en": {
-        "headline": "DOF seals four-year Petrobras deals for pipelay trio",
-        "summary": "Norwegian offshore vessel owner DOF Group has secured three long-term pipelay vessel contracts with Petrobras, taking its firm backlog to a record $7.9bn. The Oslo-listed company has landed four-year deals for the Skandi Buzios, Skandi Olinda and Skandi Recife under the Brazilian",
+        "headline": "Bumi Armada extends Vietnam FPSO charter",
+        "summary": "Malaysian offshore services player Bumi Armada has secured a two-month charter extension for its floating production, storage and offloading vessel operating at the Te Giac Trang oilfield offshore Vietnam. The company’s wholly owned subsidiary Armada TGT has agreed with Hoang Lon",
         "source": "Splash247"
       }
     },
     {
-      "title": "Marinakis’ Athens-listed boxship owner moves for three newbuilds",
-      "link": "https://splash247.com/marinakis-athens-listed-boxship-owner-moves-for-three-newbuilds/",
-      "pubDate": "Tue, 08 Dec 2026 11:15:00 +0000",
+      "title": "TotalEnergies threatens to freeze German offshore wind projects",
+      "link": "https://splash247.com/totalenergies-threatens-to-freeze-german-offshore-wind-projects/",
+      "pubDate": "Wed, 09 Dec 2026 02:30:00 +0000",
       "source": "Splash247",
-      "category": "S&P",
-      "summary": "Greek shipowner Evangelos Marinakis is putting the proceeds of his Athens boxship IPO to work, with Capital Maritime Finance striking a $277m deal for three containership newbuilds backed by long-term charters to CMA CGM. The company has agreed to acquire the 8,776 teu LNG dual-f",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
+      "category": "Trade",
+      "summary": "French energy major TotalEnergies has threatened to freeze three of its German offshore wind developments and take legal action against the German government over planned changes to offshore wind legislation. Chief executive Patrick Pouyanné told German newspaper Frankfurter Allg",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/04/TotalEnergies-offshore-wind.jpg",
+      "en": {
+        "headline": "TotalEnergies threatens to freeze German offshore wind projects",
+        "summary": "French energy major TotalEnergies has threatened to freeze three of its German offshore wind developments and take legal action against the German government over planned changes to offshore wind legislation. Chief executive Patrick Pouyanné told German newspaper Frankfurter Allg",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Rosenberg Worley eyes offshore decommissioning market",
+      "link": "https://splash247.com/rosenberg-worley-eyes-offshore-decommissioning-market/",
+      "pubDate": "Wed, 09 Dec 2026 02:10:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Norwegian offshore engineering and fabrication contractor Rosenberg Worley is looking to enter the offshore vessel and platform recycling market through its Stavanger shipyard. The company has applied to the Norwegian Environment Agency for permission to dismantle and recycle pro",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/03/rosenborg-worley.jpg",
+      "en": {
+        "headline": "Rosenberg Worley eyes offshore decommissioning market",
+        "summary": "Norwegian offshore engineering and fabrication contractor Rosenberg Worley is looking to enter the offshore vessel and platform recycling market through its Stavanger shipyard. The company has applied to the Norwegian Environment Agency for permission to dismantle and recycle pro",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Trafigura Posts Record Profit as Hormuz Crisis Reshapes Global Shipping",
+      "link": "https://gcaptain.com/trafigura-posts-record-profit-as-hormuz-crisis-reshapes-global-shipping/",
+      "pubDate": "Tue, 08 Dec 2026 23:07:07 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Global commodities trading giant Trafigura reported record annual earnings on Tuesday, as the war with Iran and unprecedented disruption to global energy supply chains drove demand for its trading, shipping...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
       "hoursAgo": 8,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Capital-Maritime-Finance-boxships.jpg",
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/09/shutterstock_2507213927-800x450.jpg",
       "en": {
-        "headline": "Marinakis’ Athens-listed boxship owner moves for three newbuilds",
-        "summary": "Greek shipowner Evangelos Marinakis is putting the proceeds of his Athens boxship IPO to work, with Capital Maritime Finance striking a $277m deal for three containership newbuilds backed by long-term charters to CMA CGM. The company has agreed to acquire the 8,776 teu LNG dual-f",
-        "source": "Splash247"
+        "headline": "Trafigura Posts Record Profit as Hormuz Crisis Reshapes Global Shipping",
+        "summary": "Global commodities trading giant Trafigura reported record annual earnings on Tuesday, as the war with Iran and unprecedented disruption to global energy supply chains drove demand for its trading, shipping...",
+        "source": "gCaptain"
       }
     },
     {
-      "title": "Petrobras deploys giant new FPSO at Búzios",
-      "link": "https://splash247.com/petrobras-deploys-giant-new-fpso-at-buzios/",
-      "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Brazilian state-owned oil and gas giant Petrobras has confirmed the arrival of its latest FPSO vessel, the P-80, at the Búzios field in the Santos Basin. The Seatrium-built FPSO reached the field following a voyage of just over two months from Singapore, where it departed the Tua",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 8,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/P-80-Petrobras.jpg",
-      "en": {
-        "headline": "Petrobras deploys giant new FPSO at Búzios",
-        "summary": "Brazilian state-owned oil and gas giant Petrobras has confirmed the arrival of its latest FPSO vessel, the P-80, at the Búzios field in the Santos Basin. The Seatrium-built FPSO reached the field following a voyage of just over two months from Singapore, where it departed the Tua",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Precious Shipping deepens tanker exposure with $46m deal",
-      "link": "https://splash247.com/precious-shipping-deepens-tanker-exposure-with-46m-deal/",
-      "pubDate": "Tue, 08 Dec 2026 10:30:12 +0000",
-      "source": "Splash247",
-      "category": "Dry Bulk",
-      "summary": "Thailand’s Precious Shipping is stepping up its diversification into the tanker market with a $45.6m deal for a modern MR product carrier. The Khalid Hashim-led dry bulk owner disclosed in a stock exchange filing that it had struck a deal for the 2025-built, 49,994 dwt Tian Shu X",
-      "tag": "Dry Bulk",
-      "tagClass": "tag-trade",
-      "hoursAgo": 8,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2024/11/Khalid-Hashim.jpg",
-      "en": {
-        "headline": "Precious Shipping deepens tanker exposure with $46m deal",
-        "summary": "Thailand’s Precious Shipping is stepping up its diversification into the tanker market with a $45.6m deal for a modern MR product carrier. The Khalid Hashim-led dry bulk owner disclosed in a stock exchange filing that it had struck a deal for the 2025-built, 49,994 dwt Tian Shu X",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Tufton locks in bumper rates across tanker and bulker fleet",
-      "link": "https://splash247.com/tufton-locks-in-bumper-rates-across-tanker-and-bulker-fleet/",
-      "pubDate": "Tue, 08 Dec 2026 10:00:00 +0000",
-      "source": "Splash247",
-      "category": "Carbon",
-      "summary": "London-listed Tufton Assets has secured a near-95% rate increase on one of its MR product tankers, alongside higher-paying employment for three handysize bulkers. The investment outfit has extended the charter of the 2010-built Sven for three to six months at $38,000 per day, up ",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 9,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Tufton-MR-tanker-SVen-Owen-Foley-Marine-Traffic.jpg",
-      "en": {
-        "headline": "Tufton locks in bumper rates across tanker and bulker fleet",
-        "summary": "London-listed Tufton Assets has secured a near-95% rate increase on one of its MR product tankers, alongside higher-paying employment for three handysize bulkers. The investment outfit has extended the charter of the 2010-built Sven for three to six months at $38,000 per day, up ",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "PowerChina wins work on 700MW offshore wind project",
-      "link": "https://splash247.com/powerchina-wins-work-on-700mw-offshore-wind-project/",
-      "pubDate": "Tue, 08 Dec 2026 10:00:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Chinese engineering giant PowerChina has secured a contract covering preparatory development work for a 700MW offshore wind project off China’s eastern Jiangsu province. A procurement notice issued by China Energy Investment Corporation named PowerChina subsidiary Huadong Enginee",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 9,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2022/10/Kongsberg-offshore-wind.jpg",
-      "en": {
-        "headline": "PowerChina wins work on 700MW offshore wind project",
-        "summary": "Chinese engineering giant PowerChina has secured a contract covering preparatory development work for a 700MW offshore wind project off China’s eastern Jiangsu province. A procurement notice issued by China Energy Investment Corporation named PowerChina subsidiary Huadong Enginee",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "CSSC Shipping lands $840m financing package",
-      "link": "https://splash247.com/cssc-shipping-lands-840m-financing-package/",
-      "pubDate": "Tue, 08 Dec 2026 09:49:00 +0000",
-      "source": "Splash247",
-      "category": "Carbon",
-      "summary": "Hong Kong-listed CSSC Shipping has secured up to $840m in bank financing to fund vessel acquisitions and refinance existing shipping assets. The ship leasing arm of state-owned China State Shipbuilding Corporation said in a stock exchange filing on Tuesday that eight of its wholl",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 9,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Mu-Lan-CSSC-Shipping-LNG-carrier.jpg",
-      "en": {
-        "headline": "CSSC Shipping lands $840m financing package",
-        "summary": "Hong Kong-listed CSSC Shipping has secured up to $840m in bank financing to fund vessel acquisitions and refinance existing shipping assets. The ship leasing arm of state-owned China State Shipbuilding Corporation said in a stock exchange filing on Tuesday that eight of its wholl",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "South Korea establishes new ship finance fund",
-      "link": "https://splash247.com/south-korea-establishes-new-ship-finance-fund/",
-      "pubDate": "Tue, 08 Dec 2026 09:36:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "South Korea is putting more public money behind its smaller shipowners as part of president Lee Jae-myung’s ambitions to turn Busan into the country’s maritime capital. The Korea Ocean Business Corporation (KOBC) and Korea Asset Management Corporation (KAMCO) are jointly establis",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 9,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2015/02/Dae_Sun_Shipyard_Busan_Korea-e1601097864772.jpg",
-      "en": {
-        "headline": "South Korea establishes new ship finance fund",
-        "summary": "South Korea is putting more public money behind its smaller shipowners as part of president Lee Jae-myung’s ambitions to turn Busan into the country’s maritime capital. The Korea Ocean Business Corporation (KOBC) and Korea Asset Management Corporation (KAMCO) are jointly establis",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Congress Votes to Roll Back California’s Controversial Ship and Harbor Craft Emissions Rules",
-      "link": "https://gcaptain.com/congress-votes-to-roll-back-californias-controversial-ship-and-harbor-craft-emissions-rules/",
-      "pubDate": "Mon, 07 Dec 2026 23:42:42 +0000",
+      "title": "DHT Bets Big on Supertankers With 10 VLCC Newbuilds",
+      "link": "https://gcaptain.com/dht-bets-big-on-supertankers-with-10-vlcc-newbuilds/",
+      "pubDate": "Tue, 08 Dec 2026 23:02:28 +0000",
       "source": "gCaptain",
       "category": "Carbon",
-      "summary": "The U.S. Congress has voted to overturn federal approvals underpinning two of California’s controversial maritime emissions regulations, handing a major victory to maritime industry groups that have fought the requirements...",
+      "summary": "Crude oil tanker owner DHT Holdings (NYSE: DHT) announced Tuesday a major fleet expansion involving the acquisition of 10 very large crude carrier (VLCC) newbuildings from an affiliate of Singapore-based...",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 19,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/08/shutterstock_2095482682.jpg",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/04/shutterstock_2673491375.jpg",
       "en": {
-        "headline": "Congress Votes to Roll Back California’s Controversial Ship and Harbor Craft Emissions Rules",
-        "summary": "The U.S. Congress has voted to overturn federal approvals underpinning two of California’s controversial maritime emissions regulations, handing a major victory to maritime industry groups that have fought the requirements...",
+        "headline": "DHT Bets Big on Supertankers With 10 VLCC Newbuilds",
+        "summary": "Crude oil tanker owner DHT Holdings (NYSE: DHT) announced Tuesday a major fleet expansion involving the acquisition of 10 very large crude carrier (VLCC) newbuildings from an affiliate of Singapore-based...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Singapore Eyes U.S. Ethanol as Next Alternative Marine Fuel",
+      "link": "https://gcaptain.com/singapore-eyes-u-s-ethanol-as-next-alternative-marine-fuel/",
+      "pubDate": "Tue, 08 Dec 2026 20:43:42 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Singapore, the world’s largest marine refueling hub, is exploring the use of U.S.-produced ethanol as a marine fuel, potentially opening a significant new market for American agricultural exports. The Maritime...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 10,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/02/2025-02-28T040906Z_1654370270_RC2F3DAXILTB_RTRMADP_3_SINGAPORE-MARITIME-800x487.jpg",
+      "en": {
+        "headline": "Singapore Eyes U.S. Ethanol as Next Alternative Marine Fuel",
+        "summary": "Singapore, the world’s largest marine refueling hub, is exploring the use of U.S.-produced ethanol as a marine fuel, potentially opening a significant new market for American agricultural exports. The Maritime...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Iran’s Expanding Tanker Attacks Threaten Gulf Oil and Gas Recovery",
+      "link": "https://gcaptain.com/261812-2/",
+      "pubDate": "Tue, 08 Dec 2026 19:08:32 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Iran is mounting almost daily missile and drone attacks on shipping near the Strait of Hormuz, the sternest test yet of the recovery in Persian Gulf oil and gas flows.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 12,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/08/2026-08-03T073334Z_269669342_RC2RQMA1TKMQ_RTRMADP_3_IRAN-CRISIS-SHIPPING-800x518.jpg",
+      "en": {
+        "headline": "Iran’s Expanding Tanker Attacks Threaten Gulf Oil and Gas Recovery",
+        "summary": "Iran is mounting almost daily missile and drone attacks on shipping near the Strait of Hormuz, the sternest test yet of the recovery in Persian Gulf oil and gas flows.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Routine Unlashing of Containers at Sea Led to Baltic Klipper Cargo Loss, MAIB Finds",
+      "link": "https://gcaptain.com/routine-unlashing-of-containers-at-sea-led-to-baltic-klipper-cargo-loss-maib-finds/",
+      "pubDate": "Tue, 08 Dec 2026 18:21:26 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "A longstanding practice of unlashing shipping containers before arriving in port led to the loss of 16 containers from the refrigerated cargo ship&#160;Baltic Klipper&#160;off southern England last December, according to...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 13,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/12/Baltic-Klipper-Cargo-Loss.jpg",
+      "en": {
+        "headline": "Routine Unlashing of Containers at Sea Led to Baltic Klipper Cargo Loss, MAIB Finds",
+        "summary": "A longstanding practice of unlashing shipping containers before arriving in port led to the loss of 16 containers from the refrigerated cargo ship&#160;Baltic Klipper&#160;off southern England last December, according to...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Bessent Claims Victory Over Iranian Oil Exports as Treasury Expands Sanctions",
+      "link": "https://gcaptain.com/bessent-claims-victory-over-iranian-oil-exports-as-treasury-expands-sanctions/",
+      "pubDate": "Tue, 08 Dec 2026 18:19:53 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "US Treasury Secretary Scott Bessent said on Tuesday that Iran's economic collapse is accelerating due to US pressure, as Washington imposed fresh sanctions targeting a shipping network accused of transporting millions of dollars' worth of oil for Tehran.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 13,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/01/G-EH9LGXUAA3k85-800x533.png",
+      "en": {
+        "headline": "Bessent Claims Victory Over Iranian Oil Exports as Treasury Expands Sanctions",
+        "summary": "US Treasury Secretary Scott Bessent said on Tuesday that Iran's economic collapse is accelerating due to US pressure, as Washington imposed fresh sanctions targeting a shipping network accused of transporting millions of dollars' worth of oil for Tehran.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Coast Guard Warns Towing Vessel Operators Over Crew Fatigue After Two Serious Casualties",
+      "link": "https://gcaptain.com/coast-guard-warns-towing-vessel-operators-over-crew-fatigue-after-two-serious-casualties/",
+      "pubDate": "Tue, 08 Dec 2026 18:13:03 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The U.S. Coast Guard has issued a marine safety alert warning towing vessel operators against the misuse of reduced-manning authorizations and improper recording of crew rest hours following two serious...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 13,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2022/01/shutterstock_1949323831.jpg",
+      "en": {
+        "headline": "Coast Guard Warns Towing Vessel Operators Over Crew Fatigue After Two Serious Casualties",
+        "summary": "The U.S. Coast Guard has issued a marine safety alert warning towing vessel operators against the misuse of reduced-manning authorizations and improper recording of crew rest hours following two serious...",
         "source": "gCaptain"
       }
     }
