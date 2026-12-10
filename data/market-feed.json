@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T10:59:06.313Z",
-    "updatedAt": "2026-12-10T10:59:06.299Z",
-    "benchmarkAsOf": "2026-12-09",
+    "generatedAt": "2026-12-10T23:42:33.721Z",
+    "updatedAt": "2026-12-10T23:42:33.713Z",
+    "benchmarkAsOf": "2026-12-10",
     "fetchStatus": "partial",
     "rssErrors": [
       "Maritime Executive: HTTP 404"
@@ -77,13 +77,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 800,
-        "deltaPct": -1.23,
-        "asOf": "2026-12-09T22:41:21.751Z",
+        "priceUsdMt": 810,
+        "deltaPct": 1.25,
+        "asOf": "2026-12-10T22:41:19.989Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 810,
-        "comparisonAsOf": "2026-12-08T22:41:14.490Z"
+        "previousPriceUsdMt": 800,
+        "comparisonAsOf": "2026-12-09T22:41:21.751Z"
       },
       {
         "port": "Busan",
@@ -91,13 +91,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 605,
+        "priceUsdMt": 610,
         "deltaPct": 0.83,
-        "asOf": "2026-12-09T22:41:21.674Z",
+        "asOf": "2026-12-10T22:41:19.975Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 600,
-        "comparisonAsOf": "2026-12-08T22:41:14.405Z"
+        "previousPriceUsdMt": 605,
+        "comparisonAsOf": "2026-12-09T22:41:21.674Z"
       },
       {
         "port": "Singapore",
@@ -244,25 +244,25 @@
   },
   "indices": {
     "bdi": {
-      "value": 3357,
-      "deltaPct": 0,
+      "value": 3273,
+      "deltaPct": -2.5,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-09T14:49:22.548Z"
+      "asOf": "2026-12-10T15:00:12.213Z"
     },
     "capesizeTc": {
-      "value": 5344,
-      "deltaPct": 0,
+      "value": 5116,
+      "deltaPct": -4.27,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-09T14:49:22.721Z"
+      "asOf": "2026-12-10T15:00:12.258Z"
     },
     "panamaxTc": {
-      "value": 2553,
-      "deltaPct": 0,
+      "value": 2521,
+      "deltaPct": -1.25,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-09T14:49:22.745Z"
+      "asOf": "2026-12-10T15:00:12.278Z"
     },
     "bdti": {
       "value": 1185,
@@ -275,275 +275,275 @@
   },
   "news": [
     {
-      "title": "Dutch investor commits $43m to maritime decarbonisation fund",
-      "link": "https://splash247.com/dutch-investor-commits-43m-to-maritime-decarbonisation-fund/",
-      "pubDate": "Thu, 10 Dec 2026 10:40:00 +0000",
-      "source": "Splash247",
-      "category": "Carbon",
-      "summary": "Dutch development finance institution Invest International has committed €40m ($43.4m) to Eurazeo&#8217;s Sustainable Maritime Infrastructure Fund II (ESMI II), supporting investment in lower-emission vessels and maritime infrastructure across Europe. The specialist maritime debt",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Longship-vessel.jpg",
+      "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
+      "link": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
+      "pubDate": "Thu, 10 Dec 2026 20:38:31 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S....",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 3,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2021/04/2021-04-07T141122Z_1827671125_RC22RM9BX0PB_RTRMADP_3_CARNIVAL-RESULTS.jpg",
       "en": {
-        "headline": "Dutch investor commits $43m to maritime decarbonisation fund",
-        "summary": "Dutch development finance institution Invest International has committed €40m ($43.4m) to Eurazeo&#8217;s Sustainable Maritime Infrastructure Fund II (ESMI II), supporting investment in lower-emission vessels and maritime infrastructure across Europe. The specialist maritime debt",
+        "headline": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
+        "summary": "Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S....",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "UN Leaders Urge Protection for Seafarers Facing Attacks—and Job Retaliation",
+      "link": "https://gcaptain.com/un-leaders-urge-protection-for-seafarers-facing-attacks-and-job-retaliation/",
+      "pubDate": "Thu, 10 Dec 2026 20:31:08 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Three senior United Nations officials have called for stronger protection of merchant seafarers as attacks on shipping kill and injure crews and leave thousands stranded far from home. In a&#160;joint...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 3,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/2026-06-18T090209Z_101156291_RC2TVKAQ3PYI_RTRMADP_3_IRAN-CRISIS-SHIPPING-ASIA-800x450.jpg",
+      "en": {
+        "headline": "UN Leaders Urge Protection for Seafarers Facing Attacks—and Job Retaliation",
+        "summary": "Three senior United Nations officials have called for stronger protection of merchant seafarers as attacks on shipping kill and injure crews and leave thousands stranded far from home. In a&#160;joint...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Who pays for shipping’s cocaine problem?",
+      "link": "https://splash247.com/who-pays-for-shippings-cocaine-problem/",
+      "pubDate": "Thu, 10 Dec 2026 19:46:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Governments are investing heavily in port security while shipowners shoulder mounting prevention costs, yet the industry has little visibility of the overall financial burden. Alex Byelyavtsev reports. 1,789,772 kg. That is the volume of illicit substances recorded in 1,414 marit",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 3,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/05/cocaine-found-aboard-Aquatravesia.jpg",
+      "en": {
+        "headline": "Who pays for shipping’s cocaine problem?",
+        "summary": "Governments are investing heavily in port security while shipowners shoulder mounting prevention costs, yet the industry has little visibility of the overall financial burden. Alex Byelyavtsev reports. 1,789,772 kg. That is the volume of illicit substances recorded in 1,414 marit",
         "source": "Splash247"
       }
     },
     {
-      "title": "Ernst Russ locks in financing for Chinese tanker newbuilds",
-      "link": "https://splash247.com/ernst-russ-locks-in-financing-for-chinese-tanker-newbuilds/",
-      "pubDate": "Thu, 10 Dec 2026 10:30:00 +0000",
+      "title": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink",
+      "link": "https://gcaptain.com/oil-and-gas-reaps-1-trillion-windfall-as-gulf-disruption-forces-supply-route-rethink/",
+      "pubDate": "Thu, 10 Dec 2026 19:29:04 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The global oil and gas industry gained an estimated $1 trillion cash-flow windfall in 2026 as the Middle East conflict drove up prices, while disruptions to Gulf exports exposed the...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/MT-Divina-800x533.jpeg",
+      "en": {
+        "headline": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink",
+        "summary": "The global oil and gas industry gained an estimated $1 trillion cash-flow windfall in 2026 as the Middle East conflict drove up prices, while disruptions to Gulf exports exposed the...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Record November Puts Port of Long Beach on Track for First 10 Million-TEU Year",
+      "link": "https://gcaptain.com/record-november-puts-port-of-long-beach-on-track-for-first-10-million-teu-year/",
+      "pubDate": "Thu, 10 Dec 2026 19:23:45 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The Port of Long Beach expects to handle more than 10 million twenty-foot equivalent units this year for the first time. Rising imports and a surge in empty containers drove...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2022/10/port-of-long-beach-800x626.jpeg",
+      "en": {
+        "headline": "Record November Puts Port of Long Beach on Track for First 10 Million-TEU Year",
+        "summary": "The Port of Long Beach expects to handle more than 10 million twenty-foot equivalent units this year for the first time. Rising imports and a surge in empty containers drove...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Navigator and Milaha line up world-first ammonia shipping pool",
+      "link": "https://splash247.com/navigator-and-milaha-line-up-world-first-ammonia-shipping-pool/",
+      "pubDate": "Thu, 10 Dec 2026 18:46:13 +0000",
       "source": "Splash247",
       "category": "S&P",
-      "summary": "German shipowner Ernst Russ has secured 10-year financing from DekaBank for four chemical and product tanker newbuildings in China, underpinning its expansion beyond the containership sector. The Hamburg-based owner disclosed on Wednesday that it had signed loan agreements coveri",
+      "summary": "New York-listed Navigator Gas and Qatar’s Milaha are joining forces to build up a fleet of ammonia carriers through secondhand acquisitions and newbuilding orders. The two shipowners have signed a non-binding term sheet for a 50:50 joint venture targeting the mid-sized gas carrie",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/04/Ernst-Russ-tanker.jpg",
+      "hoursAgo": 4,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Navigator-Gas-Ammonia.jpg",
       "en": {
-        "headline": "Ernst Russ locks in financing for Chinese tanker newbuilds",
-        "summary": "German shipowner Ernst Russ has secured 10-year financing from DekaBank for four chemical and product tanker newbuildings in China, underpinning its expansion beyond the containership sector. The Hamburg-based owner disclosed on Wednesday that it had signed loan agreements coveri",
+        "headline": "Navigator and Milaha line up world-first ammonia shipping pool",
+        "summary": "New York-listed Navigator Gas and Qatar’s Milaha are joining forces to build up a fleet of ammonia carriers through secondhand acquisitions and newbuilding orders. The two shipowners have signed a non-binding term sheet for a 50:50 joint venture targeting the mid-sized gas carrie",
         "source": "Splash247"
       }
     },
     {
-      "title": "Belgium sets date for relaunch of 700MW offshore wind tender",
-      "link": "https://splash247.com/belgium-sets-date-for-relaunch-of-700mw-offshore-wind-tender/",
-      "pubDate": "Thu, 10 Dec 2026 10:00:00 +0000",
+      "title": "OOCL splashes $1.7bn on boxship dozen",
+      "link": "https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/",
+      "pubDate": "Thu, 10 Dec 2026 17:32:01 +0000",
       "source": "Splash247",
-      "category": "Carbon",
-      "summary": "Belgium is set to relaunch the tender for the first offshore wind development within its Princess Elisabeth zone on December 21 following an overhaul of the project’s regulatory and commercial framework. Federal energy minister Mathieu Bihet announced the date after a revised roy",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2025/10/Hai-Long-offshore-wind-IOG-Wind.jpg",
+      "category": "S&P",
+      "summary": "Hong Kong liner Orient Overseas Container Line (OOCL) has returned to China’s Hudong-Zhonghua Shipbuilding with a $1.686bn order for 12 containerships, while separately lining up long-term charters for another four newbuilds. Parent group COSCO Shipping Holdings revealed in regul",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/08/Cosco-and-OOCL.jpg",
       "en": {
-        "headline": "Belgium sets date for relaunch of 700MW offshore wind tender",
-        "summary": "Belgium is set to relaunch the tender for the first offshore wind development within its Princess Elisabeth zone on December 21 following an overhaul of the project’s regulatory and commercial framework. Federal energy minister Mathieu Bihet announced the date after a revised roy",
+        "headline": "OOCL splashes $1.7bn on boxship dozen",
+        "summary": "Hong Kong liner Orient Overseas Container Line (OOCL) has returned to China’s Hudong-Zhonghua Shipbuilding with a $1.686bn order for 12 containerships, while separately lining up long-term charters for another four newbuilds. Parent group COSCO Shipping Holdings revealed in regul",
         "source": "Splash247"
       }
     },
     {
-      "title": "Where the cold chain really breaks",
-      "link": "https://splash247.com/where-the-cold-chain-really-breaks/",
-      "pubDate": "Thu, 10 Dec 2026 09:46:00 +0000",
+      "title": "Contships firms up major Chinese feeder order",
+      "link": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/",
+      "pubDate": "Thu, 10 Dec 2026 17:27:15 +0000",
       "source": "Splash247",
-      "category": "Trade",
-      "summary": "The maritime industry&#8217;s focus on temperature control at sea risks overlooking the far more vulnerable handovers ashore. Aity Ritesh Raj from Mindlabs Cloud explains. When a container of frozen seafood arrives soft at a buyer&#8217;s warehouse, the blame usually goes one way",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2020/11/MSC-reefers.jpg",
+      "category": "S&P",
+      "summary": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led owner has finalised agreements with Hubei Guangji Green Ener",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Contships-newbuild-order.jpg",
       "en": {
-        "headline": "Where the cold chain really breaks",
-        "summary": "The maritime industry&#8217;s focus on temperature control at sea risks overlooking the far more vulnerable handovers ashore. Aity Ritesh Raj from Mindlabs Cloud explains. When a container of frozen seafood arrives soft at a buyer&#8217;s warehouse, the blame usually goes one way",
+        "headline": "Contships firms up major Chinese feeder order",
+        "summary": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led owner has finalised agreements with Hubei Guangji Green Ener",
         "source": "Splash247"
       }
     },
     {
-      "title": "d’Amico fixes tanker pair on bumper rates",
-      "link": "https://splash247.com/damico-fixes-tanker-pair-on-bumper-rates/",
-      "pubDate": "Thu, 10 Dec 2026 09:45:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Italian product tanker owner d’Amico International Shipping (DIS) has capitalised on the strong freight market to secure fresh period employment for two MR2 tankers. The Milan-listed owner said its Irish operating arm, d’Amico Tankers, had fixed one vessel for around 12 months an",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2021/10/damico.jpg",
-      "en": {
-        "headline": "d’Amico fixes tanker pair on bumper rates",
-        "summary": "Italian product tanker owner d’Amico International Shipping (DIS) has capitalised on the strong freight market to secure fresh period employment for two MR2 tankers. The Milan-listed owner said its Irish operating arm, d’Amico Tankers, had fixed one vessel for around 12 months an",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Titan Wind bags $350m tanker order days after chairman’s release",
-      "link": "https://splash247.com/titan-wind-bags-350m-tanker-order-days-after-chairmans-release/",
-      "pubDate": "Thu, 10 Dec 2026 09:15:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Chinese renewable energy equipment manufacturer turned shipbuilder Titan Wind Energy has secured another sizeable tanker order, just days after its chairman and controlling shareholder was released from detention. In a stock exchange filing today, the Shenzhen-listed company reve",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/01/Tanker-sun.jpg",
-      "en": {
-        "headline": "Titan Wind bags $350m tanker order days after chairman’s release",
-        "summary": "Chinese renewable energy equipment manufacturer turned shipbuilder Titan Wind Energy has secured another sizeable tanker order, just days after its chairman and controlling shareholder was released from detention. In a stock exchange filing today, the Shenzhen-listed company reve",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "‘This is the peak season that just won’t stop’: US box imports smash records",
-      "link": "https://splash247.com/this-is-the-peak-season-that-just-wont-stop-us-box-imports-smash-records/",
-      "pubDate": "Thu, 10 Dec 2026 08:40:52 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "America’s extraordinarily prolonged peak shipping season shows little sign of abating, with fresh tariff threats from Washington and stronger-than-anticipated consumer spending prompting retailers to revise upwards their import forecasts substantially. Figures published yesterday",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 2,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2020/11/Port-of-Long-Beach-e1613637157968.jpg",
-      "en": {
-        "headline": "‘This is the peak season that just won’t stop’: US box imports smash records",
-        "summary": "America’s extraordinarily prolonged peak shipping season shows little sign of abating, with fresh tariff threats from Washington and stronger-than-anticipated consumer spending prompting retailers to revise upwards their import forecasts substantially. Figures published yesterday",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Washington urges shipowners to take more risks in Hormuz",
-      "link": "https://splash247.com/washington-urges-shipowners-to-take-more-risks-in-hormuz/",
-      "pubDate": "Thu, 10 Dec 2026 08:30:30 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Washington is urging shipowners to send more vessels through the Strait of Hormuz despite mounting attacks on merchant shipping and growing concerns over the safety of seafarers. More than 100 representatives from governments, the military and the maritime industry are attending ",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 2,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/05/CentCom.jpg",
-      "en": {
-        "headline": "Washington urges shipowners to take more risks in Hormuz",
-        "summary": "Washington is urging shipowners to send more vessels through the Strait of Hormuz despite mounting attacks on merchant shipping and growing concerns over the safety of seafarers. More than 100 representatives from governments, the military and the maritime industry are attending ",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Splash Crew latest: Blacklisting, military recruitment and Christmas at sea",
-      "link": "https://splash247.com/splash-crew-latest-blacklisting-military-recruitment-and-christmas-at-sea/",
-      "pubDate": "Thu, 10 Dec 2026 08:26:37 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "The extraordinary pressures facing seafarers in an increasingly hostile geopolitical environment feature prominently in today’s edition of Splash Crew. Three senior United Nations officials have called for seafarers to be protected from dismissal, loss of wages and blacklisting o",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 2,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/12/Christmas.jpg",
-      "en": {
-        "headline": "Splash Crew latest: Blacklisting, military recruitment and Christmas at sea",
-        "summary": "The extraordinary pressures facing seafarers in an increasingly hostile geopolitical environment feature prominently in today’s edition of Splash Crew. Three senior United Nations officials have called for seafarers to be protected from dismissal, loss of wages and blacklisting o",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Overhaul of tanker and bulker construction rules pushed back to 2032",
-      "link": "https://splash247.com/overhaul-of-tanker-and-bulker-construction-rules-pushed-back-to-2032/",
-      "pubDate": "Thu, 10 Dec 2026 08:05:34 +0000",
-      "source": "Splash247",
-      "category": "Dry Bulk",
-      "summary": "The biggest overhaul of the structural design standards governing the construction of bulk carriers and oil tankers in more than a decade has been pushed back by another two and a half years. The International Association of Classification Societies (IACS), whose 12 members met i",
-      "tag": "Dry Bulk",
-      "tagClass": "tag-trade",
-      "hoursAgo": 2,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2015/06/Oshima.jpg",
-      "en": {
-        "headline": "Overhaul of tanker and bulker construction rules pushed back to 2032",
-        "summary": "The biggest overhaul of the structural design standards governing the construction of bulk carriers and oil tankers in more than a decade has been pushed back by another two and a half years. The International Association of Classification Societies (IACS), whose 12 members met i",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port",
-      "link": "https://gcaptain.com/u-s-terminal-operator-sets-container-throughput-record-at-strategic-panama-port/",
-      "pubDate": "Wed, 09 Dec 2026 19:36:23 +0000",
+      "title": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
+      "link": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/",
+      "pubDate": "Thu, 10 Dec 2026 17:11:50 +0000",
       "source": "gCaptain",
-      "category": "Carbon",
-      "summary": "U.S.-based terminal operator SSA Marine has surpassed 3 million twenty-foot equivalent units (TEUs) in annual container throughput at its Manzanillo International Terminal (MIT) in Colón, Panama, setting a new record...",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 15,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/SSA_Marine_MIT_3M_TEU_Announcement-800x509.jpg",
+      "category": "Trade",
+      "summary": "US officials pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz at a meeting this week, but offered no additional military support despite the security risks, said four people familiar with the talks.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/06/2025-06-13T080424Z_1950987916_RC2J1FAFYBE2_RTRMADP_3_OIL-SHIPPING-HORMUZ-800x498.jpg",
       "en": {
-        "headline": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port",
-        "summary": "U.S.-based terminal operator SSA Marine has surpassed 3 million twenty-foot equivalent units (TEUs) in annual container throughput at its Manzanillo International Terminal (MIT) in Colón, Panama, setting a new record...",
+        "headline": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
+        "summary": "US officials pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz at a meeting this week, but offered no additional military support despite the security risks, said four people familiar with the talks.",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Canada’s LNG Boom Could Bring More Than 1,200 Annual Tanker Transits to Northern BC",
-      "link": "https://gcaptain.com/canadas-lng-boom-could-bring-more-than-1200-annual-tanker-transits-to-northern-bc/",
-      "pubDate": "Wed, 09 Dec 2026 19:31:16 +0000",
+      "title": "NATO Allies at Odds Over Ukraine Drone Strikes in Baltic Sea",
+      "link": "https://gcaptain.com/nato-allies-at-odds-over-ukraine-drone-strikes-in-baltic-sea/",
+      "pubDate": "Thu, 10 Dec 2026 16:44:46 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "Canada’s rapidly expanding liquefied natural gas export industry could generate more than 1,200 annual tanker transits along British Columbia’s northern coast at peak capacity, according to a new report from...",
+      "summary": "NATO allies Estonia and Finland signaled diverging views of Ukraine conducting drone strikes against Russian ships in the neutral waters of the Baltic Sea as tensions with the Kremlin have risen.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 15,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/07/LNG-canada-800x493.jpg",
+      "hoursAgo": 6,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/08/2026-07-29T093131Z_553251886_RC2HDMA9HMIK_RTRMADP_3_UKRAINE-CRISIS-PIVDENNYI-GOK-800x545.jpg",
       "en": {
-        "headline": "Canada’s LNG Boom Could Bring More Than 1,200 Annual Tanker Transits to Northern BC",
-        "summary": "Canada’s rapidly expanding liquefied natural gas export industry could generate more than 1,200 annual tanker transits along British Columbia’s northern coast at peak capacity, according to a new report from...",
+        "headline": "NATO Allies at Odds Over Ukraine Drone Strikes in Baltic Sea",
+        "summary": "NATO allies Estonia and Finland signaled diverging views of Ukraine conducting drone strikes against Russian ships in the neutral waters of the Baltic Sea as tensions with the Kremlin have risen.",
         "source": "gCaptain"
       }
     },
     {
-      "title": "COSCO Shipping Names Giant 24,168-TEU Methanol Dual-Fuel Containership",
-      "link": "https://gcaptain.com/cosco-shipping-names-giant-24168-teu-methanol-dual-fuel-containership/",
-      "pubDate": "Wed, 09 Dec 2026 17:35:47 +0000",
+      "title": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
+      "link": "https://gcaptain.com/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount/",
+      "pubDate": "Thu, 10 Dec 2026 16:37:56 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "COSCO Shipping has named its first 24,168-TEU methanol dual-fuel containership, marking a significant step in the deployment of alternative fuels aboard the world&#8217;s largest class of container vessels. The&#160;COSCO SHIPPING...",
+      "summary": "A growing number of oil tankers are carrying out vital ship-to-ship cargo transfers away from the United Arab Emirates port of Fujairah, a sign that recent attacks on vessels there may be pressuring a key workaround for getting Middle East supplies to the global market.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 17,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HZFeLuPbIAE1Dw--800x450.jpeg",
-      "en": {
-        "headline": "COSCO Shipping Names Giant 24,168-TEU Methanol Dual-Fuel Containership",
-        "summary": "COSCO Shipping has named its first 24,168-TEU methanol dual-fuel containership, marking a significant step in the deployment of alternative fuels aboard the world&#8217;s largest class of container vessels. The&#160;COSCO SHIPPING...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Sweden Releases Suspected Shadow Fleet Tanker After Seven-Month Detention",
-      "link": "https://gcaptain.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-month-detention/",
-      "pubDate": "Wed, 09 Dec 2026 17:31:35 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Swedish authorities have cleared the suspected Russian shadow fleet tanker Jin Hui to leave the country more than seven months after it was detained in the Baltic Sea on suspicion of sailing...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 17,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/bordning-av-jin-hui.jpeg",
-      "en": {
-        "headline": "Sweden Releases Suspected Shadow Fleet Tanker After Seven-Month Detention",
-        "summary": "Swedish authorities have cleared the suspected Russian shadow fleet tanker Jin Hui to leave the country more than seven months after it was detained in the Baltic Sea on suspicion of sailing...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London",
-      "link": "https://gcaptain.com/irans-sanctions-busting-oil-trader-is-off-death-row-and-back-in-business-in-london/",
-      "pubDate": "Wed, 09 Dec 2026 17:27:06 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Shams, who has acquired British citizenship, helped design a critical part of Iran’s multibillion-dollar oil sanctions-evasion machine, the global web of hundreds of expatriate Iranians, known as trustees, a Reuters investigation of the network has found.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 17,
+      "hoursAgo": 7,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/10/2026-10-09T052058Z_770736808_RC217KA5FP4Y_RTRMADP_3_IRAN-CRISIS-USA-ASIA-OIL-800x533.jpg",
       "en": {
-        "headline": "Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London",
-        "summary": "Shams, who has acquired British citizenship, helped design a critical part of Iran’s multibillion-dollar oil sanctions-evasion machine, the global web of hundreds of expatriate Iranians, known as trustees, a Reuters investigation of the network has found.",
+        "headline": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
+        "summary": "A growing number of oil tankers are carrying out vital ship-to-ship cargo transfers away from the United Arab Emirates port of Fujairah, a sign that recent attacks on vessels there may be pressuring a key workaround for getting Middle East supplies to the global market.",
         "source": "gCaptain"
       }
     },
     {
-      "title": "NTSB Zeroes In on Steering Gear Component in Mississippi River Cruise Ship Collision",
-      "link": "https://gcaptain.com/ntsb-zeroes-in-on-steering-gear-component-in-mississippi-river-cruise-ship-collision/",
-      "pubDate": "Wed, 09 Dec 2026 16:25:09 +0000",
+      "title": "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
+      "link": "https://gcaptain.com/record-el-nino-puts-panama-canal-capacity-at-risk-into-2027/",
+      "pubDate": "Thu, 10 Dec 2026 16:30:55 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "A record-breaking El Niño could squeeze Panama Canal capacity and disrupt shipping elsewhere as drought lowers river levels and heavy rainfall threatens ports, the International Transport Forum warned Thursday. The...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/Neopanamax-locks.jpg",
+      "en": {
+        "headline": "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
+        "summary": "A record-breaking El Niño could squeeze Panama Canal capacity and disrupt shipping elsewhere as drought lowers river levels and heavy rainfall threatens ports, the International Transport Forum warned Thursday. The...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027",
+      "link": "https://gcaptain.com/record-el-nino-threatens-shipping-capacity-and-port-operations-into-2027/",
+      "pubDate": "Thu, 10 Dec 2026 16:30:31 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "A record-breaking El Niño could leave ships carrying less cargo through drought-hit waterways while heavy rain and storm surges disrupt ports elsewhere, the International Transport Forum warned Thursday. The disruptions...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/Neopanamax-locks.jpg",
+      "en": {
+        "headline": "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027",
+        "summary": "A record-breaking El Niño could leave ships carrying less cargo through drought-hit waterways while heavy rain and storm surges disrupt ports elsewhere, the International Transport Forum warned Thursday. The disruptions...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "UK Investigators Call for Workboat Alarm Rule After Sleeping Watchkeeper Grounding",
+      "link": "https://gcaptain.com/uk-investigators-call-for-workboat-alarm-rule-after-sleeping-watchkeeper-grounding/",
+      "pubDate": "Thu, 10 Dec 2026 16:05:09 +0000",
       "source": "gCaptain",
       "category": "Bunker",
-      "summary": "Federal investigators are examining an electrical component in the steering gear control system of the asphalt tanker&#160;Atlantic Asphalt&#160;following last month&#8217;s collision with a docked river cruise ship on the Mississippi...",
+      "summary": "A 90-decibel alarm sounded in the wheelhouse of the British guard vessel Resolute, but the chief officer slept through it and the system had no way to alert the crew below....",
       "tag": "Bunker",
       "tagClass": "",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/American-Heritage-capsized.jpeg",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/Resolute-Web_crMatthewLewis.jpg",
       "en": {
-        "headline": "NTSB Zeroes In on Steering Gear Component in Mississippi River Cruise Ship Collision",
-        "summary": "Federal investigators are examining an electrical component in the steering gear control system of the asphalt tanker&#160;Atlantic Asphalt&#160;following last month&#8217;s collision with a docked river cruise ship on the Mississippi...",
+        "headline": "UK Investigators Call for Workboat Alarm Rule After Sleeping Watchkeeper Grounding",
+        "summary": "A 90-decibel alarm sounded in the wheelhouse of the British guard vessel Resolute, but the chief officer slept through it and the system had no way to alert the crew below....",
         "source": "gCaptain"
+      }
+    },
+    {
+      "title": "BGP seismic vessel back at work offshore Uruguay",
+      "link": "https://splash247.com/bgp-seismic-vessel-back-at-work-offshore-uruguay/",
+      "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "US energy major Chevron has kicked off the second season of its 3D seismic acquisition campaign offshore Uruguay, according to its licence partner Sintana Energy. The survey is being carried out by French geoscience specialist Viridien using the BGP Prospector seismic vessel, ass",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 10,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/03/MarineTraffic-Barend-J-V-Rensburg-BGP-Prospector.jpg",
+      "en": {
+        "headline": "BGP seismic vessel back at work offshore Uruguay",
+        "summary": "US energy major Chevron has kicked off the second season of its 3D seismic acquisition campaign offshore Uruguay, according to its licence partner Sintana Energy. The survey is being carried out by French geoscience specialist Viridien using the BGP Prospector seismic vessel, ass",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "René Kofod-Olsen steps down as V.Group CEO",
+      "link": "https://splash247.com/rene-kofod-olsen-steps-down-as-v-group-ceo/",
+      "pubDate": "Thu, 10 Dec 2026 12:30:40 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "René Kofod-Olsen is stepping down as chief executive of V.Group after six years at the helm of one of the world&#8217;s largest ship managers. Petter Traaholt has been appointed interim CEO with immediate effect, with the board set to launch a search for a permanent successor. Ko",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 11,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Rene-Kofod-Olsen.jpg",
+      "en": {
+        "headline": "René Kofod-Olsen steps down as V.Group CEO",
+        "summary": "René Kofod-Olsen is stepping down as chief executive of V.Group after six years at the helm of one of the world&#8217;s largest ship managers. Petter Traaholt has been appointed interim CEO with immediate effect, with the board set to launch a search for a permanent successor. Ko",
+        "source": "Splash247"
       }
     }
   ]
