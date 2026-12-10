@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T21:57:01.737Z",
-    "updatedAt": "2026-12-09T21:57:01.729Z",
+    "generatedAt": "2026-12-10T10:59:06.313Z",
+    "updatedAt": "2026-12-10T10:59:06.299Z",
     "benchmarkAsOf": "2026-12-09",
     "fetchStatus": "partial",
     "rssErrors": [
@@ -18,8 +18,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 9",
-    "updatedLabelKo": "12월 9일"
+    "updatedLabelEn": "Dec 10",
+    "updatedLabelKo": "12월 10일"
   },
   "bunker": {
     "hubs": [
@@ -77,13 +77,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 810,
-        "deltaPct": 0,
-        "asOf": "2026-12-08T22:41:14.490Z",
+        "priceUsdMt": 800,
+        "deltaPct": -1.23,
+        "asOf": "2026-12-09T22:41:21.751Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
         "previousPriceUsdMt": 810,
-        "comparisonAsOf": "2026-12-07T00:00:00.000Z"
+        "comparisonAsOf": "2026-12-08T22:41:14.490Z"
       },
       {
         "port": "Busan",
@@ -91,13 +91,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 600,
-        "deltaPct": 0,
-        "asOf": "2026-12-08T22:41:14.405Z",
+        "priceUsdMt": 605,
+        "deltaPct": 0.83,
+        "asOf": "2026-12-09T22:41:21.674Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
         "previousPriceUsdMt": 600,
-        "comparisonAsOf": "2026-12-07T00:00:00.000Z"
+        "comparisonAsOf": "2026-12-08T22:41:14.405Z"
       },
       {
         "port": "Singapore",
@@ -245,21 +245,21 @@
   "indices": {
     "bdi": {
       "value": 3357,
-      "deltaPct": 0.63,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-09T14:49:22.548Z"
     },
     "capesizeTc": {
       "value": 5344,
-      "deltaPct": 0.49,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-09T14:49:22.721Z"
     },
     "panamaxTc": {
       "value": 2553,
-      "deltaPct": 0.31,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-09T14:49:22.745Z"
@@ -275,6 +275,176 @@
   },
   "news": [
     {
+      "title": "Dutch investor commits $43m to maritime decarbonisation fund",
+      "link": "https://splash247.com/dutch-investor-commits-43m-to-maritime-decarbonisation-fund/",
+      "pubDate": "Thu, 10 Dec 2026 10:40:00 +0000",
+      "source": "Splash247",
+      "category": "Carbon",
+      "summary": "Dutch development finance institution Invest International has committed €40m ($43.4m) to Eurazeo&#8217;s Sustainable Maritime Infrastructure Fund II (ESMI II), supporting investment in lower-emission vessels and maritime infrastructure across Europe. The specialist maritime debt",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Longship-vessel.jpg",
+      "en": {
+        "headline": "Dutch investor commits $43m to maritime decarbonisation fund",
+        "summary": "Dutch development finance institution Invest International has committed €40m ($43.4m) to Eurazeo&#8217;s Sustainable Maritime Infrastructure Fund II (ESMI II), supporting investment in lower-emission vessels and maritime infrastructure across Europe. The specialist maritime debt",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Ernst Russ locks in financing for Chinese tanker newbuilds",
+      "link": "https://splash247.com/ernst-russ-locks-in-financing-for-chinese-tanker-newbuilds/",
+      "pubDate": "Thu, 10 Dec 2026 10:30:00 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "German shipowner Ernst Russ has secured 10-year financing from DekaBank for four chemical and product tanker newbuildings in China, underpinning its expansion beyond the containership sector. The Hamburg-based owner disclosed on Wednesday that it had signed loan agreements coveri",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/04/Ernst-Russ-tanker.jpg",
+      "en": {
+        "headline": "Ernst Russ locks in financing for Chinese tanker newbuilds",
+        "summary": "German shipowner Ernst Russ has secured 10-year financing from DekaBank for four chemical and product tanker newbuildings in China, underpinning its expansion beyond the containership sector. The Hamburg-based owner disclosed on Wednesday that it had signed loan agreements coveri",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Belgium sets date for relaunch of 700MW offshore wind tender",
+      "link": "https://splash247.com/belgium-sets-date-for-relaunch-of-700mw-offshore-wind-tender/",
+      "pubDate": "Thu, 10 Dec 2026 10:00:00 +0000",
+      "source": "Splash247",
+      "category": "Carbon",
+      "summary": "Belgium is set to relaunch the tender for the first offshore wind development within its Princess Elisabeth zone on December 21 following an overhaul of the project’s regulatory and commercial framework. Federal energy minister Mathieu Bihet announced the date after a revised roy",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2025/10/Hai-Long-offshore-wind-IOG-Wind.jpg",
+      "en": {
+        "headline": "Belgium sets date for relaunch of 700MW offshore wind tender",
+        "summary": "Belgium is set to relaunch the tender for the first offshore wind development within its Princess Elisabeth zone on December 21 following an overhaul of the project’s regulatory and commercial framework. Federal energy minister Mathieu Bihet announced the date after a revised roy",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Where the cold chain really breaks",
+      "link": "https://splash247.com/where-the-cold-chain-really-breaks/",
+      "pubDate": "Thu, 10 Dec 2026 09:46:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "The maritime industry&#8217;s focus on temperature control at sea risks overlooking the far more vulnerable handovers ashore. Aity Ritesh Raj from Mindlabs Cloud explains. When a container of frozen seafood arrives soft at a buyer&#8217;s warehouse, the blame usually goes one way",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2020/11/MSC-reefers.jpg",
+      "en": {
+        "headline": "Where the cold chain really breaks",
+        "summary": "The maritime industry&#8217;s focus on temperature control at sea risks overlooking the far more vulnerable handovers ashore. Aity Ritesh Raj from Mindlabs Cloud explains. When a container of frozen seafood arrives soft at a buyer&#8217;s warehouse, the blame usually goes one way",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "d’Amico fixes tanker pair on bumper rates",
+      "link": "https://splash247.com/damico-fixes-tanker-pair-on-bumper-rates/",
+      "pubDate": "Thu, 10 Dec 2026 09:45:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Italian product tanker owner d’Amico International Shipping (DIS) has capitalised on the strong freight market to secure fresh period employment for two MR2 tankers. The Milan-listed owner said its Irish operating arm, d’Amico Tankers, had fixed one vessel for around 12 months an",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2021/10/damico.jpg",
+      "en": {
+        "headline": "d’Amico fixes tanker pair on bumper rates",
+        "summary": "Italian product tanker owner d’Amico International Shipping (DIS) has capitalised on the strong freight market to secure fresh period employment for two MR2 tankers. The Milan-listed owner said its Irish operating arm, d’Amico Tankers, had fixed one vessel for around 12 months an",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Titan Wind bags $350m tanker order days after chairman’s release",
+      "link": "https://splash247.com/titan-wind-bags-350m-tanker-order-days-after-chairmans-release/",
+      "pubDate": "Thu, 10 Dec 2026 09:15:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Chinese renewable energy equipment manufacturer turned shipbuilder Titan Wind Energy has secured another sizeable tanker order, just days after its chairman and controlling shareholder was released from detention. In a stock exchange filing today, the Shenzhen-listed company reve",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2023/01/Tanker-sun.jpg",
+      "en": {
+        "headline": "Titan Wind bags $350m tanker order days after chairman’s release",
+        "summary": "Chinese renewable energy equipment manufacturer turned shipbuilder Titan Wind Energy has secured another sizeable tanker order, just days after its chairman and controlling shareholder was released from detention. In a stock exchange filing today, the Shenzhen-listed company reve",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "‘This is the peak season that just won’t stop’: US box imports smash records",
+      "link": "https://splash247.com/this-is-the-peak-season-that-just-wont-stop-us-box-imports-smash-records/",
+      "pubDate": "Thu, 10 Dec 2026 08:40:52 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "America’s extraordinarily prolonged peak shipping season shows little sign of abating, with fresh tariff threats from Washington and stronger-than-anticipated consumer spending prompting retailers to revise upwards their import forecasts substantially. Figures published yesterday",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 2,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2020/11/Port-of-Long-Beach-e1613637157968.jpg",
+      "en": {
+        "headline": "‘This is the peak season that just won’t stop’: US box imports smash records",
+        "summary": "America’s extraordinarily prolonged peak shipping season shows little sign of abating, with fresh tariff threats from Washington and stronger-than-anticipated consumer spending prompting retailers to revise upwards their import forecasts substantially. Figures published yesterday",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Washington urges shipowners to take more risks in Hormuz",
+      "link": "https://splash247.com/washington-urges-shipowners-to-take-more-risks-in-hormuz/",
+      "pubDate": "Thu, 10 Dec 2026 08:30:30 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Washington is urging shipowners to send more vessels through the Strait of Hormuz despite mounting attacks on merchant shipping and growing concerns over the safety of seafarers. More than 100 representatives from governments, the military and the maritime industry are attending ",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 2,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/05/CentCom.jpg",
+      "en": {
+        "headline": "Washington urges shipowners to take more risks in Hormuz",
+        "summary": "Washington is urging shipowners to send more vessels through the Strait of Hormuz despite mounting attacks on merchant shipping and growing concerns over the safety of seafarers. More than 100 representatives from governments, the military and the maritime industry are attending ",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Splash Crew latest: Blacklisting, military recruitment and Christmas at sea",
+      "link": "https://splash247.com/splash-crew-latest-blacklisting-military-recruitment-and-christmas-at-sea/",
+      "pubDate": "Thu, 10 Dec 2026 08:26:37 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "The extraordinary pressures facing seafarers in an increasingly hostile geopolitical environment feature prominently in today’s edition of Splash Crew. Three senior United Nations officials have called for seafarers to be protected from dismissal, loss of wages and blacklisting o",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 2,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2023/12/Christmas.jpg",
+      "en": {
+        "headline": "Splash Crew latest: Blacklisting, military recruitment and Christmas at sea",
+        "summary": "The extraordinary pressures facing seafarers in an increasingly hostile geopolitical environment feature prominently in today’s edition of Splash Crew. Three senior United Nations officials have called for seafarers to be protected from dismissal, loss of wages and blacklisting o",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Overhaul of tanker and bulker construction rules pushed back to 2032",
+      "link": "https://splash247.com/overhaul-of-tanker-and-bulker-construction-rules-pushed-back-to-2032/",
+      "pubDate": "Thu, 10 Dec 2026 08:05:34 +0000",
+      "source": "Splash247",
+      "category": "Dry Bulk",
+      "summary": "The biggest overhaul of the structural design standards governing the construction of bulk carriers and oil tankers in more than a decade has been pushed back by another two and a half years. The International Association of Classification Societies (IACS), whose 12 members met i",
+      "tag": "Dry Bulk",
+      "tagClass": "tag-trade",
+      "hoursAgo": 2,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2015/06/Oshima.jpg",
+      "en": {
+        "headline": "Overhaul of tanker and bulker construction rules pushed back to 2032",
+        "summary": "The biggest overhaul of the structural design standards governing the construction of bulk carriers and oil tankers in more than a decade has been pushed back by another two and a half years. The International Association of Classification Societies (IACS), whose 12 members met i",
+        "source": "Splash247"
+      }
+    },
+    {
       "title": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port",
       "link": "https://gcaptain.com/u-s-terminal-operator-sets-container-throughput-record-at-strategic-panama-port/",
       "pubDate": "Wed, 09 Dec 2026 19:36:23 +0000",
@@ -283,7 +453,7 @@
       "summary": "U.S.-based terminal operator SSA Marine has surpassed 3 million twenty-foot equivalent units (TEUs) in annual container throughput at its Manzanillo International Terminal (MIT) in Colón, Panama, setting a new record...",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 2,
+      "hoursAgo": 15,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/SSA_Marine_MIT_3M_TEU_Announcement-800x509.jpg",
       "en": {
         "headline": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port",
@@ -300,7 +470,7 @@
       "summary": "Canada’s rapidly expanding liquefied natural gas export industry could generate more than 1,200 annual tanker transits along British Columbia’s northern coast at peak capacity, according to a new report from...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 2,
+      "hoursAgo": 15,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/07/LNG-canada-800x493.jpg",
       "en": {
         "headline": "Canada’s LNG Boom Could Bring More Than 1,200 Annual Tanker Transits to Northern BC",
@@ -317,7 +487,7 @@
       "summary": "COSCO Shipping has named its first 24,168-TEU methanol dual-fuel containership, marking a significant step in the deployment of alternative fuels aboard the world&#8217;s largest class of container vessels. The&#160;COSCO SHIPPING...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 17,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/HZFeLuPbIAE1Dw--800x450.jpeg",
       "en": {
         "headline": "COSCO Shipping Names Giant 24,168-TEU Methanol Dual-Fuel Containership",
@@ -334,7 +504,7 @@
       "summary": "Swedish authorities have cleared the suspected Russian shadow fleet tanker Jin Hui to leave the country more than seven months after it was detained in the Baltic Sea on suspicion of sailing...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 17,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/bordning-av-jin-hui.jpeg",
       "en": {
         "headline": "Sweden Releases Suspected Shadow Fleet Tanker After Seven-Month Detention",
@@ -351,7 +521,7 @@
       "summary": "Shams, who has acquired British citizenship, helped design a critical part of Iran’s multibillion-dollar oil sanctions-evasion machine, the global web of hundreds of expatriate Iranians, known as trustees, a Reuters investigation of the network has found.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 17,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/10/2026-10-09T052058Z_770736808_RC217KA5FP4Y_RTRMADP_3_IRAN-CRISIS-USA-ASIA-OIL-800x533.jpg",
       "en": {
         "headline": "Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London",
@@ -368,182 +538,12 @@
       "summary": "Federal investigators are examining an electrical component in the steering gear control system of the asphalt tanker&#160;Atlantic Asphalt&#160;following last month&#8217;s collision with a docked river cruise ship on the Mississippi...",
       "tag": "Bunker",
       "tagClass": "",
-      "hoursAgo": 5,
+      "hoursAgo": 18,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/American-Heritage-capsized.jpeg",
       "en": {
         "headline": "NTSB Zeroes In on Steering Gear Component in Mississippi River Cruise Ship Collision",
         "summary": "Federal investigators are examining an electrical component in the steering gear control system of the asphalt tanker&#160;Atlantic Asphalt&#160;following last month&#8217;s collision with a docked river cruise ship on the Mississippi...",
         "source": "gCaptain"
-      }
-    },
-    {
-      "title": "UK Awards £121 Million to Advance Nearly 100 Clean Shipping Projects",
-      "link": "https://gcaptain.com/uk-awards-121-million-to-advance-nearly-100-clean-shipping-projects/",
-      "pubDate": "Wed, 09 Dec 2026 16:12:45 +0000",
-      "source": "gCaptain",
-      "category": "Bunker",
-      "summary": "The UK government has announced £121 million in new funding for maritime decarbonization projects, backing technologies ranging from wind-powered tankers and electric offshore support vessels to carbon capture systems for...",
-      "tag": "Bunker",
-      "tagClass": "",
-      "hoursAgo": 5,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/08/shutterstock_1883371642.jpg",
-      "en": {
-        "headline": "UK Awards £121 Million to Advance Nearly 100 Clean Shipping Projects",
-        "summary": "The UK government has announced £121 million in new funding for maritime decarbonization projects, backing technologies ranging from wind-powered tankers and electric offshore support vessels to carbon capture systems for...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "U.S. Container Imports Smash Record as Fresh Tariff Threat Extends Peak Shipping Season",
-      "link": "https://gcaptain.com/u-s-container-imports-smash-record-as-fresh-tariff-threat-extends-peak-shipping-season/",
-      "pubDate": "Wed, 09 Dec 2026 16:10:42 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "U.S. container imports surged to an all-time monthly high in October and are expected to remain unusually strong into early 2027 as retailers race to bring in merchandise ahead of...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/10/Port-of-Los-Angeles-ship-800x533.jpeg",
-      "en": {
-        "headline": "U.S. Container Imports Smash Record as Fresh Tariff Threat Extends Peak Shipping Season",
-        "summary": "U.S. container imports surged to an all-time monthly high in October and are expected to remain unusually strong into early 2027 as retailers race to bring in merchandise ahead of...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "CENTCOM Says 4,500 Ships Have Transited Hormuz Under U.S. Military Protection",
-      "link": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/",
-      "pubDate": "Wed, 09 Dec 2026 16:05:05 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "U.S. Central Command (CENTCOM) says approximately 4,500 commercial vessels have transited the Strait of Hormuz under American military protection in recent months, including tankers transporting more than two billion barrels...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/2026-11-10T010006Z_486300104_RC2L3LAZ4THB_RTRMADP_3_CLIMATE-COP31-EMISSIONS-800x533.jpg",
-      "en": {
-        "headline": "CENTCOM Says 4,500 Ships Have Transited Hormuz Under U.S. Military Protection",
-        "summary": "U.S. Central Command (CENTCOM) says approximately 4,500 commercial vessels have transited the Strait of Hormuz under American military protection in recent months, including tankers transporting more than two billion barrels...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "EnQuest and Ithaca under fire over North Sea well decom failures",
-      "link": "https://splash247.com/enquest-and-ithaca-under-fire-over-north-sea-well-decom-failures/",
-      "pubDate": "Wed, 09 Dec 2026 13:00:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "The UK&#8217;s North Sea Transition Authority (NSTA) has singled out EnQuest and Ithaca Energy for deteriorating compliance with offshore well decommissioning requirements, with more than 100 wells across the UK sector missing regulatory deadlines. In its latest operator performa",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 8,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/07/Decommissioning-James-Fisher.jpg",
-      "en": {
-        "headline": "EnQuest and Ithaca under fire over North Sea well decom failures",
-        "summary": "The UK&#8217;s North Sea Transition Authority (NSTA) has singled out EnQuest and Ithaca Energy for deteriorating compliance with offshore well decommissioning requirements, with more than 100 wells across the UK sector missing regulatory deadlines. In its latest operator performa",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "SAIC Anji picks China Merchants yard for supersized car carrier pair",
-      "link": "https://splash247.com/saic-anji-picks-china-merchants-yard-for-supersized-car-carrier-pair/",
-      "pubDate": "Wed, 09 Dec 2026 12:47:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "China’s SAIC Anji Logistics has selected China Merchants Jinling Shipyard to build its largest-ever car carriers, moving ahead with a pair of 11,000 ceu LNG dual-fuel newbuilds. The logistics arm of state-owned automaker SAIC Motor confirmed the award in a tender results notice o",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 9,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2022/11/SAIC-Anji-Logistics.jpg",
-      "en": {
-        "headline": "SAIC Anji picks China Merchants yard for supersized car carrier pair",
-        "summary": "China’s SAIC Anji Logistics has selected China Merchants Jinling Shipyard to build its largest-ever car carriers, moving ahead with a pair of 11,000 ceu LNG dual-fuel newbuilds. The logistics arm of state-owned automaker SAIC Motor confirmed the award in a tender results notice o",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "China Merchants plots $750m boxship expansion",
-      "link": "https://splash247.com/china-merchants-plots-750m-boxship-expansion/",
-      "pubDate": "Wed, 09 Dec 2026 12:00:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "China Merchants Energy Shipping (CMES) is stepping up its container shipping ambitions with plans to invest up to RMB5bn ($749m) in nine newbuildings through its recently acquired subsidiary Antong Holdings. The Shanghai-listed shipping heavyweight has approved a programme coveri",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 9,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2024/05/sinotrans.jpg",
-      "en": {
-        "headline": "China Merchants plots $750m boxship expansion",
-        "summary": "China Merchants Energy Shipping (CMES) is stepping up its container shipping ambitions with plans to invest up to RMB5bn ($749m) in nine newbuildings through its recently acquired subsidiary Antong Holdings. The Shanghai-listed shipping heavyweight has approved a programme coveri",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Weatherford swoops on Norwegian well technology specialist",
-      "link": "https://splash247.com/weatherford-swoops-on-norwegian-well-technology-specialist/",
-      "pubDate": "Wed, 09 Dec 2026 12:00:00 +0000",
-      "source": "Splash247",
-      "category": "Carbon",
-      "summary": "US oilfield services firm Weatherford has agreed to acquire Norwegian production optimisation technology specialist InflowControl in an all-cash transaction. The acquisition will expand Weatherford’s well construction and completions business by adding technology designed to incr",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 9,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2016/02/Weatherford.jpg",
-      "en": {
-        "headline": "Weatherford swoops on Norwegian well technology specialist",
-        "summary": "US oilfield services firm Weatherford has agreed to acquire Norwegian production optimisation technology specialist InflowControl in an all-cash transaction. The acquisition will expand Weatherford’s well construction and completions business by adding technology designed to incr",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Saverys makes final move to take Exmar private",
-      "link": "https://splash247.com/saverys-makes-final-move-to-take-exmar-private/",
-      "pubDate": "Wed, 09 Dec 2026 11:23:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Belgian shipowner Nicolas Saverys is closing in on taking Exmar private after more than three years of efforts to gain full control of the Antwerp-based gas shipping and infrastructure group. The Saverys family&#8217;s investment vehicle Saverex has unveiled plans for a public sq",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 10,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/06/EXMAR_Antwerpen_ammonia.jpg",
-      "en": {
-        "headline": "Saverys makes final move to take Exmar private",
-        "summary": "Belgian shipowner Nicolas Saverys is closing in on taking Exmar private after more than three years of efforts to gain full control of the Antwerp-based gas shipping and infrastructure group. The Saverys family&#8217;s investment vehicle Saverex has unveiled plans for a public sq",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "COSCO clears out older tanker tonnage",
-      "link": "https://splash247.com/cosco-clears-out-older-tanker-tonnage/",
-      "pubDate": "Wed, 09 Dec 2026 11:12:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Chinese tanker heavyweight COSCO Shipping Energy Transportation (CSET) is moving to offload three smaller tankers as it pushes ahead with a wider overhaul of its fleet. The Shanghai- and Hong Kong-listed owner’s board has approved plans for its subsidiary, COSCO PetroChina Shippi",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 10,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Kun-Lun-You-106.jpg",
-      "en": {
-        "headline": "COSCO clears out older tanker tonnage",
-        "summary": "Chinese tanker heavyweight COSCO Shipping Energy Transportation (CSET) is moving to offload three smaller tankers as it pushes ahead with a wider overhaul of its fleet. The Shanghai- and Hong Kong-listed owner’s board has approved plans for its subsidiary, COSCO PetroChina Shippi",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Crown Estate hands financing boost to UK offshore wind supply chain",
-      "link": "https://splash247.com/crown-estate-hands-financing-boost-to-uk-offshore-wind-supply-chain/",
-      "pubDate": "Wed, 09 Dec 2026 11:00:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "The Crown Estate has selected nine offshore wind supply chain projects across England and Wales for more than £9m ($11.7m) in development funding under the third round of its Supply Chain Accelerator programme. The funding will support projects covering offshore wind port infrast",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 10,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2025/06/Gwynt-Y-Mor-offshore-wind-The-Crown-Estate.jpg",
-      "en": {
-        "headline": "Crown Estate hands financing boost to UK offshore wind supply chain",
-        "summary": "The Crown Estate has selected nine offshore wind supply chain projects across England and Wales for more than £9m ($11.7m) in development funding under the third round of its Supply Chain Accelerator programme. The funding will support projects covering offshore wind port infrast",
-        "source": "Splash247"
       }
     }
   ]
