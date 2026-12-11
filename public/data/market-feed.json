@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T23:42:33.721Z",
-    "updatedAt": "2026-12-10T23:42:33.713Z",
+    "generatedAt": "2026-12-11T11:52:55.412Z",
+    "updatedAt": "2026-12-11T11:52:55.398Z",
     "benchmarkAsOf": "2026-12-10",
     "fetchStatus": "partial",
     "rssErrors": [
@@ -18,8 +18,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 10",
-    "updatedLabelKo": "12월 10일"
+    "updatedLabelEn": "Dec 11",
+    "updatedLabelKo": "12월 11일"
   },
   "bunker": {
     "hubs": [
@@ -245,21 +245,21 @@
   "indices": {
     "bdi": {
       "value": 3273,
-      "deltaPct": -2.5,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-10T15:00:12.213Z"
     },
     "capesizeTc": {
       "value": 5116,
-      "deltaPct": -4.27,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-10T15:00:12.258Z"
     },
     "panamaxTc": {
       "value": 2521,
-      "deltaPct": -1.25,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-10T15:00:12.278Z"
@@ -275,6 +275,176 @@
   },
   "news": [
     {
+      "title": "Taiwan’s CMT doubles down on newcastlemaxes",
+      "link": "https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/",
+      "pubDate": "Fri, 11 Dec 2026 10:03:51 +0000",
+      "source": "Splash247",
+      "category": "Dry Bulk",
+      "summary": "Taiwanese dry bulk owner Chinese Maritime Transport (CMT) has returned to CSSC Qingdao Beihai Shipbuilding with an order for four newcastlemaxes worth up to $326m. The Taipei-listed company disclosed in four separate regulatory filings that its board had approved the construction",
+      "tag": "Dry Bulk",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2024/08/China-Vista-CMT.jpg",
+      "en": {
+        "headline": "Taiwan’s CMT doubles down on newcastlemaxes",
+        "summary": "Taiwanese dry bulk owner Chinese Maritime Transport (CMT) has returned to CSSC Qingdao Beihai Shipbuilding with an order for four newcastlemaxes worth up to $326m. The Taipei-listed company disclosed in four separate regulatory filings that its board had approved the construction",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Splash Ports latest: Europe prepares for military mobilisation",
+      "link": "https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation/",
+      "pubDate": "Fri, 11 Dec 2026 09:16:32 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Europe’s ports are being drawn deeper into the continent’s military planning, Vietnam is advancing one of the world’s most ambitious container terminal developments, and Spain’s dockworking community has been rocked by a major corruption investigation – three of the leading stori",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 2,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/10/Marine-drone-self-detonates-in-Romanian-Black-Sea-port-1.png-copy.jpg",
+      "en": {
+        "headline": "Splash Ports latest: Europe prepares for military mobilisation",
+        "summary": "Europe’s ports are being drawn deeper into the continent’s military planning, Vietnam is advancing one of the world’s most ambitious container terminal developments, and Spain’s dockworking community has been rocked by a major corruption investigation – three of the leading stori",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Viridien strikes seismic data deal with Ghana",
+      "link": "https://splash247.com/viridien-strikes-seismic-data-deal-with-ghana/",
+      "pubDate": "Fri, 11 Dec 2026 09:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "French geoscience specialist Viridien has signed a multi-client collaboration agreement with Ghana&#8217;s Petroleum Commission to expand subsurface data coverage and support exploration across the country&#8217;s four sedimentary basins. The agreement establishes a framework for",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 2,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/08/Viridien.jpg",
+      "en": {
+        "headline": "Viridien strikes seismic data deal with Ghana",
+        "summary": "French geoscience specialist Viridien has signed a multi-client collaboration agreement with Ghana&#8217;s Petroleum Commission to expand subsurface data coverage and support exploration across the country&#8217;s four sedimentary basins. The agreement establishes a framework for",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Japanese consortium strikes deal to buy BW Epic Kosan",
+      "link": "https://splash247.com/japanese-consortium-strikes-deal-to-buy-bw-epic-kosan/",
+      "pubDate": "Fri, 11 Dec 2026 08:03:13 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Japanese trading house Itochu is leading a four-company consortium taking over Singapore-based gas carrier giant BW Epic Kosan from shareholders including Andreas Sohmen-Pao’s BW Group and Denmark’s J. Lauritzen. Itochu has teamed up with Iino Lines, Tokyo Century and Shoei Kisen",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 3,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/BW-Epic-Kosan.jpg",
+      "en": {
+        "headline": "Japanese consortium strikes deal to buy BW Epic Kosan",
+        "summary": "Japanese trading house Itochu is leading a four-company consortium taking over Singapore-based gas carrier giant BW Epic Kosan from shareholders including Andreas Sohmen-Pao’s BW Group and Denmark’s J. Lauritzen. Itochu has teamed up with Iino Lines, Tokyo Century and Shoei Kisen",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Putin threatens to take maritime war global",
+      "link": "https://splash247.com/putin-threatens-to-take-maritime-war-global/",
+      "pubDate": "Fri, 11 Dec 2026 07:38:29 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Russian president Vladimir Putin has threatened to extend the maritime war with Ukraine across the globe, warning that Moscow could retaliate against shipping as far away as the Far East. Speaking at his annual televised press conference yesterday, Putin warned of retaliatory act",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/02/Vlad-Putin.jpg",
+      "en": {
+        "headline": "Putin threatens to take maritime war global",
+        "summary": "Russian president Vladimir Putin has threatened to extend the maritime war with Ukraine across the globe, warning that Moscow could retaliate against shipping as far away as the Far East. Speaking at his annual televised press conference yesterday, Putin warned of retaliatory act",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Splash Wrap: Who carries the risk?",
+      "link": "https://splash247.com/splash-wrap-who-carries-the-risk/",
+      "pubDate": "Fri, 11 Dec 2026 07:12:05 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Washington’s message to shipowners attending a maritime security forum in London this week was an extraordinary one: take more risks in the Strait of Hormuz or sell your ships to someone who will. The appeal came as Fujairah, once considered a relatively safe alternative for oil ",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg",
+      "en": {
+        "headline": "Splash Wrap: Who carries the risk?",
+        "summary": "Washington’s message to shipowners attending a maritime security forum in London this week was an extraordinary one: take more risks in the Strait of Hormuz or sell your ships to someone who will. The appeal came as Fujairah, once considered a relatively safe alternative for oil ",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Iran threatens two-year Hormuz ban for ships calling at Israel",
+      "link": "https://splash247.com/iran-threatens-two-year-hormuz-ban-for-ships-calling-at-israel/",
+      "pubDate": "Fri, 11 Dec 2026 07:00:11 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Iran has opened a new front in its campaign to control shipping through the Strait of Hormuz, announcing that any vessel calling at an Israeli port from January 1 will be barred from transiting the strategic waterway for two years. The Persian Gulf Strait Authority (PGSA), establ",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/06/Strait-of-Hormuz-2.jpeg",
+      "en": {
+        "headline": "Iran threatens two-year Hormuz ban for ships calling at Israel",
+        "summary": "Iran has opened a new front in its campaign to control shipping through the Strait of Hormuz, announcing that any vessel calling at an Israeli port from January 1 will be barred from transiting the strategic waterway for two years. The Persian Gulf Strait Authority (PGSA), establ",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "South Africa’s smelter crisis fuels record chrome ore trades",
+      "link": "https://splash247.com/south-africas-smelter-crisis-fuels-record-chrome-ore-trades/",
+      "pubDate": "Fri, 11 Dec 2026 06:33:59 +0000",
+      "source": "Splash247",
+      "category": "Dry Bulk",
+      "summary": "South Africa’s struggling ferrochrome industry is proving a boon for dry bulk shipping, with chrome ore exports hitting record levels and kamsarmaxes and ultramaxes emerging as the chief beneficiaries. Combined shipments from South African and Mozambican ports reached 24.68m tonn",
+      "tag": "Dry Bulk",
+      "tagClass": "tag-trade",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/07/Port-of-Maputo.jpg",
+      "en": {
+        "headline": "South Africa’s smelter crisis fuels record chrome ore trades",
+        "summary": "South Africa’s struggling ferrochrome industry is proving a boon for dry bulk shipping, with chrome ore exports hitting record levels and kamsarmaxes and ultramaxes emerging as the chief beneficiaries. Combined shipments from South African and Mozambican ports reached 24.68m tonn",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Contships firms up major Chinese feeder order",
+      "link": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:15 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led owner has finalised agreements with Hubei Guangji Green Ener",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Contships-newbuild-order.jpg",
+      "en": {
+        "headline": "Contships firms up major Chinese feeder order",
+        "summary": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led owner has finalised agreements with Hubei Guangji Green Ener",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "OOCL lines up 27 boxships in $4.2bn fleet drive",
+      "link": "https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/",
+      "pubDate": "Fri, 11 Dec 2026 04:32:01 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Hong Kong liner Orient Overseas Container Line (OOCL) has embarked on a $4.2bn fleet expansion drive, lining up 27 containership newbuilds through a combination of direct orders in China and long-term charter deals with Seaspan and COSCO Shipping Development. A series of regulato",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 7,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/08/Cosco-and-OOCL.jpg",
+      "en": {
+        "headline": "OOCL lines up 27 boxships in $4.2bn fleet drive",
+        "summary": "Hong Kong liner Orient Overseas Container Line (OOCL) has embarked on a $4.2bn fleet expansion drive, lining up 27 containership newbuilds through a combination of direct orders in China and long-term charter deals with Seaspan and COSCO Shipping Development. A series of regulato",
+        "source": "Splash247"
+      }
+    },
+    {
       "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
       "link": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
       "pubDate": "Thu, 10 Dec 2026 20:38:31 +0000",
@@ -283,7 +453,7 @@
       "summary": "Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S....",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 3,
+      "hoursAgo": 15,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2021/04/2021-04-07T141122Z_1827671125_RC22RM9BX0PB_RTRMADP_3_CARNIVAL-RESULTS.jpg",
       "en": {
         "headline": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
@@ -300,29 +470,12 @@
       "summary": "Three senior United Nations officials have called for stronger protection of merchant seafarers as attacks on shipping kill and injure crews and leave thousands stranded far from home. In a&#160;joint...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 3,
+      "hoursAgo": 15,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/2026-06-18T090209Z_101156291_RC2TVKAQ3PYI_RTRMADP_3_IRAN-CRISIS-SHIPPING-ASIA-800x450.jpg",
       "en": {
         "headline": "UN Leaders Urge Protection for Seafarers Facing Attacks—and Job Retaliation",
         "summary": "Three senior United Nations officials have called for stronger protection of merchant seafarers as attacks on shipping kill and injure crews and leave thousands stranded far from home. In a&#160;joint...",
         "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Who pays for shipping’s cocaine problem?",
-      "link": "https://splash247.com/who-pays-for-shippings-cocaine-problem/",
-      "pubDate": "Thu, 10 Dec 2026 19:46:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Governments are investing heavily in port security while shipowners shoulder mounting prevention costs, yet the industry has little visibility of the overall financial burden. Alex Byelyavtsev reports. 1,789,772 kg. That is the volume of illicit substances recorded in 1,414 marit",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 3,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/05/cocaine-found-aboard-Aquatravesia.jpg",
-      "en": {
-        "headline": "Who pays for shipping’s cocaine problem?",
-        "summary": "Governments are investing heavily in port security while shipowners shoulder mounting prevention costs, yet the industry has little visibility of the overall financial burden. Alex Byelyavtsev reports. 1,789,772 kg. That is the volume of illicit substances recorded in 1,414 marit",
-        "source": "Splash247"
       }
     },
     {
@@ -334,7 +487,7 @@
       "summary": "The global oil and gas industry gained an estimated $1 trillion cash-flow windfall in 2026 as the Middle East conflict drove up prices, while disruptions to Gulf exports exposed the...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 16,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/MT-Divina-800x533.jpeg",
       "en": {
         "headline": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink",
@@ -351,63 +504,12 @@
       "summary": "The Port of Long Beach expects to handle more than 10 million twenty-foot equivalent units this year for the first time. Rising imports and a surge in empty containers drove...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 16,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2022/10/port-of-long-beach-800x626.jpeg",
       "en": {
         "headline": "Record November Puts Port of Long Beach on Track for First 10 Million-TEU Year",
         "summary": "The Port of Long Beach expects to handle more than 10 million twenty-foot equivalent units this year for the first time. Rising imports and a surge in empty containers drove...",
         "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Navigator and Milaha line up world-first ammonia shipping pool",
-      "link": "https://splash247.com/navigator-and-milaha-line-up-world-first-ammonia-shipping-pool/",
-      "pubDate": "Thu, 10 Dec 2026 18:46:13 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "New York-listed Navigator Gas and Qatar’s Milaha are joining forces to build up a fleet of ammonia carriers through secondhand acquisitions and newbuilding orders. The two shipowners have signed a non-binding term sheet for a 50:50 joint venture targeting the mid-sized gas carrie",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 4,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Navigator-Gas-Ammonia.jpg",
-      "en": {
-        "headline": "Navigator and Milaha line up world-first ammonia shipping pool",
-        "summary": "New York-listed Navigator Gas and Qatar’s Milaha are joining forces to build up a fleet of ammonia carriers through secondhand acquisitions and newbuilding orders. The two shipowners have signed a non-binding term sheet for a 50:50 joint venture targeting the mid-sized gas carrie",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "OOCL splashes $1.7bn on boxship dozen",
-      "link": "https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/",
-      "pubDate": "Thu, 10 Dec 2026 17:32:01 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Hong Kong liner Orient Overseas Container Line (OOCL) has returned to China’s Hudong-Zhonghua Shipbuilding with a $1.686bn order for 12 containerships, while separately lining up long-term charters for another four newbuilds. Parent group COSCO Shipping Holdings revealed in regul",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2022/08/Cosco-and-OOCL.jpg",
-      "en": {
-        "headline": "OOCL splashes $1.7bn on boxship dozen",
-        "summary": "Hong Kong liner Orient Overseas Container Line (OOCL) has returned to China’s Hudong-Zhonghua Shipbuilding with a $1.686bn order for 12 containerships, while separately lining up long-term charters for another four newbuilds. Parent group COSCO Shipping Holdings revealed in regul",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Contships firms up major Chinese feeder order",
-      "link": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/",
-      "pubDate": "Thu, 10 Dec 2026 17:27:15 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led owner has finalised agreements with Hubei Guangji Green Ener",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Contships-newbuild-order.jpg",
-      "en": {
-        "headline": "Contships firms up major Chinese feeder order",
-        "summary": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led owner has finalised agreements with Hubei Guangji Green Ener",
-        "source": "Splash247"
       }
     },
     {
@@ -419,7 +521,7 @@
       "summary": "US officials pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz at a meeting this week, but offered no additional military support despite the security risks, said four people familiar with the talks.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 6,
+      "hoursAgo": 18,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/06/2025-06-13T080424Z_1950987916_RC2J1FAFYBE2_RTRMADP_3_OIL-SHIPPING-HORMUZ-800x498.jpg",
       "en": {
         "headline": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
@@ -436,114 +538,12 @@
       "summary": "NATO allies Estonia and Finland signaled diverging views of Ukraine conducting drone strikes against Russian ships in the neutral waters of the Baltic Sea as tensions with the Kremlin have risen.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 6,
+      "hoursAgo": 19,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/08/2026-07-29T093131Z_553251886_RC2HDMA9HMIK_RTRMADP_3_UKRAINE-CRISIS-PIVDENNYI-GOK-800x545.jpg",
       "en": {
         "headline": "NATO Allies at Odds Over Ukraine Drone Strikes in Baltic Sea",
         "summary": "NATO allies Estonia and Finland signaled diverging views of Ukraine conducting drone strikes against Russian ships in the neutral waters of the Baltic Sea as tensions with the Kremlin have risen.",
         "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
-      "link": "https://gcaptain.com/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount/",
-      "pubDate": "Thu, 10 Dec 2026 16:37:56 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "A growing number of oil tankers are carrying out vital ship-to-ship cargo transfers away from the United Arab Emirates port of Fujairah, a sign that recent attacks on vessels there may be pressuring a key workaround for getting Middle East supplies to the global market.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 7,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/10/2026-10-09T052058Z_770736808_RC217KA5FP4Y_RTRMADP_3_IRAN-CRISIS-USA-ASIA-OIL-800x533.jpg",
-      "en": {
-        "headline": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
-        "summary": "A growing number of oil tankers are carrying out vital ship-to-ship cargo transfers away from the United Arab Emirates port of Fujairah, a sign that recent attacks on vessels there may be pressuring a key workaround for getting Middle East supplies to the global market.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
-      "link": "https://gcaptain.com/record-el-nino-puts-panama-canal-capacity-at-risk-into-2027/",
-      "pubDate": "Thu, 10 Dec 2026 16:30:55 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "A record-breaking El Niño could squeeze Panama Canal capacity and disrupt shipping elsewhere as drought lowers river levels and heavy rainfall threatens ports, the International Transport Forum warned Thursday. The...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 7,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/Neopanamax-locks.jpg",
-      "en": {
-        "headline": "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
-        "summary": "A record-breaking El Niño could squeeze Panama Canal capacity and disrupt shipping elsewhere as drought lowers river levels and heavy rainfall threatens ports, the International Transport Forum warned Thursday. The...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027",
-      "link": "https://gcaptain.com/record-el-nino-threatens-shipping-capacity-and-port-operations-into-2027/",
-      "pubDate": "Thu, 10 Dec 2026 16:30:31 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "A record-breaking El Niño could leave ships carrying less cargo through drought-hit waterways while heavy rain and storm surges disrupt ports elsewhere, the International Transport Forum warned Thursday. The disruptions...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 7,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/Neopanamax-locks.jpg",
-      "en": {
-        "headline": "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027",
-        "summary": "A record-breaking El Niño could leave ships carrying less cargo through drought-hit waterways while heavy rain and storm surges disrupt ports elsewhere, the International Transport Forum warned Thursday. The disruptions...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "UK Investigators Call for Workboat Alarm Rule After Sleeping Watchkeeper Grounding",
-      "link": "https://gcaptain.com/uk-investigators-call-for-workboat-alarm-rule-after-sleeping-watchkeeper-grounding/",
-      "pubDate": "Thu, 10 Dec 2026 16:05:09 +0000",
-      "source": "gCaptain",
-      "category": "Bunker",
-      "summary": "A 90-decibel alarm sounded in the wheelhouse of the British guard vessel Resolute, but the chief officer slept through it and the system had no way to alert the crew below....",
-      "tag": "Bunker",
-      "tagClass": "",
-      "hoursAgo": 7,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/Resolute-Web_crMatthewLewis.jpg",
-      "en": {
-        "headline": "UK Investigators Call for Workboat Alarm Rule After Sleeping Watchkeeper Grounding",
-        "summary": "A 90-decibel alarm sounded in the wheelhouse of the British guard vessel Resolute, but the chief officer slept through it and the system had no way to alert the crew below....",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "BGP seismic vessel back at work offshore Uruguay",
-      "link": "https://splash247.com/bgp-seismic-vessel-back-at-work-offshore-uruguay/",
-      "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "US energy major Chevron has kicked off the second season of its 3D seismic acquisition campaign offshore Uruguay, according to its licence partner Sintana Energy. The survey is being carried out by French geoscience specialist Viridien using the BGP Prospector seismic vessel, ass",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 10,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/03/MarineTraffic-Barend-J-V-Rensburg-BGP-Prospector.jpg",
-      "en": {
-        "headline": "BGP seismic vessel back at work offshore Uruguay",
-        "summary": "US energy major Chevron has kicked off the second season of its 3D seismic acquisition campaign offshore Uruguay, according to its licence partner Sintana Energy. The survey is being carried out by French geoscience specialist Viridien using the BGP Prospector seismic vessel, ass",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "René Kofod-Olsen steps down as V.Group CEO",
-      "link": "https://splash247.com/rene-kofod-olsen-steps-down-as-v-group-ceo/",
-      "pubDate": "Thu, 10 Dec 2026 12:30:40 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "René Kofod-Olsen is stepping down as chief executive of V.Group after six years at the helm of one of the world&#8217;s largest ship managers. Petter Traaholt has been appointed interim CEO with immediate effect, with the board set to launch a search for a permanent successor. Ko",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 11,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Rene-Kofod-Olsen.jpg",
-      "en": {
-        "headline": "René Kofod-Olsen steps down as V.Group CEO",
-        "summary": "René Kofod-Olsen is stepping down as chief executive of V.Group after six years at the helm of one of the world&#8217;s largest ship managers. Petter Traaholt has been appointed interim CEO with immediate effect, with the board set to launch a search for a permanent successor. Ko",
-        "source": "Splash247"
       }
     }
   ]
