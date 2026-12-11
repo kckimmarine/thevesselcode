@@ -21,6 +21,7 @@ const CHAPTER_CATEGORY = {
 
 /** Chapters with strong land/plant MRO search intent — conditional SERP copy when tags present. */
 const INDUSTRIAL_SEO_CHAPTERS = new Set(['61', '71', '73', '75', '77', '81']);
+const UNDERWATER_SERVICE_CHAPTERS = new Set(['23', '25', '33', '59', '79', '81']);
 
 const INDUSTRIAL_LAND_NAME_RE = /\b(valve|flange|pipe|bearing|gasket|packing|coupling|tool|bolt|nut|wrench|schedule)\b/i;
 
@@ -610,6 +611,9 @@ function buildStoreItemHtml(item, { origin } = {}) {
     const jsonLd = JSON.stringify(buildJsonLd(item, pageUrl, imageUrl || undefined, base));
     const related = getRelatedItemsByChapter(item.impa_code, 6);
     const relatedHtml = buildRelatedItemsSectionHtml(item, related, base);
+    const underwaterServicesCrosslinkHtml = UNDERWATER_SERVICE_CHAPTERS.has(itemChapter(item))
+        ? `<p class="store-pillar-crosslink"><a href="/underwater-services">Underwater Hull Cleaning, UWILD Class Survey &amp; Propeller Polishing in Korea (Busan · Ulsan · Yeosu)</a></p>`
+        : '';
     const rfqLeadHtml = buildRfqLeadBlockHtml(item, base);
     const tvcSmBannerHtml = buildTvcSmConversionBannerHtml(base);
     const turnkeyHubHtml = buildTurnkeyPortHubHtml({
@@ -711,6 +715,7 @@ function buildStoreItemHtml(item, { origin } = {}) {
           <span aria-hidden="true"> · </span>
           <a href="${escapeHtml(`${base}/underwater-services`)}">🤿 Underwater Survey &amp; Hull Cleaning Korea (Busan · Ulsan · Yeosu)</a>
         </nav>
+        ${underwaterServicesCrosslinkHtml}
         <p class="store-pillar-crosslink"><a href="${escapeHtml(`${base}/ship-repair-chandler-korea`)}">⚓ Ship Repair, Ship Chandler &amp; Ship Supply — all Korea ports (Busan · Ulsan · Yeosu · Pohang · Daesan · Pyeongtaek · Incheon · Donghae)</a></p>
         <p class="store-pillar-crosslink"><a href="${escapeHtml(`${base}/services#ship-repair-korea`)}">🛠️ Ship Repair in Korea (Busan · Ulsan · Yeosu focus)</a></p>
         <p class="footer-note">THE VESSEL CODE — offline-first PMS + SPICS and maritime toolkit for shipboard operations.</p>

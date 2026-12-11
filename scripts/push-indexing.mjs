@@ -21,6 +21,19 @@ import { google } from 'googleapis';
 const root = process.cwd();
 const DEFAULT_LIMIT = 200;
 const DEFAULT_ORIGIN = 'https://www.thevesselcode.com';
+const CORE_SERVICE_PATHS = [
+    '/underwater-services',
+    '/ship-repair-chandler-korea',
+    '/ship-repair-korea',
+    '/sm',
+    '/toolkit',
+];
+const CORE_SERVICE_REPUSH_INTERVAL_MS = 7 * 24 * 60 * 60 * 1000;
+const BUSINESS_CHAPTER_TIERS = [
+    ['81', '75', '79', '23', '25', '61', '65'],
+    ['33', '37', '59', '35'],
+    ['51', '55', '67', '69', '71', '73'],
+];
 const STATE_PATH = join(root, '.data', 'google-indexing-state.json');
 const INDEX_PATHS = [
     join(root, 'api', '_data', 'impa-seo-index.json'),
@@ -111,15 +124,47 @@ function loadServiceAccountCredentials() {
 
 function buildQueue(codes, state, { limit, force, type }) {
     const origin = storeOrigin();
-    const queue = [];
+    const now = Date.now();
+    const coreQueue = type === 'URL_DELETED' ? [] : CORE_SERVICE_PATHS
+        .map((path) => {
+            const url = `${origin}${path}`;
+            const key = `${type}:${url}`;
+            const lastPushedAt = Date.parse(state.pushed[key]?.at || '');
+            const isStale = !Number.isFinite(lastPushedAt)
+                || now - lastPushedAt > CORE_SERVICE_REPUSH_INTERVAL_MS;
+            return force || isStale ? { code: null, url, key } : null;
+        })
+        .filter(Boolean);
+    const codesByChapter = new Map();
+    const otherCodes = [];
     for (const code of codes) {
+        const chapter = code.slice(0, 2);
+        if (BUSINESS_CHAPTER_TIERS.some((tier) => tier.includes(chapter))) {
+            if (!codesByChapter.has(chapter)) codesByChapter.set(chapter, []);
+            codesByChapter.get(chapter).push(code);
+        } else {
+            otherCodes.push(code);
+        }
+    }
+    const prioritizedCodes = [];
+    for (const tier of BUSINESS_CHAPTER_TIERS) {
+        const chapterCodes = tier.map((chapter) => codesByChapter.get(chapter) || []);
+        const maxChapterSize = Math.max(0, ...chapterCodes.map((items) => items.length));
+        for (let index = 0; index < maxChapterSize; index += 1) {
+            chapterCodes.forEach((items) => {
+                if (items[index]) prioritizedCodes.push(items[index]);
+            });
+        }
+    }
+    prioritizedCodes.push(...otherCodes.sort((a, b) => a.localeCompare(b)));
+    const storeQueue = [];
+    for (const code of prioritizedCodes) {
         const url = `${origin}/store/${code}`;
         const key = `${type}:${url}`;
         if (!force && state.pushed[key]) continue;
-        queue.push({ code, url, key });
-        if (queue.length >= limit) break;
+        storeQueue.push({ code, url, key });
     }
-    return queue;
+    return [...coreQueue, ...storeQueue].slice(0, limit);
 }
 
 async function createIndexingClient(credentials) {
@@ -162,8 +207,7 @@ async function main() {
     }
 
     if (args.dryRun) {
-        queue.slice(0, 5).forEach(({ url }) => console.log('DRY RUN', url));
-        if (queue.length > 5) console.log(`... and ${queue.length - 5} more`);
+        queue.forEach(({ url }) => console.log('DRY RUN', url));
         return;
     }
 
