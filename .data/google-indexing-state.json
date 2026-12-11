@@ -79020,6 +79020,16 @@
       "at": "2026-12-11T01:34:13.239Z",
       "code": null,
       "type": "URL_UPDATED"
+    },
+    "URL_UPDATED:https://www.thevesselcode.com/ship-repair-chandler-korea": {
+      "at": "2026-12-11T01:35:06.364Z",
+      "code": null,
+      "type": "URL_UPDATED"
+    },
+    "URL_UPDATED:https://www.thevesselcode.com/ship-repair-korea": {
+      "at": "2026-12-11T01:35:06.556Z",
+      "code": null,
+      "type": "URL_UPDATED"
     }
   }
 }
