@@ -44,6 +44,23 @@ check(`${TEST_CODE} exists in seo index`, !!item?.name, item?.name || 'missing')
 
 const html = impaSeo.buildStoreItemHtml(item);
 check('default seo origin is www', impaSeo.storeSeoOrigin() === CANONICAL_ORIGIN);
+const underwaterChapters = new Set(['23', '25', '33', '59', '79', '81']);
+const underwaterCopy = 'Underwater Hull Cleaning, UWILD Class Survey &amp; Propeller Polishing in Korea (Busan · Ulsan · Yeosu)';
+for (const chapter of underwaterChapters) {
+    const code = Object.keys(impaSeo.loadIndex().items).find((candidate) => candidate.startsWith(chapter));
+    const chapterItem = code ? impaSeo.getItemByCode(code) : null;
+    const chapterHtml = chapterItem ? impaSeo.buildStoreItemHtml(chapterItem) : '';
+    check(
+        `chapter ${chapter} links to underwater services`,
+        chapterHtml.includes(`<a href="/underwater-services">${underwaterCopy}</a>`),
+        code || 'no chapter item found',
+    );
+}
+const nonUnderwaterCode = Object.keys(impaSeo.loadIndex().items)
+    .find((code) => !underwaterChapters.has(code.slice(0, 2)));
+const nonUnderwaterItem = nonUnderwaterCode ? impaSeo.getItemByCode(nonUnderwaterCode) : null;
+const nonUnderwaterHtml = nonUnderwaterItem ? impaSeo.buildStoreItemHtml(nonUnderwaterItem) : '';
+check('other chapters omit underwater service copy', !nonUnderwaterHtml.includes(underwaterCopy));
 const pageTitle = impaSeo.buildPageTitle(item);
 const escTitle = pageTitle.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const primaryHeading = impaSeo.buildPrimaryHeading(item);
