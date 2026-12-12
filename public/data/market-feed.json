@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T11:52:55.412Z",
-    "updatedAt": "2026-12-11T11:52:55.398Z",
-    "benchmarkAsOf": "2026-12-10",
+    "generatedAt": "2026-12-12T00:05:01.206Z",
+    "updatedAt": "2026-12-12T00:05:01.180Z",
+    "benchmarkAsOf": "2026-12-11",
     "fetchStatus": "partial",
     "rssErrors": [
       "Maritime Executive: HTTP 404"
@@ -18,8 +18,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 11",
-    "updatedLabelKo": "12월 11일"
+    "updatedLabelEn": "Dec 12",
+    "updatedLabelKo": "12월 12일"
   },
   "bunker": {
     "hubs": [
@@ -77,13 +77,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 810,
-        "deltaPct": 1.25,
-        "asOf": "2026-12-10T22:41:19.989Z",
+        "priceUsdMt": 760,
+        "deltaPct": -6.17,
+        "asOf": "2026-12-11T22:41:17.865Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 800,
-        "comparisonAsOf": "2026-12-09T22:41:21.751Z"
+        "previousPriceUsdMt": 810,
+        "comparisonAsOf": "2026-12-10T22:41:19.989Z"
       },
       {
         "port": "Busan",
@@ -91,13 +91,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 610,
-        "deltaPct": 0.83,
-        "asOf": "2026-12-10T22:41:19.975Z",
+        "priceUsdMt": 590,
+        "deltaPct": -3.28,
+        "asOf": "2026-12-11T22:41:17.830Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 605,
-        "comparisonAsOf": "2026-12-09T22:41:21.674Z"
+        "previousPriceUsdMt": 610,
+        "comparisonAsOf": "2026-12-10T22:41:19.975Z"
       },
       {
         "port": "Singapore",
@@ -244,25 +244,25 @@
   },
   "indices": {
     "bdi": {
-      "value": 3273,
-      "deltaPct": 0,
+      "value": 3247,
+      "deltaPct": -0.79,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-10T15:00:12.213Z"
+      "asOf": "2026-12-11T19:00:19.069Z"
     },
     "capesizeTc": {
-      "value": 5116,
-      "deltaPct": 0,
+      "value": 5072,
+      "deltaPct": -0.86,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-10T15:00:12.258Z"
+      "asOf": "2026-12-11T19:00:19.267Z"
     },
     "panamaxTc": {
-      "value": 2521,
-      "deltaPct": 0,
+      "value": 2473,
+      "deltaPct": -1.9,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-10T15:00:12.278Z"
+      "asOf": "2026-12-11T19:00:19.362Z"
     },
     "bdti": {
       "value": 1185,
@@ -275,6 +275,142 @@
   },
   "news": [
     {
+      "title": "At 50, Polar Star Heads South for Record Antarctic Mission as U.S. Awaits New Icebreakers",
+      "link": "https://gcaptain.com/at-50-polar-star-heads-south-for-record-antarctic-mission-as-u-s-awaits-new-icebreakers/",
+      "pubDate": "Fri, 11 Dec 2026 22:30:20 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The U.S. Coast Guard’s only operational heavy polar icebreaker is heading back to Antarctica for a record-setting deployment, underscoring the service’s continued reliance on a 50-year-old ship as repairs sideline&#160;Healy&#160;and...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/261201-G-GK178-1098.jpg",
+      "en": {
+        "headline": "At 50, Polar Star Heads South for Record Antarctic Mission as U.S. Awaits New Icebreakers",
+        "summary": "The U.S. Coast Guard’s only operational heavy polar icebreaker is heading back to Antarctica for a record-setting deployment, underscoring the service’s continued reliance on a 50-year-old ship as repairs sideline&#160;Healy&#160;and...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
+      "link": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/",
+      "pubDate": "Fri, 11 Dec 2026 19:21:07 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Oil tankers resumed loading crude at Egypt’s Sidi Kerir oil terminal on the Mediterranean, a key port for shipments of Saudi crude to Europe and the Americas that’s been idle since the end of November.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/05/2026-04-28T150824Z_556342289_RC2BMKAGRYTA_RTRMADP_3_UKRAINE-CRISIS-BRITAIN-TANKERS-800x533.jpg",
+      "en": {
+        "headline": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
+        "summary": "Oil tankers resumed loading crude at Egypt’s Sidi Kerir oil terminal on the Mediterranean, a key port for shipments of Saudi crude to Europe and the Americas that’s been idle since the end of November.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Norway Maps Huge Seabed Copper Resources, But Mining Questions Remain",
+      "link": "https://gcaptain.com/norway-maps-huge-seabed-copper-resources-but-mining-questions-remain/",
+      "pubDate": "Fri, 11 Dec 2026 17:11:38 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Norway’s continental shelf could hold an estimated 141.5 million metric tons of copper in seabed sulfide deposits, according to a new government assessment that strengthens the geological case for deep-sea...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/01/Polymetallic-nodules-on-seafloor.jpg",
+      "en": {
+        "headline": "Norway Maps Huge Seabed Copper Resources, But Mining Questions Remain",
+        "summary": "Norway’s continental shelf could hold an estimated 141.5 million metric tons of copper in seabed sulfide deposits, according to a new government assessment that strengthens the geological case for deep-sea...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "World Oil Market to See Smaller Surplus in 2027",
+      "link": "https://gcaptain.com/world-oil-market-to-see-smaller-surplus-in-2027/",
+      "pubDate": "Fri, 11 Dec 2026 17:05:21 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The world oil market is likely to see a smaller surplus in 2027 than previously thought, the International Energy Agency said on Friday, cutting its forecast by more than a third as the Iran war and Ukraine conflict hamper the supply outlook while demand expands.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/10/2026-10-09T052058Z_770736808_RC217KA5FP4Y_RTRMADP_3_IRAN-CRISIS-USA-ASIA-OIL-800x533.jpg",
+      "en": {
+        "headline": "World Oil Market to See Smaller Surplus in 2027",
+        "summary": "The world oil market is likely to see a smaller surplus in 2027 than previously thought, the International Energy Agency said on Friday, cutting its forecast by more than a third as the Iran war and Ukraine conflict hamper the supply outlook while demand expands.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails",
+      "link": "https://gcaptain.com/mol-takes-delivery-of-first-bulker-combining-hard-sail-and-rotor-sails/",
+      "pubDate": "Fri, 11 Dec 2026 16:15:52 +0000",
+      "source": "gCaptain",
+      "category": "Dry Bulk",
+      "summary": "Mitsui O.S.K. Lines has taken delivery of&#160;Harmony Winds, the world’s first bulk carrier equipped with both a Wind Challenger hard sail and rotor sails, combining two wind propulsion technologies expected...",
+      "tag": "Dry Bulk",
+      "tagClass": "tag-trade",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/261211a.jpg",
+      "en": {
+        "headline": "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails",
+        "summary": "Mitsui O.S.K. Lines has taken delivery of&#160;Harmony Winds, the world’s first bulk carrier equipped with both a Wind Challenger hard sail and rotor sails, combining two wind propulsion technologies expected...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "LA–Long Beach Port Watchmen Ratify Four-Year Labor Deal",
+      "link": "https://gcaptain.com/la-long-beach-port-watchmen-ratify-four-year-labor-deal/",
+      "pubDate": "Fri, 11 Dec 2026 16:00:18 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Members of ILWU Local 26 have ratified a new four-year labor agreement covering approximately 250 watchmen at the Ports of Los Angeles and Long Beach, concluding negotiations that raised the...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/07/2025-07-11T183133Z_275172380_RC2HKFAKSFI0_RTRMADP_3_USA-TRUMP-TARIFFS-SHIPPING-800x533.jpg",
+      "en": {
+        "headline": "LA–Long Beach Port Watchmen Ratify Four-Year Labor Deal",
+        "summary": "Members of ILWU Local 26 have ratified a new four-year labor agreement covering approximately 250 watchmen at the Ports of Los Angeles and Long Beach, concluding negotiations that raised the...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "OOCL Lines Up 27 New Ships in Major Fleet Expansion",
+      "link": "https://gcaptain.com/oocl-lines-up-27-new-ships-in-major-fleet-expansion/",
+      "pubDate": "Fri, 11 Dec 2026 15:25:58 +0000",
+      "source": "gCaptain",
+      "category": "S&P",
+      "summary": "OOCL announced plans Friday to add 27 containerships through newbuilding orders and long-term charters, representing approximately 240,600 TEU of combined capacity, with deliveries spanning 2028 to 2030. The carrier signed...",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/DJI_20260719111201_0352_D-2.jpg",
+      "en": {
+        "headline": "OOCL Lines Up 27 New Ships in Major Fleet Expansion",
+        "summary": "OOCL announced plans Friday to add 27 containerships through newbuilding orders and long-term charters, representing approximately 240,600 TEU of combined capacity, with deliveries spanning 2028 to 2030. The carrier signed...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "MSC, Maersk and CMA CGM Shortlisted for Panama Canal’s $2.6 Billion Port Expansion",
+      "link": "https://gcaptain.com/msc-maersk-and-cma-cgm-shortlisted-for-panama-canals-2-6-billion-port-expansion/",
+      "pubDate": "Fri, 11 Dec 2026 15:21:07 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The Panama Canal Authority (ACP) has shortlisted terminal operators backed by three of the world’s largest container shipping companies to develop and operate two new container transshipment terminals at opposite...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&q=80",
+      "en": {
+        "headline": "MSC, Maersk and CMA CGM Shortlisted for Panama Canal’s $2.6 Billion Port Expansion",
+        "summary": "The Panama Canal Authority (ACP) has shortlisted terminal operators backed by three of the world’s largest container shipping companies to develop and operate two new container transshipment terminals at opposite...",
+        "source": "gCaptain"
+      }
+    },
+    {
       "title": "Taiwan’s CMT doubles down on newcastlemaxes",
       "link": "https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/",
       "pubDate": "Fri, 11 Dec 2026 10:03:51 +0000",
@@ -283,12 +419,29 @@
       "summary": "Taiwanese dry bulk owner Chinese Maritime Transport (CMT) has returned to CSSC Qingdao Beihai Shipbuilding with an order for four newcastlemaxes worth up to $326m. The Taipei-listed company disclosed in four separate regulatory filings that its board had approved the construction",
       "tag": "Dry Bulk",
       "tagClass": "tag-trade",
-      "hoursAgo": 1,
+      "hoursAgo": 14,
       "imageUrl": "https://splash247.com/wp-content/uploads/2024/08/China-Vista-CMT.jpg",
       "en": {
         "headline": "Taiwan’s CMT doubles down on newcastlemaxes",
         "summary": "Taiwanese dry bulk owner Chinese Maritime Transport (CMT) has returned to CSSC Qingdao Beihai Shipbuilding with an order for four newcastlemaxes worth up to $326m. The Taipei-listed company disclosed in four separate regulatory filings that its board had approved the construction",
         "source": "Splash247"
+      }
+    },
+    {
+      "title": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
+      "link": "https://gcaptain.com/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says/",
+      "pubDate": "Fri, 11 Dec 2026 10:02:13 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Energy exports from the Persian Gulf are expected to rise this month despite escalating attacks on tankers, as shipowners adapt to persistent threats, according to Goldman Sachs Group Inc.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 14,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/07/2026-07-01T164535Z_267159373_RC2KVKADMUK6_RTRMADP_3_GLOBAL-OIL-800x600.jpg",
+      "en": {
+        "headline": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
+        "summary": "Energy exports from the Persian Gulf are expected to rise this month despite escalating attacks on tankers, as shipowners adapt to persistent threats, according to Goldman Sachs Group Inc.",
+        "source": "gCaptain"
       }
     },
     {
@@ -300,7 +453,7 @@
       "summary": "Europe’s ports are being drawn deeper into the continent’s military planning, Vietnam is advancing one of the world’s most ambitious container terminal developments, and Spain’s dockworking community has been rocked by a major corruption investigation – three of the leading stori",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 2,
+      "hoursAgo": 14,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/10/Marine-drone-self-detonates-in-Romanian-Black-Sea-port-1.png-copy.jpg",
       "en": {
         "headline": "Splash Ports latest: Europe prepares for military mobilisation",
@@ -317,7 +470,7 @@
       "summary": "French geoscience specialist Viridien has signed a multi-client collaboration agreement with Ghana&#8217;s Petroleum Commission to expand subsurface data coverage and support exploration across the country&#8217;s four sedimentary basins. The agreement establishes a framework for",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 2,
+      "hoursAgo": 15,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/08/Viridien.jpg",
       "en": {
         "headline": "Viridien strikes seismic data deal with Ghana",
@@ -334,7 +487,7 @@
       "summary": "Japanese trading house Itochu is leading a four-company consortium taking over Singapore-based gas carrier giant BW Epic Kosan from shareholders including Andreas Sohmen-Pao’s BW Group and Denmark’s J. Lauritzen. Itochu has teamed up with Iino Lines, Tokyo Century and Shoei Kisen",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 3,
+      "hoursAgo": 16,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/BW-Epic-Kosan.jpg",
       "en": {
         "headline": "Japanese consortium strikes deal to buy BW Epic Kosan",
@@ -351,7 +504,7 @@
       "summary": "Russian president Vladimir Putin has threatened to extend the maritime war with Ukraine across the globe, warning that Moscow could retaliate against shipping as far away as the Far East. Speaking at his annual televised press conference yesterday, Putin warned of retaliatory act",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 16,
       "imageUrl": "https://splash247.com/wp-content/uploads/2022/02/Vlad-Putin.jpg",
       "en": {
         "headline": "Putin threatens to take maritime war global",
@@ -368,7 +521,7 @@
       "summary": "Washington’s message to shipowners attending a maritime security forum in London this week was an extraordinary one: take more risks in the Strait of Hormuz or sell your ships to someone who will. The appeal came as Fujairah, once considered a relatively safe alternative for oil ",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 16,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg",
       "en": {
         "headline": "Splash Wrap: Who carries the risk?",
@@ -385,165 +538,12 @@
       "summary": "Iran has opened a new front in its campaign to control shipping through the Strait of Hormuz, announcing that any vessel calling at an Israeli port from January 1 will be barred from transiting the strategic waterway for two years. The Persian Gulf Strait Authority (PGSA), establ",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 17,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/06/Strait-of-Hormuz-2.jpeg",
       "en": {
         "headline": "Iran threatens two-year Hormuz ban for ships calling at Israel",
         "summary": "Iran has opened a new front in its campaign to control shipping through the Strait of Hormuz, announcing that any vessel calling at an Israeli port from January 1 will be barred from transiting the strategic waterway for two years. The Persian Gulf Strait Authority (PGSA), establ",
         "source": "Splash247"
-      }
-    },
-    {
-      "title": "South Africa’s smelter crisis fuels record chrome ore trades",
-      "link": "https://splash247.com/south-africas-smelter-crisis-fuels-record-chrome-ore-trades/",
-      "pubDate": "Fri, 11 Dec 2026 06:33:59 +0000",
-      "source": "Splash247",
-      "category": "Dry Bulk",
-      "summary": "South Africa’s struggling ferrochrome industry is proving a boon for dry bulk shipping, with chrome ore exports hitting record levels and kamsarmaxes and ultramaxes emerging as the chief beneficiaries. Combined shipments from South African and Mozambican ports reached 24.68m tonn",
-      "tag": "Dry Bulk",
-      "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/07/Port-of-Maputo.jpg",
-      "en": {
-        "headline": "South Africa’s smelter crisis fuels record chrome ore trades",
-        "summary": "South Africa’s struggling ferrochrome industry is proving a boon for dry bulk shipping, with chrome ore exports hitting record levels and kamsarmaxes and ultramaxes emerging as the chief beneficiaries. Combined shipments from South African and Mozambican ports reached 24.68m tonn",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Contships firms up major Chinese feeder order",
-      "link": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/",
-      "pubDate": "Fri, 11 Dec 2026 06:00:15 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led owner has finalised agreements with Hubei Guangji Green Ener",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Contships-newbuild-order.jpg",
-      "en": {
-        "headline": "Contships firms up major Chinese feeder order",
-        "summary": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led owner has finalised agreements with Hubei Guangji Green Ener",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "OOCL lines up 27 boxships in $4.2bn fleet drive",
-      "link": "https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/",
-      "pubDate": "Fri, 11 Dec 2026 04:32:01 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Hong Kong liner Orient Overseas Container Line (OOCL) has embarked on a $4.2bn fleet expansion drive, lining up 27 containership newbuilds through a combination of direct orders in China and long-term charter deals with Seaspan and COSCO Shipping Development. A series of regulato",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 7,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2022/08/Cosco-and-OOCL.jpg",
-      "en": {
-        "headline": "OOCL lines up 27 boxships in $4.2bn fleet drive",
-        "summary": "Hong Kong liner Orient Overseas Container Line (OOCL) has embarked on a $4.2bn fleet expansion drive, lining up 27 containership newbuilds through a combination of direct orders in China and long-term charter deals with Seaspan and COSCO Shipping Development. A series of regulato",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
-      "link": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
-      "pubDate": "Thu, 10 Dec 2026 20:38:31 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S....",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 15,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2021/04/2021-04-07T141122Z_1827671125_RC22RM9BX0PB_RTRMADP_3_CARNIVAL-RESULTS.jpg",
-      "en": {
-        "headline": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
-        "summary": "Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S....",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "UN Leaders Urge Protection for Seafarers Facing Attacks—and Job Retaliation",
-      "link": "https://gcaptain.com/un-leaders-urge-protection-for-seafarers-facing-attacks-and-job-retaliation/",
-      "pubDate": "Thu, 10 Dec 2026 20:31:08 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Three senior United Nations officials have called for stronger protection of merchant seafarers as attacks on shipping kill and injure crews and leave thousands stranded far from home. In a&#160;joint...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 15,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/2026-06-18T090209Z_101156291_RC2TVKAQ3PYI_RTRMADP_3_IRAN-CRISIS-SHIPPING-ASIA-800x450.jpg",
-      "en": {
-        "headline": "UN Leaders Urge Protection for Seafarers Facing Attacks—and Job Retaliation",
-        "summary": "Three senior United Nations officials have called for stronger protection of merchant seafarers as attacks on shipping kill and injure crews and leave thousands stranded far from home. In a&#160;joint...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink",
-      "link": "https://gcaptain.com/oil-and-gas-reaps-1-trillion-windfall-as-gulf-disruption-forces-supply-route-rethink/",
-      "pubDate": "Thu, 10 Dec 2026 19:29:04 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The global oil and gas industry gained an estimated $1 trillion cash-flow windfall in 2026 as the Middle East conflict drove up prices, while disruptions to Gulf exports exposed the...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 16,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/MT-Divina-800x533.jpeg",
-      "en": {
-        "headline": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink",
-        "summary": "The global oil and gas industry gained an estimated $1 trillion cash-flow windfall in 2026 as the Middle East conflict drove up prices, while disruptions to Gulf exports exposed the...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Record November Puts Port of Long Beach on Track for First 10 Million-TEU Year",
-      "link": "https://gcaptain.com/record-november-puts-port-of-long-beach-on-track-for-first-10-million-teu-year/",
-      "pubDate": "Thu, 10 Dec 2026 19:23:45 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The Port of Long Beach expects to handle more than 10 million twenty-foot equivalent units this year for the first time. Rising imports and a surge in empty containers drove...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 16,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2022/10/port-of-long-beach-800x626.jpeg",
-      "en": {
-        "headline": "Record November Puts Port of Long Beach on Track for First 10 Million-TEU Year",
-        "summary": "The Port of Long Beach expects to handle more than 10 million twenty-foot equivalent units this year for the first time. Rising imports and a surge in empty containers drove...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
-      "link": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/",
-      "pubDate": "Thu, 10 Dec 2026 17:11:50 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "US officials pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz at a meeting this week, but offered no additional military support despite the security risks, said four people familiar with the talks.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/06/2025-06-13T080424Z_1950987916_RC2J1FAFYBE2_RTRMADP_3_OIL-SHIPPING-HORMUZ-800x498.jpg",
-      "en": {
-        "headline": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
-        "summary": "US officials pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz at a meeting this week, but offered no additional military support despite the security risks, said four people familiar with the talks.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "NATO Allies at Odds Over Ukraine Drone Strikes in Baltic Sea",
-      "link": "https://gcaptain.com/nato-allies-at-odds-over-ukraine-drone-strikes-in-baltic-sea/",
-      "pubDate": "Thu, 10 Dec 2026 16:44:46 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "NATO allies Estonia and Finland signaled diverging views of Ukraine conducting drone strikes against Russian ships in the neutral waters of the Baltic Sea as tensions with the Kremlin have risen.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 19,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/08/2026-07-29T093131Z_553251886_RC2HDMA9HMIK_RTRMADP_3_UKRAINE-CRISIS-PIVDENNYI-GOK-800x545.jpg",
-      "en": {
-        "headline": "NATO Allies at Odds Over Ukraine Drone Strikes in Baltic Sea",
-        "summary": "NATO allies Estonia and Finland signaled diverging views of Ukraine conducting drone strikes against Russian ships in the neutral waters of the Baltic Sea as tensions with the Kremlin have risen.",
-        "source": "gCaptain"
       }
     }
   ]
