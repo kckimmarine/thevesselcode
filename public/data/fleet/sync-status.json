@@ -1,13 +1,13 @@
 {
   "v": 1,
-  "startedAt": "2026-12-12T16:13:14.184Z",
-  "completedAt": "2026-12-12T16:13:16.274Z",
+  "startedAt": "2026-12-13T15:11:56.938Z",
+  "completedAt": "2026-12-13T15:11:59.903Z",
   "offline": false,
   "steps": {
     "ingest": {
       "ok": true,
       "exitCode": 0,
-      "durationMs": 1771,
+      "durationMs": 2657,
       "error": null
     },
     "generateEnrichment": {
@@ -19,7 +19,7 @@
     "enrich": {
       "ok": true,
       "exitCode": 0,
-      "durationMs": 234,
+      "durationMs": 228,
       "error": null
     },
     "ais": {
@@ -35,11 +35,11 @@
     }
   },
   "checksums": {
-    "fleetIndexSha256": "0c1a391563545ca5203a633d477ec2103925ccd751aed3b45025b3bb387dbec8",
+    "fleetIndexSha256": "9c82c58f90a7f68dc712b67058dd5ff6afebd86ecd8083aaca5d536c0323534a",
     "chunkCount": 66,
     "vesselCount": 49634,
-    "fleetGenerated": "2026-12-12T16:13:15.912Z",
-    "fleetEnrichedAt": "2026-12-12T16:13:16.126Z"
+    "fleetGenerated": "2026-12-13T15:11:59.562Z",
+    "fleetEnrichedAt": "2026-12-13T15:11:59.731Z"
   },
   "warnings": [
     "AISSTREAM_API_KEY not set — preserving existing snapshots"
