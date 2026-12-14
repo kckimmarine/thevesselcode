@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T22:29:43.654Z",
-    "updatedAt": "2026-12-13T22:29:43.643Z",
+    "generatedAt": "2026-12-14T10:23:07.677Z",
+    "updatedAt": "2026-12-14T10:23:07.669Z",
     "benchmarkAsOf": "2026-12-12",
     "fetchStatus": "partial",
     "rssErrors": [
@@ -18,8 +18,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 13",
-    "updatedLabelKo": "12월 13일"
+    "updatedLabelEn": "Dec 14",
+    "updatedLabelKo": "12월 14일"
   },
   "bunker": {
     "hubs": [
@@ -275,6 +275,176 @@
   },
   "news": [
     {
+      "title": "South Korea cracks down on safety breaches at HD Hyundai yards",
+      "link": "https://splash247.com/seoul-uncovers-nearly-800-safety-breaches-at-hd-hyundai-yards/",
+      "pubDate": "Mon, 14 Dec 2026 09:50:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "South Korean authorities are taking legal action over nearly 500 safety violations at HD Hyundai Heavy Industries after a sweeping investigation uncovered widespread failings at the shipbuilding giant’s Ulsan and Gunsan yards. The Ministry of Employment and Labor said on Monday t",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2021/07/Hyundai-Heavy.jpg",
+      "en": {
+        "headline": "South Korea cracks down on safety breaches at HD Hyundai yards",
+        "summary": "South Korean authorities are taking legal action over nearly 500 safety violations at HD Hyundai Heavy Industries after a sweeping investigation uncovered widespread failings at the shipbuilding giant’s Ulsan and Gunsan yards. The Ministry of Employment and Labor said on Monday t",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Stainless Tankers lines up double disposal",
+      "link": "https://splash247.com/stainless-tankers-lines-up-double-disposal/",
+      "pubDate": "Mon, 14 Dec 2026 09:30:00 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Oslo-listed Stainless Tankers has agreed terms for the sale of two chemical tankers for a combined $31.7m, stepping up the Tufton-backed owner’s exit from shipowning. The deals cover the 2007-built Lavraki and City Island, with the agreed price around 1.6% above their combined va",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2023/11/City-Island-Stainless-Tankers.jpg",
+      "en": {
+        "headline": "Stainless Tankers lines up double disposal",
+        "summary": "Oslo-listed Stainless Tankers has agreed terms for the sale of two chemical tankers for a combined $31.7m, stepping up the Tufton-backed owner’s exit from shipowning. The deals cover the 2007-built Lavraki and City Island, with the agreed price around 1.6% above their combined va",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Grimaldi’s car carrier spending spree hits $1.2bn",
+      "link": "https://splash247.com/grimaldis-car-carrier-spending-spree-hits-1-2bn/",
+      "pubDate": "Mon, 14 Dec 2026 09:26:44 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Italy’s Grimaldi Group has committed another $600m to car carrier newbuildings in China, taking its investment in the sector to more than $1.2bn in little over a week. The Naples-based shipowner has firmed up contracts for five 9,800 ceu pure car and truck carriers at China Merch",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Grimaldi-car-carrier.jpg",
+      "en": {
+        "headline": "Grimaldi’s car carrier spending spree hits $1.2bn",
+        "summary": "Italy’s Grimaldi Group has committed another $600m to car carrier newbuildings in China, taking its investment in the sector to more than $1.2bn in little over a week. The Naples-based shipowner has firmed up contracts for five 9,800 ceu pure car and truck carriers at China Merch",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "TGS lands European offshore wind survey deal",
+      "link": "https://splash247.com/tgs-lands-european-offshore-wind-survey-deal/",
+      "pubDate": "Mon, 14 Dec 2026 09:25:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Oslo-listed seismic data specialist TGS has secured an offshore wind site characterisation contract in Europe for its seismic vessel Ramform Vanguard. The vessel is scheduled to begin operations in the second quarter of 2027, with the campaign expected to last approximately 50 da",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2021/05/ramform-vanguard.jpg",
+      "en": {
+        "headline": "TGS lands European offshore wind survey deal",
+        "summary": "Oslo-listed seismic data specialist TGS has secured an offshore wind site characterisation contract in Europe for its seismic vessel Ramform Vanguard. The vessel is scheduled to begin operations in the second quarter of 2027, with the campaign expected to last approximately 50 da",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Bangladesh’s Meghna lines up another trio of bulk carriers",
+      "link": "https://splash247.com/bangladeshs-meghna-lines-up-another-trio-of-bulk-carriers/",
+      "pubDate": "Mon, 14 Dec 2026 09:24:49 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Meghna Group is closing in on $200m in secondhand purchases this year, with further acquisitions on the cards as the International Finance Corporation (IFC) proposes a long-term debt financing package of up to $80m for three secondhand bulk carriers. The proposed IFC investment w",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2017/01/ultramax-bulk-e1592794814366.jpg",
+      "en": {
+        "headline": "Bangladesh’s Meghna lines up another trio of bulk carriers",
+        "summary": "Meghna Group is closing in on $200m in secondhand purchases this year, with further acquisitions on the cards as the International Finance Corporation (IFC) proposes a long-term debt financing package of up to $80m for three secondhand bulk carriers. The proposed IFC investment w",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Greek bulker owner Icon Energy dips into tankers",
+      "link": "https://splash247.com/greek-bulker-owner-icon-energy-dips-into-tankers/",
+      "pubDate": "Mon, 14 Dec 2026 09:20:00 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Nasdaq-listed Greek dry bulk owner Icon Energy is extending its reach into another shipping sector, taking a minority stake in an MR product tanker following two investments in container shipping earlier this year. The Ismini Panagiotidi-led company has agreed to acquire a 1.7% s",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2025/03/Icon-Energy.jpg",
+      "en": {
+        "headline": "Greek bulker owner Icon Energy dips into tankers",
+        "summary": "Nasdaq-listed Greek dry bulk owner Icon Energy is extending its reach into another shipping sector, taking a minority stake in an MR product tanker following two investments in container shipping earlier this year. The Ismini Panagiotidi-led company has agreed to acquire a 1.7% s",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Aker Solutions seals long-term offshore deal in Brunei",
+      "link": "https://splash247.com/aker-solutions-seals-long-term-offshore-deal-in-brunei/",
+      "pubDate": "Mon, 14 Dec 2026 09:19:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Norwegian offshore engineering and services firm Aker Solutions has signed a five-year contract worth up to NOK4bn ($401.25m) with Brunei Shell Petroleum (BSP) for maintenance, turnaround and construction services. The deal was signed through PTAS Aker Solutions, a Brunei-based j",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/07/Aker-Solutions-worker.jpg",
+      "en": {
+        "headline": "Aker Solutions seals long-term offshore deal in Brunei",
+        "summary": "Norwegian offshore engineering and services firm Aker Solutions has signed a five-year contract worth up to NOK4bn ($401.25m) with Brunei Shell Petroleum (BSP) for maintenance, turnaround and construction services. The deal was signed through PTAS Aker Solutions, a Brunei-based j",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Sif staves off funding crisis with $75m deal",
+      "link": "https://splash247.com/sif-staves-off-funding-crisis-with-75m-deal/",
+      "pubDate": "Mon, 14 Dec 2026 09:15:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Financially troubled Dutch offshore wind foundation manufacturer Sif has secured a €70m ($75.7m) financing package to keep the company funded through at least mid-2027. The package comprises €35m ($37.9m) in customer contributions, €20m ($21.6m) in deferred repayments under an ex",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2024/09/Sif-1.jpg",
+      "en": {
+        "headline": "Sif staves off funding crisis with $75m deal",
+        "summary": "Financially troubled Dutch offshore wind foundation manufacturer Sif has secured a €70m ($75.7m) financing package to keep the company funded through at least mid-2027. The package comprises €35m ($37.9m) in customer contributions, €20m ($21.6m) in deferred repayments under an ex",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "50-year-old freighter at centre of Falklands diplomatic storm",
+      "link": "https://splash247.com/50-year-old-freighter-at-centre-of-falklands-diplomatic-storm/",
+      "pubDate": "Mon, 14 Dec 2026 08:39:55 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "A 50-year-old Chilean general cargo ship has become the focal point of an escalating diplomatic dispute between Argentina and Chile over freedom of navigation in the South Atlantic. Argentina has ordered its ambassador to Chile, Jorge Faurie, to return to Buenos Aires amid a row ",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 1,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/09/falklandsfinal.jpg",
+      "en": {
+        "headline": "50-year-old freighter at centre of Falklands diplomatic storm",
+        "summary": "A 50-year-old Chilean general cargo ship has become the focal point of an escalating diplomatic dispute between Argentina and Chile over freedom of navigation in the South Atlantic. Argentina has ordered its ambassador to Chile, Jorge Faurie, to return to Buenos Aires amid a row ",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Indian ship recycling wins landmark EU backing",
+      "link": "https://splash247.com/indian-ship-recycling-wins-landmark-eu-backing/",
+      "pubDate": "Mon, 14 Dec 2026 08:06:06 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "India is poised to break into the European ship recycling market after EU member states backed the inclusion of two Alang dismantling facilities on the bloc’s approved list, overcoming opposition from the European Parliament. The European Commission confirmed that member states h",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 2,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Shree-Ram-Vessel-Scrap.jpg",
+      "en": {
+        "headline": "Indian ship recycling wins landmark EU backing",
+        "summary": "India is poised to break into the European ship recycling market after EU member states backed the inclusion of two Alang dismantling facilities on the bloc’s approved list, overcoming opposition from the European Parliament. The European Commission confirmed that member states h",
+        "source": "Splash247"
+      }
+    },
+    {
       "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
       "link": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel/",
       "pubDate": "Sun, 13 Dec 2026 18:30:24 +0000",
@@ -283,7 +453,7 @@
       "summary": "By&#160;Ruth Liao Dec 13, 2026 (Bloomberg) &#8211;America’s fast-growing space industry has a new fuel — and will need an entirely new supply chain to make it work. Rockets from SpaceX and...",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 3,
+      "hoursAgo": 15,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-03T103642Z_1708223819_RC2VACADJLDM_RTRMADP_3_SPACE-AMAZON-LEO-800x508.jpg",
       "en": {
         "headline": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
@@ -300,7 +470,7 @@
       "summary": "Dec 13 (Reuters) &#8211; Russia&#8217;s Defence Ministry said on Sunday that its forces had struck three cargo ships around the Black Sea port of Odesa, as well as Ukrainian energy and industrial facilities, in...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 6,
+      "hoursAgo": 17,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2022/07/2022-07-23T173459Z_2067583715_RC2MHV9WTCER_RTRMADP_3_UKRAINE-CRISIS-ODESA.jpg",
       "en": {
         "headline": "Russia Says It Struck Three Cargo Ships Near Ukraine&#8217;s Odesa",
@@ -309,7 +479,7 @@
       }
     },
     {
-      "title": "Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz",
+      "title": "Update: Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz, US Denies Any Ships Hit",
       "link": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
       "pubDate": "Sun, 13 Dec 2026 16:07:20 +0000",
       "source": "gCaptain",
@@ -317,10 +487,10 @@
       "summary": "DUBAI, Dec 13 (Reuters) &#8211; Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran&#8217;s Revolutionary Guards navy said in two separate statements,...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 6,
+      "hoursAgo": 18,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070638Z_338547315_RC2HZOA5BTXG_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x453.jpg",
       "en": {
-        "headline": "Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz",
+        "headline": "Update: Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz, US Denies Any Ships Hit",
         "summary": "DUBAI, Dec 13 (Reuters) &#8211; Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran&#8217;s Revolutionary Guards navy said in two separate statements,...",
         "source": "gCaptain"
       }
@@ -334,7 +504,7 @@
       "summary": "By&#160;Brendan Murray and Laura Curtis Dec 13, 2026 (Bloomberg) &#8211;Global merchandise trade, which started 2026 with a weak outlook, is ending the year smashing records and straining freight networks that...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 6,
+      "hoursAgo": 18,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T114309Z_174231651_RC2LROAMKC85_RTRMADP_3_EGYPT-SUEZ-CANAL-800x580.jpg",
       "en": {
         "headline": "Global Trade Chases AI Demand With Suez Transits Nearing Normal",
@@ -351,7 +521,7 @@
       "summary": "BUCHAREST, Dec 10 (Reuters) &#8211; Romania&#8217;s Black Sea port of Constanta has bought four US Triton surveillance drones, with eight more to follow, to protect one of the European Union&#8217;s largest grain-exporting facilities, its...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 20,
+      "hoursAgo": 32,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-11T165725Z_1610711892_RC2FIJAETBC9_RTRMADP_3_ROMANIA-BLACKSEA-PORT-800x600.jpg",
       "en": {
         "headline": "Romania&#8217;s Portort Buys Four US Drones To Guard Black Sea Port",
@@ -368,182 +538,12 @@
       "summary": "By&#160;Ari Natter and Kailey Leinz Dec 12, 2026, 2:06 PM (Bloomberg) &#8211;US officials asked shipowners and commodity traders to send more tankers through the Strait of Hormuz during a meeting...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 20,
+      "hoursAgo": 32,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-11-16T140948Z_1536255248_RC21POA5F7U0_RTRMADP_3_IRAN-CRISIS-HORMUZ-800x533.jpg",
       "en": {
         "headline": "US Wants More Oil Tankers Through Strait Of Hormuz",
         "summary": "By&#160;Ari Natter and Kailey Leinz Dec 12, 2026, 2:06 PM (Bloomberg) &#8211;US officials asked shipowners and commodity traders to send more tankers through the Strait of Hormuz during a meeting...",
         "source": "gCaptain"
-      }
-    },
-    {
-      "title": "At 50, Polar Star Heads South for Record Antarctic Mission as U.S. Awaits New Icebreakers",
-      "link": "https://gcaptain.com/at-50-polar-star-heads-south-for-record-antarctic-mission-as-u-s-awaits-new-icebreakers/",
-      "pubDate": "Fri, 11 Dec 2026 22:30:20 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The U.S. Coast Guard’s only operational heavy polar icebreaker is heading back to Antarctica for a record-setting deployment, underscoring the service’s continued reliance on a 50-year-old ship as repairs sideline&#160;Healy&#160;and...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 47,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/261201-G-GK178-1098.jpg",
-      "en": {
-        "headline": "At 50, Polar Star Heads South for Record Antarctic Mission as U.S. Awaits New Icebreakers",
-        "summary": "The U.S. Coast Guard’s only operational heavy polar icebreaker is heading back to Antarctica for a record-setting deployment, underscoring the service’s continued reliance on a 50-year-old ship as repairs sideline&#160;Healy&#160;and...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
-      "link": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/",
-      "pubDate": "Fri, 11 Dec 2026 19:21:07 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Oil tankers resumed loading crude at Egypt’s Sidi Kerir oil terminal on the Mediterranean, a key port for shipments of Saudi crude to Europe and the Americas that’s been idle since the end of November.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 51,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/05/2026-04-28T150824Z_556342289_RC2BMKAGRYTA_RTRMADP_3_UKRAINE-CRISIS-BRITAIN-TANKERS-800x533.jpg",
-      "en": {
-        "headline": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
-        "summary": "Oil tankers resumed loading crude at Egypt’s Sidi Kerir oil terminal on the Mediterranean, a key port for shipments of Saudi crude to Europe and the Americas that’s been idle since the end of November.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Norway Maps Huge Seabed Copper Resources, But Mining Questions Remain",
-      "link": "https://gcaptain.com/norway-maps-huge-seabed-copper-resources-but-mining-questions-remain/",
-      "pubDate": "Fri, 11 Dec 2026 17:11:38 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Norway’s continental shelf could hold an estimated 141.5 million metric tons of copper in seabed sulfide deposits, according to a new government assessment that strengthens the geological case for deep-sea...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 53,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/01/Polymetallic-nodules-on-seafloor.jpg",
-      "en": {
-        "headline": "Norway Maps Huge Seabed Copper Resources, But Mining Questions Remain",
-        "summary": "Norway’s continental shelf could hold an estimated 141.5 million metric tons of copper in seabed sulfide deposits, according to a new government assessment that strengthens the geological case for deep-sea...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "World Oil Market to See Smaller Surplus in 2027",
-      "link": "https://gcaptain.com/world-oil-market-to-see-smaller-surplus-in-2027/",
-      "pubDate": "Fri, 11 Dec 2026 17:05:21 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The world oil market is likely to see a smaller surplus in 2027 than previously thought, the International Energy Agency said on Friday, cutting its forecast by more than a third as the Iran war and Ukraine conflict hamper the supply outlook while demand expands.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 53,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/10/2026-10-09T052058Z_770736808_RC217KA5FP4Y_RTRMADP_3_IRAN-CRISIS-USA-ASIA-OIL-800x533.jpg",
-      "en": {
-        "headline": "World Oil Market to See Smaller Surplus in 2027",
-        "summary": "The world oil market is likely to see a smaller surplus in 2027 than previously thought, the International Energy Agency said on Friday, cutting its forecast by more than a third as the Iran war and Ukraine conflict hamper the supply outlook while demand expands.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails",
-      "link": "https://gcaptain.com/mol-takes-delivery-of-first-bulker-combining-hard-sail-and-rotor-sails/",
-      "pubDate": "Fri, 11 Dec 2026 16:15:52 +0000",
-      "source": "gCaptain",
-      "category": "Dry Bulk",
-      "summary": "Mitsui O.S.K. Lines has taken delivery of&#160;Harmony Winds, the world’s first bulk carrier equipped with both a Wind Challenger hard sail and rotor sails, combining two wind propulsion technologies expected...",
-      "tag": "Dry Bulk",
-      "tagClass": "tag-trade",
-      "hoursAgo": 54,
-      "imageUrl": "https://images.unsplash.com/photo-1494412574643-7cec40c5a2bf?auto=format&fit=crop&w=800&q=80",
-      "en": {
-        "headline": "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails",
-        "summary": "Mitsui O.S.K. Lines has taken delivery of&#160;Harmony Winds, the world’s first bulk carrier equipped with both a Wind Challenger hard sail and rotor sails, combining two wind propulsion technologies expected...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "LA–Long Beach Port Watchmen Ratify Four-Year Labor Deal",
-      "link": "https://gcaptain.com/la-long-beach-port-watchmen-ratify-four-year-labor-deal/",
-      "pubDate": "Fri, 11 Dec 2026 16:00:18 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Members of ILWU Local 26 have ratified a new four-year labor agreement covering approximately 250 watchmen at the Ports of Los Angeles and Long Beach, concluding negotiations that raised the...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 54,
-      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80",
-      "en": {
-        "headline": "LA–Long Beach Port Watchmen Ratify Four-Year Labor Deal",
-        "summary": "Members of ILWU Local 26 have ratified a new four-year labor agreement covering approximately 250 watchmen at the Ports of Los Angeles and Long Beach, concluding negotiations that raised the...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Taiwan’s CMT doubles down on newcastlemaxes",
-      "link": "https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/",
-      "pubDate": "Fri, 11 Dec 2026 10:03:51 +0000",
-      "source": "Splash247",
-      "category": "Dry Bulk",
-      "summary": "Taiwanese dry bulk owner Chinese Maritime Transport (CMT) has returned to CSSC Qingdao Beihai Shipbuilding with an order for four newcastlemaxes worth up to $326m. The Taipei-listed company disclosed in four separate regulatory filings that its board had approved the construction",
-      "tag": "Dry Bulk",
-      "tagClass": "tag-trade",
-      "hoursAgo": 60,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2024/08/China-Vista-CMT.jpg",
-      "en": {
-        "headline": "Taiwan’s CMT doubles down on newcastlemaxes",
-        "summary": "Taiwanese dry bulk owner Chinese Maritime Transport (CMT) has returned to CSSC Qingdao Beihai Shipbuilding with an order for four newcastlemaxes worth up to $326m. The Taipei-listed company disclosed in four separate regulatory filings that its board had approved the construction",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Splash Ports latest: Europe prepares for military mobilisation",
-      "link": "https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation/",
-      "pubDate": "Fri, 11 Dec 2026 09:16:32 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Europe’s ports are being drawn deeper into the continent’s military planning, Vietnam is advancing one of the world’s most ambitious container terminal developments, and Spain’s dockworking community has been rocked by a major corruption investigation – three of the leading stori",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 61,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/10/Marine-drone-self-detonates-in-Romanian-Black-Sea-port-1.png-copy.jpg",
-      "en": {
-        "headline": "Splash Ports latest: Europe prepares for military mobilisation",
-        "summary": "Europe’s ports are being drawn deeper into the continent’s military planning, Vietnam is advancing one of the world’s most ambitious container terminal developments, and Spain’s dockworking community has been rocked by a major corruption investigation – three of the leading stori",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Viridien strikes seismic data deal with Ghana",
-      "link": "https://splash247.com/viridien-strikes-seismic-data-deal-with-ghana/",
-      "pubDate": "Fri, 11 Dec 2026 09:00:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "French geoscience specialist Viridien has signed a multi-client collaboration agreement with Ghana&#8217;s Petroleum Commission to expand subsurface data coverage and support exploration across the country&#8217;s four sedimentary basins. The agreement establishes a framework for",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 61,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/08/Viridien.jpg",
-      "en": {
-        "headline": "Viridien strikes seismic data deal with Ghana",
-        "summary": "French geoscience specialist Viridien has signed a multi-client collaboration agreement with Ghana&#8217;s Petroleum Commission to expand subsurface data coverage and support exploration across the country&#8217;s four sedimentary basins. The agreement establishes a framework for",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Japanese consortium strikes deal to buy BW Epic Kosan",
-      "link": "https://splash247.com/japanese-consortium-strikes-deal-to-buy-bw-epic-kosan/",
-      "pubDate": "Fri, 11 Dec 2026 08:03:13 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Japanese trading house Itochu is leading a four-company consortium taking over Singapore-based gas carrier giant BW Epic Kosan from shareholders including Andreas Sohmen-Pao’s BW Group and Denmark’s J. Lauritzen. Itochu has teamed up with Iino Lines, Tokyo Century and Shoei Kisen",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 62,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/BW-Epic-Kosan.jpg",
-      "en": {
-        "headline": "Japanese consortium strikes deal to buy BW Epic Kosan",
-        "summary": "Japanese trading house Itochu is leading a four-company consortium taking over Singapore-based gas carrier giant BW Epic Kosan from shareholders including Andreas Sohmen-Pao’s BW Group and Denmark’s J. Lauritzen. Itochu has teamed up with Iino Lines, Tokyo Century and Shoei Kisen",
-        "source": "Splash247"
       }
     }
   ]
