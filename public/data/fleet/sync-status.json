@@ -1,43 +1,48 @@
 {
   "v": 1,
-  "pipeline": "maritime-ingestion",
-  "completedAt": "2026-12-13T16:48:16.583Z",
+  "startedAt": "2026-12-14T16:32:46.913Z",
+  "completedAt": "2026-12-14T16:32:50.083Z",
   "offline": false,
-  "steps": [
-    {
-      "name": "ingest",
+  "steps": {
+    "ingest": {
       "ok": true,
       "exitCode": 0,
-      "durationMs": 1851,
-      "label": "fleet:ingest"
+      "durationMs": 2863,
+      "error": null
     },
-    {
-      "name": "generateEnrichment",
+    "generateEnrichment": {
       "ok": true,
-      "count": 831
+      "count": 831,
+      "reason": null,
+      "durationMs": 0
     },
-    {
-      "name": "enrich",
+    "enrich": {
       "ok": true,
       "exitCode": 0,
-      "durationMs": 4174,
-      "label": "fleet:enrich"
+      "durationMs": 222,
+      "error": null
     },
-    {
-      "name": "normalizeChunks",
+    "ais": {
       "ok": true,
-      "normalized": 49634
+      "durationMs": 0,
+      "targets": 200,
+      "fetched": 0,
+      "skippedNoMmsi": 0,
+      "apiKeySet": false,
+      "warnings": [
+        "AISSTREAM_API_KEY not set — preserving existing snapshots"
+      ]
     }
-  ],
-  "warnings": [],
-  "validation": {
-    "ok": true,
-    "warnings": [],
-    "errors": [],
-    "vesselCount": 49634,
+  },
+  "checksums": {
+    "fleetIndexSha256": "40d43c73c7708f64384c6d00673b0f9eaa0dc529dcc7720961a1eed45941d346",
     "chunkCount": 66,
-    "indexSha256": "42c3d11292f0bbc9b338c41ddb99b2f0f71702d3e85bfa83008ca30a12d50869",
-    "generated": "2026-12-13T16:48:11.132Z",
-    "enrichedAt": "2026-12-13T16:48:12.374Z"
-  }
+    "vesselCount": 49634,
+    "fleetGenerated": "2026-12-14T16:32:49.741Z",
+    "fleetEnrichedAt": "2026-12-14T16:32:49.924Z"
+  },
+  "warnings": [
+    "AISSTREAM_API_KEY not set — preserving existing snapshots"
+  ],
+  "ok": true
 }
