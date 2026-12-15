@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:16:53.494Z",
+  "generated_at": "2026-12-15T02:23:03.789Z",
   "chapters": [
     "00",
     "10",
@@ -412765,32 +412765,6 @@
       }
     },
     {
-      "c": "616448",
-      "n": "St.Steel 12 Point Double End Ring Spanner, 26 x 32 mm",
-      "u": "PCS",
-      "g": "61",
-      "p": "61-235-01.jpg",
-      "category": "Hand Tools",
-      "specs": {
-        "Catalog Section": "Hand Tools",
-        "Description": "St.Steel 12 Point Double End Ring Spanner, 26 x 32 mm",
-        "Reference": "12 , , St.Steel 12 Point Double End Ring Spanner, 26 x 32 mm"
-      }
-    },
-    {
-      "c": "616449",
-      "n": "St.Steel 12 Point Double End Ring Spanner, 27 x 30 mm",
-      "u": "PCS",
-      "g": "61",
-      "p": "61-235-01.jpg",
-      "category": "Hand Tools",
-      "specs": {
-        "Catalog Section": "Hand Tools",
-        "Description": "St.Steel 12 Point Double End Ring Spanner, 27 x 30 mm",
-        "Reference": "12 , , St.Steel 12 Point Double End Ring Spanner, 27 x 30 mm"
-      }
-    },
-    {
       "c": "616450",
       "n": "St.Steel 12 Point Double End Ring Spanner, 30 x 32 mm",
       "u": "PCS",
@@ -419854,6 +419828,32 @@
         "Catalog Section": "Hand Tools",
         "Description": "Skr Grease Hose, H.P. 1/4 x 2 Mtr with Fitting PF1/4",
         "Reference": "Skr Grease Hose, H.P. 1/4 x 2 Mtr with Fitting PF1/4"
+      }
+    },
+    {
+      "c": "617553",
+      "n": "Skr Grease Hose, H.P. 1/4 x 2.5 Mtr with Fitting PF1/4",
+      "u": "LGH",
+      "g": "61",
+      "p": "62-430-01.jpg",
+      "category": "Hand Tools",
+      "specs": {
+        "Catalog Section": "Hand Tools",
+        "Description": "Skr Grease Hose, H.P. 1/4 x 2.5 Mtr with Fitting PF1/4",
+        "Reference": "Skr Grease Hose, H.P. 1/4 x 2.5 Mtr with Fitting PF1/4"
+      }
+    },
+    {
+      "c": "617554",
+      "n": "Skr Grease Hose, H.P. 1/4 x 3 Mtr with Fitting PF1/4",
+      "u": "LGH",
+      "g": "61",
+      "p": "62-430-01.jpg",
+      "category": "Hand Tools",
+      "specs": {
+        "Catalog Section": "Hand Tools",
+        "Description": "Skr Grease Hose, H.P. 1/4 x 3 Mtr with Fitting PF1/4",
+        "Reference": "Skr Grease Hose, H.P. 1/4 x 3 Mtr with Fitting PF1/4"
       }
     },
     {
