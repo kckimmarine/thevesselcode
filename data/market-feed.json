@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T10:23:07.677Z",
-    "updatedAt": "2026-12-14T10:23:07.669Z",
-    "benchmarkAsOf": "2026-12-12",
+    "generatedAt": "2026-12-15T03:04:44.321Z",
+    "updatedAt": "2026-12-15T03:04:44.311Z",
+    "benchmarkAsOf": "2026-12-14",
     "fetchStatus": "partial",
     "rssErrors": [
       "Maritime Executive: HTTP 404"
@@ -18,8 +18,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 14",
-    "updatedLabelKo": "12월 14일"
+    "updatedLabelEn": "Dec 15",
+    "updatedLabelKo": "12월 15일"
   },
   "bunker": {
     "hubs": [
@@ -77,13 +77,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 760,
-        "deltaPct": -6.17,
-        "asOf": "2026-12-11T22:41:17.865Z",
+        "priceUsdMt": 770,
+        "deltaPct": 1.32,
+        "asOf": "2026-12-14T22:41:15.090Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 810,
-        "comparisonAsOf": "2026-12-10T22:41:19.989Z"
+        "previousPriceUsdMt": 760,
+        "comparisonAsOf": "2026-12-11T22:41:17.865Z"
       },
       {
         "port": "Busan",
@@ -91,13 +91,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 590,
-        "deltaPct": -3.28,
-        "asOf": "2026-12-11T22:41:17.830Z",
+        "priceUsdMt": 580,
+        "deltaPct": -1.69,
+        "asOf": "2026-12-14T22:41:14.967Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 610,
-        "comparisonAsOf": "2026-12-10T22:41:19.975Z"
+        "previousPriceUsdMt": 590,
+        "comparisonAsOf": "2026-12-11T22:41:17.830Z"
       },
       {
         "port": "Singapore",
@@ -244,25 +244,25 @@
   },
   "indices": {
     "bdi": {
-      "value": 3247,
-      "deltaPct": 0,
+      "value": 3239,
+      "deltaPct": -0.25,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-12T06:49:12.654Z"
+      "asOf": "2026-12-14T14:49:16.033Z"
     },
     "capesizeTc": {
-      "value": 5072,
-      "deltaPct": 0,
+      "value": 5082,
+      "deltaPct": 0.2,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-12T06:49:12.730Z"
+      "asOf": "2026-12-14T14:49:16.228Z"
     },
     "panamaxTc": {
-      "value": 2473,
-      "deltaPct": 0,
+      "value": 2430,
+      "deltaPct": -1.74,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-12T06:49:12.820Z"
+      "asOf": "2026-12-14T14:49:16.326Z"
     },
     "bdti": {
       "value": 1185,
@@ -275,6 +275,261 @@
   },
   "news": [
     {
+      "title": "Britoil swoops for Seacor Marine in $502m takeover",
+      "link": "https://splash247.com/britoil-swoops-for-seacor-marine-in-502m-takeover/",
+      "pubDate": "Mon, 14 Dec 2026 21:35:01 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Singapore’s Britoil Offshore Services is set to take over US offshore vessel owner Seacor Marine in a $501.9m deal, creating an offshore support vessel player with a fleet of more than 100 ships. The Hartnoll family-backed company has struck a definitive agreement to acquire all ",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2024/12/Seacor-Nile-Seacor-Marine.jpg",
+      "en": {
+        "headline": "Britoil swoops for Seacor Marine in $502m takeover",
+        "summary": "Singapore’s Britoil Offshore Services is set to take over US offshore vessel owner Seacor Marine in a $501.9m deal, creating an offshore support vessel player with a fleet of more than 100 ships. The Hartnoll family-backed company has struck a definitive agreement to acquire all ",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
+      "link": "https://gcaptain.com/britoil-to-take-seacor-marine-private-in-502-million-deal/",
+      "pubDate": "Mon, 14 Dec 2026 21:31:22 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Britoil Offshore Services has agreed to acquire SEACOR Marine in an all-cash transaction valued at approximately $501.9 million, including debt, expanding the Singapore-based offshore vessel operator’s fleet and reach into...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 5,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/07/shutterstock_1104917414.jpg",
+      "en": {
+        "headline": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
+        "summary": "Britoil Offshore Services has agreed to acquire SEACOR Marine in an all-cash transaction valued at approximately $501.9 million, including debt, expanding the Singapore-based offshore vessel operator’s fleet and reach into...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
+      "link": "https://gcaptain.com/stena-immaculate-crew-receives-imo-bravery-honor-for-response-to-tanker-inferno/",
+      "pubDate": "Mon, 14 Dec 2026 21:27:25 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Captain Thomas Michael Leaf and the crew of the tanker Stena Immaculate received an IMO Certificate of Commendation in London on Monday for their response to the collision and fire that forced...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 5,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/03/2025-03-11T134919Z_2118644911_RC20BDA2DJYZ_RTRMADP_3_BRITAIN-CRASH-TANKER-800x533.jpg",
+      "en": {
+        "headline": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
+        "summary": "Captain Thomas Michael Leaf and the crew of the tanker Stena Immaculate received an IMO Certificate of Commendation in London on Monday for their response to the collision and fire that forced...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Shipping pays for carbon. Where does the money go?",
+      "link": "https://splash247.com/shipping-pays-for-carbon-where-does-the-money-go/",
+      "pubDate": "Mon, 14 Dec 2026 20:32:00 +0000",
+      "source": "Splash247",
+      "category": "Carbon",
+      "summary": "Sunil Kapoor writes for Splash today. On September 30, while sitting in the office discussing the surrender of our European Union Allowances (EUAs) from our Maritime Operator Holding Account (MOHA), I asked a simple question: where does the money shipping pays for carbon emission",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2021/06/PIL-boxship-emissions-.jpg",
+      "en": {
+        "headline": "Shipping pays for carbon. Where does the money go?",
+        "summary": "Sunil Kapoor writes for Splash today. On September 30, while sitting in the office discussing the surrender of our European Union Allowances (EUAs) from our Maritime Operator Holding Account (MOHA), I asked a simple question: where does the money shipping pays for carbon emission",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Eight States Challenge Trump’s $1.1 Billion Deal to Cancel New York Offshore Wind Project",
+      "link": "https://gcaptain.com/eight-states-challenge-trumps-1-1-billion-deal-to-cancel-new-york-offshore-wind-project/",
+      "pubDate": "Mon, 14 Dec 2026 20:27:04 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "New York and seven other states sued the Trump administration Monday over a $1.1 billion agreement to cancel RWE’s Community Offshore Wind lease, expanding the legal challenge to Washington’s strategy...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/11/SFW-TURBINE-INSTALLATION-3-800x450.jpeg",
+      "en": {
+        "headline": "Eight States Challenge Trump’s $1.1 Billion Deal to Cancel New York Offshore Wind Project",
+        "summary": "New York and seven other states sued the Trump administration Monday over a $1.1 billion agreement to cancel RWE’s Community Offshore Wind lease, expanding the legal challenge to Washington’s strategy...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Trump Eyes Restart of U.S. Oil Shipments to China as High Tanker Rates Pose Hurdle",
+      "link": "https://gcaptain.com/trump-eyes-restart-of-u-s-oil-shipments-to-china-as-high-tanker-rates-pose-hurdle/",
+      "pubDate": "Mon, 14 Dec 2026 19:56:30 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "President Donald Trump said he is working on a deal with China to send US oil there for refining, a move that would mark the first such shipment in nearly two years.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-14T191406Z_1418797681_RC2V7PAXIT85_RTRMADP_3_G20-SUMMIT.jpg",
+      "en": {
+        "headline": "Trump Eyes Restart of U.S. Oil Shipments to China as High Tanker Rates Pose Hurdle",
+        "summary": "President Donald Trump said he is working on a deal with China to send US oil there for refining, a move that would mark the first such shipment in nearly two years.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Hapag-Lloyd Expands Israeli Fleet Pledge in Push to Secure ZIM Takeover",
+      "link": "https://gcaptain.com/hapag-lloyd-expands-israeli-fleet-pledge-in-push-to-secure-zim-takeover/",
+      "pubDate": "Mon, 14 Dec 2026 18:21:46 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Hapag-Lloyd and Israeli investment fund FIMI submitted a revised proposal to Israel’s government Monday, offering a larger independent Israeli carrier and stronger security safeguards as they seek approval for Hapag-Lloyd’s...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/02/Hapag-Lloyd-ZIM-acquisition.jpg",
+      "en": {
+        "headline": "Hapag-Lloyd Expands Israeli Fleet Pledge in Push to Secure ZIM Takeover",
+        "summary": "Hapag-Lloyd and Israeli investment fund FIMI submitted a revised proposal to Israel’s government Monday, offering a larger independent Israeli carrier and stronger security safeguards as they seek approval for Hapag-Lloyd’s...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Grimaldi’s Car Carrier Spending Hits $1.2 Billion With Latest China Order",
+      "link": "https://gcaptain.com/grimaldis-car-carrier-spending-hits-1-2-billion-with-latest-china-order/",
+      "pubDate": "Mon, 14 Dec 2026 18:08:20 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Grimaldi Group has ordered five more car carriers from China in a deal worth approximately $600 million, following another five-ship order announced a week earlier. The latest contract, announced December...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/07/Grimaldi-Shanghai-800x450.jpg",
+      "en": {
+        "headline": "Grimaldi’s Car Carrier Spending Hits $1.2 Billion With Latest China Order",
+        "summary": "Grimaldi Group has ordered five more car carriers from China in a deal worth approximately $600 million, following another five-ship order announced a week earlier. The latest contract, announced December...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub",
+      "link": "https://gcaptain.com/a-shark-in-the-panama-canal-shows-the-threat-of-salty-waters-to-the-trade-hub/",
+      "pubDate": "Mon, 14 Dec 2026 16:43:21 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "It was still dark when Jose Quintero started pulling in his catch at an artificial lake that forms part of the Panama Canal, when all of a sudden something big started yanking hard on his gill net.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 10,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/08/shutterstock_2307806301.jpg",
+      "en": {
+        "headline": "A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub",
+        "summary": "It was still dark when Jose Quintero started pulling in his catch at an artificial lake that forms part of the Panama Canal, when all of a sudden something big started yanking hard on his gill net.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "BP Strikes North Sea Sale After Six Decades in the Basin",
+      "link": "https://gcaptain.com/bp-strikes-north-sea-sale-after-six-decades-in-the-basin/",
+      "pubDate": "Mon, 14 Dec 2026 16:41:53 +0000",
+      "source": "gCaptain",
+      "category": "Carbon",
+      "summary": "BP has agreed to sell its North Sea business to Serica Energy for up to $3.6 billion, transferring major offshore production assets as the company redirects investment elsewhere. The deal...",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 10,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2015/12/1395182192418.jpg",
+      "en": {
+        "headline": "BP Strikes North Sea Sale After Six Decades in the Basin",
+        "summary": "BP has agreed to sell its North Sea business to Serica Energy for up to $3.6 billion, transferring major offshore production assets as the company redirects investment elsewhere. The deal...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "MARAD Tightens Tanker Security Rules, Barring New Chinese-Built Entries",
+      "link": "https://gcaptain.com/marad-tightens-tanker-security-rules-bars-new-entries-built-in-arms-embargoed-countries/",
+      "pubDate": "Mon, 14 Dec 2026 16:39:44 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The U.S. Maritime Administration is barring product tankers built in arms-embargoed countries from entering key U.S. defense sealift programs, arguing that American ownership, flagging and crews do not eliminate dependence...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 10,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2022/05/shutterstock_1990295600.jpg",
+      "en": {
+        "headline": "MARAD Tightens Tanker Security Rules, Barring New Chinese-Built Entries",
+        "summary": "The U.S. Maritime Administration is barring product tankers built in arms-embargoed countries from entering key U.S. defense sealift programs, arguing that American ownership, flagging and crews do not eliminate dependence...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "UN Establishes New Group to Protect Seafarers Caught in Armed Conflicts",
+      "link": "https://gcaptain.com/un-establishes-new-group-to-protect-seafarers-caught-in-armed-conflicts/",
+      "pubDate": "Mon, 14 Dec 2026 16:20:29 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The International Maritime Organization (IMO) has announced the establishment of a new United Nations coordination group to assist seafarers caught in geopolitical conflicts, as attacks on commercial shipping continue to...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 10,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/55706686787_bae24f0a49_k-800x600.jpg",
+      "en": {
+        "headline": "UN Establishes New Group to Protect Seafarers Caught in Armed Conflicts",
+        "summary": "The International Maritime Organization (IMO) has announced the establishment of a new United Nations coordination group to assist seafarers caught in geopolitical conflicts, as attacks on commercial shipping continue to...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Hapag-Lloyd sweetens $4.2bn ZIM deal with German state backing",
+      "link": "https://splash247.com/hapag-lloyd-sweetens-4-2bn-zim-deal-with-german-state-backing/",
+      "pubDate": "Mon, 14 Dec 2026 13:41:27 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Hapag-Lloyd has brought the German government into its push to secure Israeli approval for the $4.2bn takeover of ZIM, offering a bigger fleet, more capital and stronger state control over the Israeli shipping business that would emerge from the deal. The Hamburg-based liner and ",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 13,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/02/Zim-Antwerp.jpg",
+      "en": {
+        "headline": "Hapag-Lloyd sweetens $4.2bn ZIM deal with German state backing",
+        "summary": "Hapag-Lloyd has brought the German government into its push to secure Israeli approval for the $4.2bn takeover of ZIM, offering a bigger fleet, more capital and stronger state control over the Israeli shipping business that would emerge from the deal. The Hamburg-based liner and ",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "AET locks in employment for VLCC newbuilds",
+      "link": "https://splash247.com/aet-locks-in-employment-for-vlcc-newbuilds/",
+      "pubDate": "Mon, 14 Dec 2026 13:25:00 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Malaysian shipping heavyweight MISC&#8217;s tanker arm AET has secured long-term charters for two LNG dual-fuel VLCC newbuildings with an unnamed European oil and gas company. The deals, disclosed in a Bursa Malaysia filing on Monday, cover firm employment periods of eight and fi",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 13,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2021/03/AET-LNG-VLCC.jpg",
+      "en": {
+        "headline": "AET locks in employment for VLCC newbuilds",
+        "summary": "Malaysian shipping heavyweight MISC&#8217;s tanker arm AET has secured long-term charters for two LNG dual-fuel VLCC newbuildings with an unnamed European oil and gas company. The deals, disclosed in a Bursa Malaysia filing on Monday, cover firm employment periods of eight and fi",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "BOMESC bags $418m FPSO deal from SBM Offshore",
+      "link": "https://splash247.com/bomesc-bags-418m-fpso-deal-from-sbm-offshore/",
+      "pubDate": "Mon, 14 Dec 2026 13:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Chinese offshore engineering contractor BOMESC has landed its third major FPSO topsides contract from Dutch floater specialist SBM Offshore in less than three months. The Shanghai-listed company disclosed a deal worth between RMB2.2bn and RMB2.8bn ($328m and $418m), secured throu",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 14,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2016/11/bomesc.jpg",
+      "en": {
+        "headline": "BOMESC bags $418m FPSO deal from SBM Offshore",
+        "summary": "Chinese offshore engineering contractor BOMESC has landed its third major FPSO topsides contract from Dutch floater specialist SBM Offshore in less than three months. The Shanghai-listed company disclosed a deal worth between RMB2.2bn and RMB2.8bn ($328m and $418m), secured throu",
+        "source": "Splash247"
+      }
+    },
+    {
       "title": "South Korea cracks down on safety breaches at HD Hyundai yards",
       "link": "https://splash247.com/seoul-uncovers-nearly-800-safety-breaches-at-hd-hyundai-yards/",
       "pubDate": "Mon, 14 Dec 2026 09:50:00 +0000",
@@ -283,267 +538,12 @@
       "summary": "South Korean authorities are taking legal action over nearly 500 safety violations at HD Hyundai Heavy Industries after a sweeping investigation uncovered widespread failings at the shipbuilding giant’s Ulsan and Gunsan yards. The Ministry of Employment and Labor said on Monday t",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 1,
+      "hoursAgo": 17,
       "imageUrl": "https://splash247.com/wp-content/uploads/2021/07/Hyundai-Heavy.jpg",
       "en": {
         "headline": "South Korea cracks down on safety breaches at HD Hyundai yards",
         "summary": "South Korean authorities are taking legal action over nearly 500 safety violations at HD Hyundai Heavy Industries after a sweeping investigation uncovered widespread failings at the shipbuilding giant’s Ulsan and Gunsan yards. The Ministry of Employment and Labor said on Monday t",
         "source": "Splash247"
-      }
-    },
-    {
-      "title": "Stainless Tankers lines up double disposal",
-      "link": "https://splash247.com/stainless-tankers-lines-up-double-disposal/",
-      "pubDate": "Mon, 14 Dec 2026 09:30:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Oslo-listed Stainless Tankers has agreed terms for the sale of two chemical tankers for a combined $31.7m, stepping up the Tufton-backed owner’s exit from shipowning. The deals cover the 2007-built Lavraki and City Island, with the agreed price around 1.6% above their combined va",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/11/City-Island-Stainless-Tankers.jpg",
-      "en": {
-        "headline": "Stainless Tankers lines up double disposal",
-        "summary": "Oslo-listed Stainless Tankers has agreed terms for the sale of two chemical tankers for a combined $31.7m, stepping up the Tufton-backed owner’s exit from shipowning. The deals cover the 2007-built Lavraki and City Island, with the agreed price around 1.6% above their combined va",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Grimaldi’s car carrier spending spree hits $1.2bn",
-      "link": "https://splash247.com/grimaldis-car-carrier-spending-spree-hits-1-2bn/",
-      "pubDate": "Mon, 14 Dec 2026 09:26:44 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Italy’s Grimaldi Group has committed another $600m to car carrier newbuildings in China, taking its investment in the sector to more than $1.2bn in little over a week. The Naples-based shipowner has firmed up contracts for five 9,800 ceu pure car and truck carriers at China Merch",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Grimaldi-car-carrier.jpg",
-      "en": {
-        "headline": "Grimaldi’s car carrier spending spree hits $1.2bn",
-        "summary": "Italy’s Grimaldi Group has committed another $600m to car carrier newbuildings in China, taking its investment in the sector to more than $1.2bn in little over a week. The Naples-based shipowner has firmed up contracts for five 9,800 ceu pure car and truck carriers at China Merch",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "TGS lands European offshore wind survey deal",
-      "link": "https://splash247.com/tgs-lands-european-offshore-wind-survey-deal/",
-      "pubDate": "Mon, 14 Dec 2026 09:25:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Oslo-listed seismic data specialist TGS has secured an offshore wind site characterisation contract in Europe for its seismic vessel Ramform Vanguard. The vessel is scheduled to begin operations in the second quarter of 2027, with the campaign expected to last approximately 50 da",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2021/05/ramform-vanguard.jpg",
-      "en": {
-        "headline": "TGS lands European offshore wind survey deal",
-        "summary": "Oslo-listed seismic data specialist TGS has secured an offshore wind site characterisation contract in Europe for its seismic vessel Ramform Vanguard. The vessel is scheduled to begin operations in the second quarter of 2027, with the campaign expected to last approximately 50 da",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Bangladesh’s Meghna lines up another trio of bulk carriers",
-      "link": "https://splash247.com/bangladeshs-meghna-lines-up-another-trio-of-bulk-carriers/",
-      "pubDate": "Mon, 14 Dec 2026 09:24:49 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Meghna Group is closing in on $200m in secondhand purchases this year, with further acquisitions on the cards as the International Finance Corporation (IFC) proposes a long-term debt financing package of up to $80m for three secondhand bulk carriers. The proposed IFC investment w",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2017/01/ultramax-bulk-e1592794814366.jpg",
-      "en": {
-        "headline": "Bangladesh’s Meghna lines up another trio of bulk carriers",
-        "summary": "Meghna Group is closing in on $200m in secondhand purchases this year, with further acquisitions on the cards as the International Finance Corporation (IFC) proposes a long-term debt financing package of up to $80m for three secondhand bulk carriers. The proposed IFC investment w",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Greek bulker owner Icon Energy dips into tankers",
-      "link": "https://splash247.com/greek-bulker-owner-icon-energy-dips-into-tankers/",
-      "pubDate": "Mon, 14 Dec 2026 09:20:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Nasdaq-listed Greek dry bulk owner Icon Energy is extending its reach into another shipping sector, taking a minority stake in an MR product tanker following two investments in container shipping earlier this year. The Ismini Panagiotidi-led company has agreed to acquire a 1.7% s",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2025/03/Icon-Energy.jpg",
-      "en": {
-        "headline": "Greek bulker owner Icon Energy dips into tankers",
-        "summary": "Nasdaq-listed Greek dry bulk owner Icon Energy is extending its reach into another shipping sector, taking a minority stake in an MR product tanker following two investments in container shipping earlier this year. The Ismini Panagiotidi-led company has agreed to acquire a 1.7% s",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Aker Solutions seals long-term offshore deal in Brunei",
-      "link": "https://splash247.com/aker-solutions-seals-long-term-offshore-deal-in-brunei/",
-      "pubDate": "Mon, 14 Dec 2026 09:19:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Norwegian offshore engineering and services firm Aker Solutions has signed a five-year contract worth up to NOK4bn ($401.25m) with Brunei Shell Petroleum (BSP) for maintenance, turnaround and construction services. The deal was signed through PTAS Aker Solutions, a Brunei-based j",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/07/Aker-Solutions-worker.jpg",
-      "en": {
-        "headline": "Aker Solutions seals long-term offshore deal in Brunei",
-        "summary": "Norwegian offshore engineering and services firm Aker Solutions has signed a five-year contract worth up to NOK4bn ($401.25m) with Brunei Shell Petroleum (BSP) for maintenance, turnaround and construction services. The deal was signed through PTAS Aker Solutions, a Brunei-based j",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Sif staves off funding crisis with $75m deal",
-      "link": "https://splash247.com/sif-staves-off-funding-crisis-with-75m-deal/",
-      "pubDate": "Mon, 14 Dec 2026 09:15:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Financially troubled Dutch offshore wind foundation manufacturer Sif has secured a €70m ($75.7m) financing package to keep the company funded through at least mid-2027. The package comprises €35m ($37.9m) in customer contributions, €20m ($21.6m) in deferred repayments under an ex",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2024/09/Sif-1.jpg",
-      "en": {
-        "headline": "Sif staves off funding crisis with $75m deal",
-        "summary": "Financially troubled Dutch offshore wind foundation manufacturer Sif has secured a €70m ($75.7m) financing package to keep the company funded through at least mid-2027. The package comprises €35m ($37.9m) in customer contributions, €20m ($21.6m) in deferred repayments under an ex",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "50-year-old freighter at centre of Falklands diplomatic storm",
-      "link": "https://splash247.com/50-year-old-freighter-at-centre-of-falklands-diplomatic-storm/",
-      "pubDate": "Mon, 14 Dec 2026 08:39:55 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "A 50-year-old Chilean general cargo ship has become the focal point of an escalating diplomatic dispute between Argentina and Chile over freedom of navigation in the South Atlantic. Argentina has ordered its ambassador to Chile, Jorge Faurie, to return to Buenos Aires amid a row ",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/09/falklandsfinal.jpg",
-      "en": {
-        "headline": "50-year-old freighter at centre of Falklands diplomatic storm",
-        "summary": "A 50-year-old Chilean general cargo ship has become the focal point of an escalating diplomatic dispute between Argentina and Chile over freedom of navigation in the South Atlantic. Argentina has ordered its ambassador to Chile, Jorge Faurie, to return to Buenos Aires amid a row ",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Indian ship recycling wins landmark EU backing",
-      "link": "https://splash247.com/indian-ship-recycling-wins-landmark-eu-backing/",
-      "pubDate": "Mon, 14 Dec 2026 08:06:06 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "India is poised to break into the European ship recycling market after EU member states backed the inclusion of two Alang dismantling facilities on the bloc’s approved list, overcoming opposition from the European Parliament. The European Commission confirmed that member states h",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 2,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Shree-Ram-Vessel-Scrap.jpg",
-      "en": {
-        "headline": "Indian ship recycling wins landmark EU backing",
-        "summary": "India is poised to break into the European ship recycling market after EU member states backed the inclusion of two Alang dismantling facilities on the bloc’s approved list, overcoming opposition from the European Parliament. The European Commission confirmed that member states h",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
-      "link": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel/",
-      "pubDate": "Sun, 13 Dec 2026 18:30:24 +0000",
-      "source": "gCaptain",
-      "category": "Carbon",
-      "summary": "By&#160;Ruth Liao Dec 13, 2026 (Bloomberg) &#8211;America’s fast-growing space industry has a new fuel — and will need an entirely new supply chain to make it work. Rockets from SpaceX and...",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 15,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-03T103642Z_1708223819_RC2VACADJLDM_RTRMADP_3_SPACE-AMAZON-LEO-800x508.jpg",
-      "en": {
-        "headline": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
-        "summary": "By&#160;Ruth Liao Dec 13, 2026 (Bloomberg) &#8211;America’s fast-growing space industry has a new fuel — and will need an entirely new supply chain to make it work. Rockets from SpaceX and...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Russia Says It Struck Three Cargo Ships Near Ukraine&#8217;s Odesa",
-      "link": "https://gcaptain.com/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa/",
-      "pubDate": "Sun, 13 Dec 2026 16:28:15 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Dec 13 (Reuters) &#8211; Russia&#8217;s Defence Ministry said on Sunday that its forces had struck three cargo ships around the Black Sea port of Odesa, as well as Ukrainian energy and industrial facilities, in...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 17,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2022/07/2022-07-23T173459Z_2067583715_RC2MHV9WTCER_RTRMADP_3_UKRAINE-CRISIS-ODESA.jpg",
-      "en": {
-        "headline": "Russia Says It Struck Three Cargo Ships Near Ukraine&#8217;s Odesa",
-        "summary": "Dec 13 (Reuters) &#8211; Russia&#8217;s Defence Ministry said on Sunday that its forces had struck three cargo ships around the Black Sea port of Odesa, as well as Ukrainian energy and industrial facilities, in...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Update: Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz, US Denies Any Ships Hit",
-      "link": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
-      "pubDate": "Sun, 13 Dec 2026 16:07:20 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "DUBAI, Dec 13 (Reuters) &#8211; Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran&#8217;s Revolutionary Guards navy said in two separate statements,...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070638Z_338547315_RC2HZOA5BTXG_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x453.jpg",
-      "en": {
-        "headline": "Update: Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz, US Denies Any Ships Hit",
-        "summary": "DUBAI, Dec 13 (Reuters) &#8211; Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran&#8217;s Revolutionary Guards navy said in two separate statements,...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Global Trade Chases AI Demand With Suez Transits Nearing Normal",
-      "link": "https://gcaptain.com/global-trade-chases-ai-demand-with-suez-transits-nearing-normal/",
-      "pubDate": "Sun, 13 Dec 2026 15:51:25 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "By&#160;Brendan Murray and Laura Curtis Dec 13, 2026 (Bloomberg) &#8211;Global merchandise trade, which started 2026 with a weak outlook, is ending the year smashing records and straining freight networks that...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T114309Z_174231651_RC2LROAMKC85_RTRMADP_3_EGYPT-SUEZ-CANAL-800x580.jpg",
-      "en": {
-        "headline": "Global Trade Chases AI Demand With Suez Transits Nearing Normal",
-        "summary": "By&#160;Brendan Murray and Laura Curtis Dec 13, 2026 (Bloomberg) &#8211;Global merchandise trade, which started 2026 with a weak outlook, is ending the year smashing records and straining freight networks that...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Romania&#8217;s Portort Buys Four US Drones To Guard Black Sea Port",
-      "link": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/",
-      "pubDate": "Sun, 13 Dec 2026 01:58:03 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "BUCHAREST, Dec 10 (Reuters) &#8211; Romania&#8217;s Black Sea port of Constanta has bought four US Triton surveillance drones, with eight more to follow, to protect one of the European Union&#8217;s largest grain-exporting facilities, its...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 32,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-11T165725Z_1610711892_RC2FIJAETBC9_RTRMADP_3_ROMANIA-BLACKSEA-PORT-800x600.jpg",
-      "en": {
-        "headline": "Romania&#8217;s Portort Buys Four US Drones To Guard Black Sea Port",
-        "summary": "BUCHAREST, Dec 10 (Reuters) &#8211; Romania&#8217;s Black Sea port of Constanta has bought four US Triton surveillance drones, with eight more to follow, to protect one of the European Union&#8217;s largest grain-exporting facilities, its...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "US Wants More Oil Tankers Through Strait Of Hormuz",
-      "link": "https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz/",
-      "pubDate": "Sun, 13 Dec 2026 01:32:28 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "By&#160;Ari Natter and Kailey Leinz Dec 12, 2026, 2:06 PM (Bloomberg) &#8211;US officials asked shipowners and commodity traders to send more tankers through the Strait of Hormuz during a meeting...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 32,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-11-16T140948Z_1536255248_RC21POA5F7U0_RTRMADP_3_IRAN-CRISIS-HORMUZ-800x533.jpg",
-      "en": {
-        "headline": "US Wants More Oil Tankers Through Strait Of Hormuz",
-        "summary": "By&#160;Ari Natter and Kailey Leinz Dec 12, 2026, 2:06 PM (Bloomberg) &#8211;US officials asked shipowners and commodity traders to send more tankers through the Strait of Hormuz during a meeting...",
-        "source": "gCaptain"
       }
     }
   ]
