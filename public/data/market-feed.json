@@ -1,11 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T02:44:59.331Z",
-    "updatedAt": "2026-12-16T02:44:59.320Z",
+    "generatedAt": "2026-12-16T10:02:40.078Z",
+    "updatedAt": "2026-12-16T10:02:40.069Z",
     "benchmarkAsOf": "2026-12-15",
     "fetchStatus": "partial",
     "rssErrors": [
-      "Maritime Executive: HTTP 404"
+      "Maritime Executive: HTTP 404",
+      "Splash247: HTTP 415"
     ],
     "marketErrors": [
       "bunker-marine: Missing or invalid API key. Include header: Authorization: Token YOUR_API_KEY",
@@ -283,7 +284,7 @@
       "summary": "The Metals Company said Tuesday that NOAA has certified its application to explore and commercially recover mineral-rich nodules from the Pacific seabed, moving the project into environmental review. The decision...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 11,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/04/2023-03-31T222551Z_349037132_RC2BNX962X0V_RTRMADP_3_MINING-DEEPSEA-800x534.jpg",
       "en": {
         "headline": "The Metals Company Says Deep-Sea Mining Bid Clears NOAA Certification",
@@ -300,131 +301,12 @@
       "summary": "The Panama Canal has sold all 558 transit slots offered through its long-term allocation programs for January 3 through April 3, 2027, an ACP official told gCaptain, as shipping companies secure access ahead of a dry season complicated by a powerful El Niño.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
+      "hoursAgo": 13,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/Neopanamax-locks.jpg",
       "en": {
         "headline": "Exclusive: Panama Canal Sells Out Long-Term Slots Through Early April as Drought Risks Mount",
         "summary": "The Panama Canal has sold all 558 transit slots offered through its long-term allocation programs for January 3 through April 3, 2027, an ACP official told gCaptain, as shipping companies secure access ahead of a dry season complicated by a powerful El Niño.",
         "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Women gain ground on pay but lose ground in the boardroom",
-      "link": "https://splash247.com/women-gain-ground-on-pay-but-lose-ground-in-the-boardroom/",
-      "pubDate": "Tue, 15 Dec 2026 19:41:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "New gender pay gap research from Spinnaker reveals encouraging signs of progress on pay equity, yet women remain significantly underrepresented in maritime leadership roles across the globe.  Daryna Rozum, a maritime gender pay specialist at Spinnaker, reports. The maritime indus",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 7,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2019/02/Boardroom-e1648726227850.jpg",
-      "en": {
-        "headline": "Women gain ground on pay but lose ground in the boardroom",
-        "summary": "New gender pay gap research from Spinnaker reveals encouraging signs of progress on pay equity, yet women remain significantly underrepresented in maritime leadership roles across the globe.  Daryna Rozum, a maritime gender pay specialist at Spinnaker, reports. The maritime indus",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
-      "link": "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle/",
-      "pubDate": "Tue, 15 Dec 2026 19:23:08 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "The Baltic Exchange has won a landmark legal battle with Swiss commodities trading giant Mercuria over its continued publication of a key VLCC freight benchmark following the outbreak of war in the Middle East. London’s High Court on Tuesday dismissed Mercuria’s claim that the Ba",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 7,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2019/08/High-Court-London.jpg",
-      "en": {
-        "headline": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
-        "summary": "The Baltic Exchange has won a landmark legal battle with Swiss commodities trading giant Mercuria over its continued publication of a key VLCC freight benchmark following the outbreak of war in the Middle East. London’s High Court on Tuesday dismissed Mercuria’s claim that the Ba",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Cosco and CNOOC venture picks GSI for $154m tanker pair",
-      "link": "https://splash247.com/cosco-and-cnooc-venture-picks-gsi-for-154m-tanker-pair/",
-      "pubDate": "Tue, 15 Dec 2026 19:15:10 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Shanghai Beihai Shipping, the tanker venture backed by Chinese state-owned heavyweights CNOOC and Cosco, has selected Guangzhou Shipyard International (GSI) to build two LNG dual-fuel tankers in a deal worth RMB1.03bn ($154m). The CSSC-controlled shipbuilder emerged as the winner",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 7,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/08/GSI.jpg",
-      "en": {
-        "headline": "Cosco and CNOOC venture picks GSI for $154m tanker pair",
-        "summary": "Shanghai Beihai Shipping, the tanker venture backed by Chinese state-owned heavyweights CNOOC and Cosco, has selected Guangzhou Shipyard International (GSI) to build two LNG dual-fuel tankers in a deal worth RMB1.03bn ($154m). The CSSC-controlled shipbuilder emerged as the winner",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Klaveness Combination Carriers lines up $53m double ship deal",
-      "link": "https://splash247.com/klaveness-combination-carriers-lines-up-53m-double-ship-deal/",
-      "pubDate": "Tue, 15 Dec 2026 19:12:17 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Norwegian shipowner Klaveness Combination Carriers (KCC) has tapped the equity market to raise up to $60m to finance the acquisition of two combination carriers backed by long-term cargo commitments. The Oslo-listed company revealed in a filing that it was in advanced negotiation",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 7,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/11/Cleanbu-Vessel-Klaveness-Combination-Carriers.jpg",
-      "en": {
-        "headline": "Klaveness Combination Carriers lines up $53m double ship deal",
-        "summary": "Norwegian shipowner Klaveness Combination Carriers (KCC) has tapped the equity market to raise up to $60m to finance the acquisition of two combination carriers backed by long-term cargo commitments. The Oslo-listed company revealed in a filing that it was in advanced negotiation",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Vafias-backed C3is locks in bumper rates for tanker duo",
-      "link": "https://splash247.com/vafias-backed-c3is-locks-in-bumper-rates-for-tanker-duo/",
-      "pubDate": "Tue, 15 Dec 2026 19:08:30 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Harry Vafias-backed C3is has secured fresh employment for two of its three tankers, locking in voyage charters at rates of up to $127,000 per day. The Nasdaq-listed Greek shipowner has fixed the 2010-built, 115,804 dwt aframax Afrapearl II at between $92,000 and $127,000 per day ",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 7,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Afrapearl-II-C3is.jpg",
-      "en": {
-        "headline": "Vafias-backed C3is locks in bumper rates for tanker duo",
-        "summary": "Harry Vafias-backed C3is has secured fresh employment for two of its three tankers, locking in voyage charters at rates of up to $127,000 per day. The Nasdaq-listed Greek shipowner has fixed the 2010-built, 115,804 dwt aframax Afrapearl II at between $92,000 and $127,000 per day ",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Belships builds up Japanese bulker orderbook",
-      "link": "https://splash247.com/belships-builds-up-japanese-bulker-orderbook/",
-      "pubDate": "Tue, 15 Dec 2026 18:51:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Norwegian bulker owner Belships has returned to Japan’s Imabari Shipbuilding for two more ultramax newbuilds, extending its fleet renewal programme into the next decade. The Ivar Hansson Myklebust-led company has added a pair of 64,000 dwt vessels for delivery in 2030 to its flee",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 7,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Belships.jpg",
-      "en": {
-        "headline": "Belships builds up Japanese bulker orderbook",
-        "summary": "Norwegian bulker owner Belships has returned to Japan’s Imabari Shipbuilding for two more ultramax newbuilds, extending its fleet renewal programme into the next decade. The Ivar Hansson Myklebust-led company has added a pair of 64,000 dwt vessels for delivery in 2030 to its flee",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Hafnia and Cargill bunker venture reshuffles leadership",
-      "link": "https://splash247.com/hafnia-and-cargill-bunker-venture-reshuffles-leadership/",
-      "pubDate": "Tue, 15 Dec 2026 18:45:00 +0000",
-      "source": "Splash247",
-      "category": "Bunker",
-      "summary": "Seascale Energy, the marine fuel procurement joint venture between commodities trading giant Cargill and product tanker heavyweight Hafnia, has reshuffled its senior management following the retirement of founding co-chief executive Olivier Josse. Gaetan Perret has taken over fro",
-      "tag": "Bunker",
-      "tagClass": "",
-      "hoursAgo": 7,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Seascale-Energy.jpg",
-      "en": {
-        "headline": "Hafnia and Cargill bunker venture reshuffles leadership",
-        "summary": "Seascale Energy, the marine fuel procurement joint venture between commodities trading giant Cargill and product tanker heavyweight Hafnia, has reshuffled its senior management following the retirement of founding co-chief executive Olivier Josse. Gaetan Perret has taken over fro",
-        "source": "Splash247"
       }
     },
     {
@@ -436,7 +318,7 @@
       "summary": "Oil trader Mercuria Energy Group lost a pivotal legal battle over the world’s main tanker rate in the wake of the Iran war, even as a London judge rebuked senior executives at the benchmark’s publisher over their handling of a rate they knew to be out of touch with market reality",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 8,
+      "hoursAgo": 15,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/04/shutterstock_2673491375.jpg",
       "en": {
         "headline": "Judge Rejects Mercuria’s Tanker Rate Challenge Despite Flaws in Baltic Benchmark",
@@ -453,7 +335,7 @@
       "summary": "European Union member states have backed adding two Indian ship recycling operators to the bloc’s approved list, moving ahead despite European Parliament objections and months of opposition from environmental groups,...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 9,
+      "hoursAgo": 16,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2016/10/K9A0004.jpg",
       "en": {
         "headline": "EU States Back Indian Shipbreaking Yards After Months of Opposition",
@@ -470,7 +352,7 @@
       "summary": "A Qatari liquefied natural gas carrier has been damaged in the Strait of Hormuz as UK maritime authorities reported attacks involving an LNG tanker, another tanker and a bulk carrier...",
       "tag": "Dry Bulk",
       "tagClass": "tag-trade",
-      "hoursAgo": 9,
+      "hoursAgo": 16,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/10/2026-10-20T060010Z_1765538580_RC2L3LAI6608_RTRMADP_3_OIL-MAJORS-RESULTS-PREVIEW-800x533.jpg",
       "en": {
         "headline": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
@@ -487,7 +369,7 @@
       "summary": "Hundreds of tankers have broadcast false positions to conceal their movements, according to a new SkyTruth investigation that also identified a sanctioned crude carrier apparently assuming the identity of a...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 10,
+      "hoursAgo": 17,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/01/2026-01-02T114831Z_1689418246_RC2P3HAKCKH8_RTRMADP_3_INDIA-RUSSIA-OIL-USA-800x533.jpg",
       "en": {
         "headline": "Satellite Tracking Exposes Hundreds of Tankers Hiding Their True Locations",
@@ -504,7 +386,7 @@
       "summary": "Four unauthorized people have boarded a bulk carrier off Yemen, forcing its master and crew to shelter in the vessel’s citadel, according to a Tuesday update from United Kingdom Maritime...",
       "tag": "Dry Bulk",
       "tagClass": "tag-trade",
-      "hoursAgo": 10,
+      "hoursAgo": 18,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/07/2026-07-23T181804Z_1693800061_RC2TJMAPQRRY_RTRMADP_3_YEMEN-SHIPPING-ADEN-800x521.jpg",
       "en": {
         "headline": "Bulk Carrier Boarded Off Yemen as Crew Shelters in Citadel",
@@ -521,7 +403,7 @@
       "summary": "Responders removed a container involved in a methyl bromide release from the&#160;Maersk Yosemite&#160;at the Port of Los Angeles Monday, moving it to a secure location for further mitigation, the U.S....",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 11,
+      "hoursAgo": 18,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/12/Eleanora-Maersk-Los-Angeles-Record.jpg",
       "en": {
         "headline": "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles",
@@ -530,20 +412,71 @@
       }
     },
     {
-      "title": "Centrofin steps up tanker expansion with LR1 sextet",
-      "link": "https://splash247.com/centrofin-steps-up-tanker-expansion-with-lr1-sextet/",
-      "pubDate": "Tue, 15 Dec 2026 10:32:29 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Dimitris Procopiou’s Centrofin Management has returned to China’s Titan Wind Energy for six more tanker newbuilds, taking its reported commitments at the merchant shipbuilding newcomer to 12 vessels worth up to $830m. Athens-based Xclusiv Shipbrokers identified Centrofin as the o",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 16,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Apanemo-LR1-tanker-Centrofin-Paul-Gerdes-Marine-Traffic.jpg",
+      "title": "Japan to Delay Replacing Aegis Destroyers as Budget Pressures Bite, Sources Say",
+      "link": "https://gcaptain.com/japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite-sources-say/",
+      "pubDate": "Tue, 15 Dec 2026 09:49:44 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Japan plans to delay replacing four aging Aegis missile defense destroyers by several years as budget pressures force Tokyo to rethink its military spending priorities, three people familiar with the discussions said.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 24,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/12/USS_Mason.jpg",
       "en": {
-        "headline": "Centrofin steps up tanker expansion with LR1 sextet",
-        "summary": "Dimitris Procopiou’s Centrofin Management has returned to China’s Titan Wind Energy for six more tanker newbuilds, taking its reported commitments at the merchant shipbuilding newcomer to 12 vessels worth up to $830m. Athens-based Xclusiv Shipbrokers identified Centrofin as the o",
-        "source": "Splash247"
+        "headline": "Japan to Delay Replacing Aegis Destroyers as Budget Pressures Bite, Sources Say",
+        "summary": "Japan plans to delay replacing four aging Aegis missile defense destroyers by several years as budget pressures force Tokyo to rethink its military spending priorities, three people familiar with the discussions said.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Qatar Appears to Resume Nearly All Operable LNG Production Units",
+      "link": "https://gcaptain.com/qatar-appears-to-resume-nearly-all-operable-lng-production-units/",
+      "pubDate": "Tue, 15 Dec 2026 09:45:43 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Qatar appears to have now restarted operations at nearly all of the undamaged production units at its liquefied natural gas export facility, according to a Bloomberg analysis of satellite data, at a time when shipments have also increased.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 24,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/03/2026-03-18T190759Z_469246041_RC2EWJAW7GUK_RTRMADP_3_IRAN-CRISIS-QATAR-ATTACK.jpg",
+      "en": {
+        "headline": "Qatar Appears to Resume Nearly All Operable LNG Production Units",
+        "summary": "Qatar appears to have now restarted operations at nearly all of the undamaged production units at its liquefied natural gas export facility, according to a Bloomberg analysis of satellite data, at a time when shipments have also increased.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
+      "link": "https://gcaptain.com/britoil-to-take-seacor-marine-private-in-502-million-deal/",
+      "pubDate": "Mon, 14 Dec 2026 21:31:22 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Britoil Offshore Services has agreed to acquire SEACOR Marine in an all-cash transaction valued at approximately $501.9 million, including debt, expanding the Singapore-based offshore vessel operator’s fleet and reach into...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 36,
+      "imageUrl": "https://images.unsplash.com/photo-1494412574643-7cec40c5a2bf?auto=format&fit=crop&w=800&q=80",
+      "en": {
+        "headline": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
+        "summary": "Britoil Offshore Services has agreed to acquire SEACOR Marine in an all-cash transaction valued at approximately $501.9 million, including debt, expanding the Singapore-based offshore vessel operator’s fleet and reach into...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
+      "link": "https://gcaptain.com/stena-immaculate-crew-receives-imo-bravery-honor-for-response-to-tanker-inferno/",
+      "pubDate": "Mon, 14 Dec 2026 21:27:25 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Captain Thomas Michael Leaf and the crew of the tanker Stena Immaculate received an IMO Certificate of Commendation in London on Monday for their response to the collision and fire that forced...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 36,
+      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80",
+      "en": {
+        "headline": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
+        "summary": "Captain Thomas Michael Leaf and the crew of the tanker Stena Immaculate received an IMO Certificate of Commendation in London on Monday for their response to the collision and fire that forced...",
+        "source": "gCaptain"
       }
     }
   ]
