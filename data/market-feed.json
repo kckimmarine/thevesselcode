@@ -1,12 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T10:02:40.078Z",
-    "updatedAt": "2026-12-16T10:02:40.069Z",
-    "benchmarkAsOf": "2026-12-15",
+    "generatedAt": "2026-12-16T17:44:19.058Z",
+    "updatedAt": "2026-12-16T17:44:19.028Z",
+    "benchmarkAsOf": "2026-12-16",
     "fetchStatus": "partial",
     "rssErrors": [
-      "Maritime Executive: HTTP 404",
-      "Splash247: HTTP 415"
+      "Maritime Executive: HTTP 404"
     ],
     "marketErrors": [
       "bunker-marine: Missing or invalid API key. Include header: Authorization: Token YOUR_API_KEY",
@@ -245,25 +244,25 @@
   },
   "indices": {
     "bdi": {
-      "value": 3223,
-      "deltaPct": 0,
+      "value": 3193,
+      "deltaPct": -0.93,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-15T15:00:12.217Z"
+      "asOf": "2026-12-16T15:00:30.873Z"
     },
     "capesizeTc": {
-      "value": 5078,
-      "deltaPct": 0,
+      "value": 5033,
+      "deltaPct": -0.89,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-15T15:00:12.347Z"
+      "asOf": "2026-12-16T15:00:31.097Z"
     },
     "panamaxTc": {
-      "value": 2374,
-      "deltaPct": 0,
+      "value": 2333,
+      "deltaPct": -1.73,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-15T15:00:12.382Z"
+      "asOf": "2026-12-16T15:00:31.208Z"
     },
     "bdti": {
       "value": 1185,
@@ -276,207 +275,275 @@
   },
   "news": [
     {
-      "title": "The Metals Company Says Deep-Sea Mining Bid Clears NOAA Certification",
-      "link": "https://gcaptain.com/the-metals-company-says-deep-sea-mining-bid-clears-noaa-certification/",
-      "pubDate": "Tue, 15 Dec 2026 22:04:35 +0000",
+      "title": "MSC Cruises Wins Bid to Block U.S. Suit Over Trade Secrets Misuse",
+      "link": "https://gcaptain.com/msc-cruises-wins-bid-to-block-u-s-suit-over-trade-secrets-misuse/",
+      "pubDate": "Wed, 16 Dec 2026 16:22:08 +0000",
+      "source": "gCaptain",
+      "category": "Carbon",
+      "summary": "MSC Cruises SA won a bid to block part of a $1.8 billion US lawsuit over allegations that it stole trade secrets from a startup whose founder is also accusing one of the cruise firm’s senior executives of sexual misconduct.",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 1,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/08/MSC-Cruise-Ship-Euribia-800x575.jpeg",
+      "en": {
+        "headline": "MSC Cruises Wins Bid to Block U.S. Suit Over Trade Secrets Misuse",
+        "summary": "MSC Cruises SA won a bid to block part of a $1.8 billion US lawsuit over allegations that it stole trade secrets from a startup whose founder is also accusing one of the cruise firm’s senior executives of sexual misconduct.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "DP World Adds Four Methanol Dual-Fuel Feeders to European Network",
+      "link": "https://gcaptain.com/dp-world-adds-four-methanol-dual-fuel-feeders-to-european-network/",
+      "pubDate": "Wed, 16 Dec 2026 16:20:30 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "The Metals Company said Tuesday that NOAA has certified its application to explore and commercially recover mineral-rich nodules from the Pacific seabed, moving the project into environmental review. The decision...",
+      "summary": "DP World has deployed four methanol dual-fuel container ships across its European shipping network, adding a combined 5,000 TEU of capacity to regional services in Northern Europe and the Mediterranean....",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 11,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/04/2023-03-31T222551Z_349037132_RC2BNX962X0V_RTRMADP_3_MINING-DEEPSEA-800x534.jpg",
+      "hoursAgo": 1,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/DP-World-Rotterdam-JG-290826-11.jpg",
       "en": {
-        "headline": "The Metals Company Says Deep-Sea Mining Bid Clears NOAA Certification",
-        "summary": "The Metals Company said Tuesday that NOAA has certified its application to explore and commercially recover mineral-rich nodules from the Pacific seabed, moving the project into environmental review. The decision...",
+        "headline": "DP World Adds Four Methanol Dual-Fuel Feeders to European Network",
+        "summary": "DP World has deployed four methanol dual-fuel container ships across its European shipping network, adding a combined 5,000 TEU of capacity to regional services in Northern Europe and the Mediterranean....",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Exclusive: Panama Canal Sells Out Long-Term Slots Through Early April as Drought Risks Mount",
-      "link": "https://gcaptain.com/exclusive-panama-canal-sells-out-long-term-slots-through-early-april-as-drought-risks-mount/",
-      "pubDate": "Tue, 15 Dec 2026 21:01:54 +0000",
+      "title": "Maersk and Hapag-Lloyd Revamp Gemini Network as Disruptions Test Reliability",
+      "link": "https://gcaptain.com/maersk-and-hapag-lloyd-revamp-gemini-network-as-disruptions-test-reliability/",
+      "pubDate": "Wed, 16 Dec 2026 15:56:38 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "The Panama Canal has sold all 558 transit slots offered through its long-term allocation programs for January 3 through April 3, 2027, an ACP official told gCaptain, as shipping companies secure access ahead of a dry season complicated by a powerful El Niño.",
+      "summary": "Maersk and Hapag-Lloyd will revise their Gemini Cooperation network after severe weather, port congestion and inland transport constraints disrupted operations in the second half of 2026. The changes will cover...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 13,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/Neopanamax-locks.jpg",
+      "hoursAgo": 1,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/vessel-arrival-in-rotterdam-v1_1024x576.jpg",
       "en": {
-        "headline": "Exclusive: Panama Canal Sells Out Long-Term Slots Through Early April as Drought Risks Mount",
-        "summary": "The Panama Canal has sold all 558 transit slots offered through its long-term allocation programs for January 3 through April 3, 2027, an ACP official told gCaptain, as shipping companies secure access ahead of a dry season complicated by a powerful El Niño.",
+        "headline": "Maersk and Hapag-Lloyd Revamp Gemini Network as Disruptions Test Reliability",
+        "summary": "Maersk and Hapag-Lloyd will revise their Gemini Cooperation network after severe weather, port congestion and inland transport constraints disrupted operations in the second half of 2026. The changes will cover...",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Judge Rejects Mercuria’s Tanker Rate Challenge Despite Flaws in Baltic Benchmark",
-      "link": "https://gcaptain.com/judge-rejects-mercurias-tanker-rate-challenge-despite-flaws-in-baltic-benchmark/",
-      "pubDate": "Tue, 15 Dec 2026 18:04:17 +0000",
+      "title": "U.S. Army Puts Autonomous Shipping to the Test With Real Cargo",
+      "link": "https://gcaptain.com/u-s-army-puts-autonomous-shipping-to-the-test-with-real-cargo/",
+      "pubDate": "Wed, 16 Dec 2026 15:17:43 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "Oil trader Mercuria Energy Group lost a pivotal legal battle over the world’s main tanker rate in the wake of the Iran war, even as a London judge rebuked senior executives at the benchmark’s publisher over their handling of a rate they knew to be out of touch with market reality",
+      "summary": "The U.S. Army has launched a 90-day cargo mission with Saronic’s autonomous ship&#160;Marauder, testing whether the vessel can reliably move military supplies between the continental United States and ports in...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 15,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/04/shutterstock_2673491375.jpg",
+      "hoursAgo": 2,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/saronic-and-u-s-army-begin-90-day-autonomous-logistics-mission-with-marauder-2.jpg",
       "en": {
-        "headline": "Judge Rejects Mercuria’s Tanker Rate Challenge Despite Flaws in Baltic Benchmark",
-        "summary": "Oil trader Mercuria Energy Group lost a pivotal legal battle over the world’s main tanker rate in the wake of the Iran war, even as a London judge rebuked senior executives at the benchmark’s publisher over their handling of a rate they knew to be out of touch with market reality",
+        "headline": "U.S. Army Puts Autonomous Shipping to the Test With Real Cargo",
+        "summary": "The U.S. Army has launched a 90-day cargo mission with Saronic’s autonomous ship&#160;Marauder, testing whether the vessel can reliably move military supplies between the continental United States and ports in...",
         "source": "gCaptain"
       }
     },
     {
-      "title": "EU States Back Indian Shipbreaking Yards After Months of Opposition",
-      "link": "https://gcaptain.com/eu-states-back-indian-shipbreaking-yards-after-months-of-opposition/",
-      "pubDate": "Tue, 15 Dec 2026 17:11:34 +0000",
+      "title": "BP plots 30-well exploration campaign through 2029",
+      "link": "https://splash247.com/bp-plots-30-well-exploration-campaign-through-2029/",
+      "pubDate": "Wed, 16 Dec 2026 13:30:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "British energy giant BP is planning an exploration campaign of up to 30 wells between 2027 and 2029 as part of a strategy to focus investment on higher-value oil and gas resources. The company outlined plans for 21 to 30 exploration and appraisal wells during a strategy update on",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2024/12/BP-logo-BP.jpg",
+      "en": {
+        "headline": "BP plots 30-well exploration campaign through 2029",
+        "summary": "British energy giant BP is planning an exploration campaign of up to 30 wells between 2027 and 2029 as part of a strategy to focus investment on higher-value oil and gas resources. The company outlined plans for 21 to 30 exploration and appraisal wells during a strategy update on",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Oceanwide Repair Group Announces Executive Leadership Transition",
+      "link": "https://gcaptain.com/oceanwide-repair-group-announces-executive-leadership-transition/",
+      "pubDate": "Wed, 16 Dec 2026 12:42:35 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "European Union member states have backed adding two Indian ship recycling operators to the bloc’s approved list, moving ahead despite European Parliament objections and months of opposition from environmental groups,...",
+      "summary": "Eric F. Smith Named Chief Executive Officer; Founder Roy Hetherington to Become Executive Chairman; Jon Shaton Appointed Chief Operating Officer Oceanwide Repair Group (“Oceanwide”)&#160;today&#160;announced the appointment of&#160;Eric F. Smith as...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 16,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2016/10/K9A0004.jpg",
+      "hoursAgo": 5,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/EFS_Headshot_1600x1200.jpg",
       "en": {
-        "headline": "EU States Back Indian Shipbreaking Yards After Months of Opposition",
-        "summary": "European Union member states have backed adding two Indian ship recycling operators to the bloc’s approved list, moving ahead despite European Parliament objections and months of opposition from environmental groups,...",
+        "headline": "Oceanwide Repair Group Announces Executive Leadership Transition",
+        "summary": "Eric F. Smith Named Chief Executive Officer; Founder Roy Hetherington to Become Executive Chairman; Jon Shaton Appointed Chief Operating Officer Oceanwide Repair Group (“Oceanwide”)&#160;today&#160;announced the appointment of&#160;Eric F. Smith as...",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
-      "link": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
-      "pubDate": "Tue, 15 Dec 2026 17:03:09 +0000",
-      "source": "gCaptain",
-      "category": "Dry Bulk",
-      "summary": "A Qatari liquefied natural gas carrier has been damaged in the Strait of Hormuz as UK maritime authorities reported attacks involving an LNG tanker, another tanker and a bulk carrier...",
-      "tag": "Dry Bulk",
+      "title": "Paratus taps former Edda Wind executive for top job",
+      "link": "https://splash247.com/paratus-taps-former-edda-wind-executive-for-top-job/",
+      "pubDate": "Wed, 16 Dec 2026 12:30:00 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Offshore investment holding company Paratus Energy Services has appointed former Edda Wind executive Marius Rønnevik as interim chief executive amid a strategic review that could lead to the sale of its Brazilian subsea business. Rønnevik takes over immediately from Baton Haxhime",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2024/05/Sapura-Diamante.jpg",
+      "en": {
+        "headline": "Paratus taps former Edda Wind executive for top job",
+        "summary": "Offshore investment holding company Paratus Energy Services has appointed former Edda Wind executive Marius Rønnevik as interim chief executive amid a strategic review that could lead to the sale of its Brazilian subsea business. Rønnevik takes over immediately from Baton Haxhime",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "TotalEnergies and Sembcorp launch Singapore LNG bunkering venture",
+      "link": "https://splash247.com/totalenergies-and-sembcorp-launch-singapore-lng-bunkering-venture/",
+      "pubDate": "Wed, 16 Dec 2026 12:30:00 +0000",
+      "source": "Splash247",
+      "category": "Bunker",
+      "summary": "French energy major TotalEnergies and Singapore&#8217;s Sembcorp Fuels have agreed to establish a 50:50 joint venture to supply liquefied natural gas (LNG) as a marine fuel in Singapore. The new company, Sembcorp TotalEnergies LNG Bunkering, will deploy an 18,600 cu m LNG bunkeri",
+      "tag": "Bunker",
+      "tagClass": "",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/TotalEnergies-LNG.jpg",
+      "en": {
+        "headline": "TotalEnergies and Sembcorp launch Singapore LNG bunkering venture",
+        "summary": "French energy major TotalEnergies and Singapore&#8217;s Sembcorp Fuels have agreed to establish a 50:50 joint venture to supply liquefied natural gas (LNG) as a marine fuel in Singapore. The new company, Sembcorp TotalEnergies LNG Bunkering, will deploy an 18,600 cu m LNG bunkeri",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "North Sea platform faces nearly 12 weeks offline after fire",
+      "link": "https://splash247.com/north-sea-platform-faces-nearly-12-weeks-offline-after-fire/",
+      "pubDate": "Wed, 16 Dec 2026 12:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Norwegian energy major Equinor has pushed back the expected restart of its Visund oil and gas platform in the North Sea by 25 days as repairs following a November fire take longer than planned. According to Reuters, Equinor now expects production to resume on January 26, 2027, ag",
+      "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 16,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/10/2026-10-20T060010Z_1765538580_RC2L3LAI6608_RTRMADP_3_OIL-MAJORS-RESULTS-PREVIEW-800x533.jpg",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/11/Visund-Norsk-Petroleum-Equinor.jpg",
       "en": {
-        "headline": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
-        "summary": "A Qatari liquefied natural gas carrier has been damaged in the Strait of Hormuz as UK maritime authorities reported attacks involving an LNG tanker, another tanker and a bulk carrier...",
-        "source": "gCaptain"
+        "headline": "North Sea platform faces nearly 12 weeks offline after fire",
+        "summary": "Norwegian energy major Equinor has pushed back the expected restart of its Visund oil and gas platform in the North Sea by 25 days as repairs following a November fire take longer than planned. According to Reuters, Equinor now expects production to resume on January 26, 2027, ag",
+        "source": "Splash247"
       }
     },
     {
-      "title": "Satellite Tracking Exposes Hundreds of Tankers Hiding Their True Locations",
-      "link": "https://gcaptain.com/satellite-images-expose-hundreds-of-tankers-hiding-their-true-locations/",
-      "pubDate": "Tue, 15 Dec 2026 16:16:33 +0000",
+      "title": "Bourbon expands offshore fleet with four PSV acquisitions",
+      "link": "https://splash247.com/bourbon-expands-offshore-fleet-with-four-psv-acquisitions/",
+      "pubDate": "Wed, 16 Dec 2026 11:30:00 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "French offshore vessel owner Bourbon has acquired four platform supply vessels (PSVs) and stepped up its vessel reactivation programme as it looks to capitalise on strengthening offshore support demand. The Marseille-based group has purchased two large PSVs, CBO Energy and CBO Wi",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Eduardo-Rodrigues-Lima-CBO-Wiser.jpg",
+      "en": {
+        "headline": "Bourbon expands offshore fleet with four PSV acquisitions",
+        "summary": "French offshore vessel owner Bourbon has acquired four platform supply vessels (PSVs) and stepped up its vessel reactivation programme as it looks to capitalise on strengthening offshore support demand. The Marseille-based group has purchased two large PSVs, CBO Energy and CBO Wi",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "TGS lands North Sea seismic contract for 2027 season",
+      "link": "https://splash247.com/tgs-lands-north-sea-seismic-contract-for-2027-season/",
+      "pubDate": "Wed, 16 Dec 2026 11:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Norwegian seismic specialist TGS has secured a new 4D streamer acquisition contract in the North Sea, adding to its offshore survey backlog for the 2027 summer season. The campaign is scheduled to begin in May 2027 and is expected to last approximately 35 days. TGS will deploy it",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/05/TGS-Ramform-Atlas.jpg",
+      "en": {
+        "headline": "TGS lands North Sea seismic contract for 2027 season",
+        "summary": "Norwegian seismic specialist TGS has secured a new 4D streamer acquisition contract in the North Sea, adding to its offshore survey backlog for the 2027 summer season. The campaign is scheduled to begin in May 2027 and is expected to last approximately 35 days. TGS will deploy it",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Trump&#8217;s Greenland Push Tests Denmark&#8217;s Arctic Security Buildup as Patrol Ship Costs Double",
+      "link": "https://gcaptain.com/trumps-greenland-push-tests-denmarks-arctic-security-buildup-as-patrol-ship-costs-double/",
+      "pubDate": "Wed, 16 Dec 2026 10:19:55 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "Hundreds of tankers have broadcast false positions to conceal their movements, according to a new SkyTruth investigation that also identified a sanctioned crude carrier apparently assuming the identity of a...",
+      "summary": "Denmark's effort to strengthen Arctic security around Greenland is facing a major procurement setback, with the estimated cost of five new patrol vessels more than doubling to $5.2 billion as Copenhagen reviews its shipbuilding plans.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 17,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/01/2026-01-02T114831Z_1689418246_RC2P3HAKCKH8_RTRMADP_3_INDIA-RUSSIA-OIL-USA-800x533.jpg",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/1-New-Danish-patrol-ships.jpg",
       "en": {
-        "headline": "Satellite Tracking Exposes Hundreds of Tankers Hiding Their True Locations",
-        "summary": "Hundreds of tankers have broadcast false positions to conceal their movements, according to a new SkyTruth investigation that also identified a sanctioned crude carrier apparently assuming the identity of a...",
+        "headline": "Trump&#8217;s Greenland Push Tests Denmark&#8217;s Arctic Security Buildup as Patrol Ship Costs Double",
+        "summary": "Denmark's effort to strengthen Arctic security around Greenland is facing a major procurement setback, with the estimated cost of five new patrol vessels more than doubling to $5.2 billion as Copenhagen reviews its shipbuilding plans.",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Bulk Carrier Boarded Off Yemen as Crew Shelters in Citadel",
-      "link": "https://gcaptain.com/bulk-carrier-boarded-off-yemen-as-crew-shelters-in-citadel/",
-      "pubDate": "Tue, 15 Dec 2026 15:59:54 +0000",
+      "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
+      "link": "https://gcaptain.com/us-and-mideast-oil-states-discuss-unlocking-sanctioned-tankers/",
+      "pubDate": "Wed, 16 Dec 2026 10:14:09 +0000",
       "source": "gCaptain",
-      "category": "Dry Bulk",
-      "summary": "Four unauthorized people have boarded a bulk carrier off Yemen, forcing its master and crew to shelter in the vessel’s citadel, according to a Tuesday update from United Kingdom Maritime...",
-      "tag": "Dry Bulk",
-      "tagClass": "tag-trade",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/07/2026-07-23T181804Z_1693800061_RC2TJMAPQRRY_RTRMADP_3_YEMEN-SHIPPING-ADEN-800x521.jpg",
+      "category": "S&P",
+      "summary": "The US government has held talks with companies including major Middle East oil producers about ways to overcome legal hurdles to the sale of sanctioned tankers, nearly two months after it outlined plans to boost crude flows through the Strait of Hormuz by returning blacklisted v",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/10/2026-09-23T022632Z_854404780_RC2TVKA6D7ZU_RTRMADP_3_OIL-ASIA-COLUMN-RUSSELL-800x450.jpg",
       "en": {
-        "headline": "Bulk Carrier Boarded Off Yemen as Crew Shelters in Citadel",
-        "summary": "Four unauthorized people have boarded a bulk carrier off Yemen, forcing its master and crew to shelter in the vessel’s citadel, according to a Tuesday update from United Kingdom Maritime...",
+        "headline": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
+        "summary": "The US government has held talks with companies including major Middle East oil producers about ways to overcome legal hurdles to the sale of sanctioned tankers, nearly two months after it outlined plans to boost crude flows through the Strait of Hormuz by returning blacklisted v",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles",
-      "link": "https://gcaptain.com/hazardous-container-removed-from-maersk-ship-after-chemical-release-at-port-of-los-angeles/",
-      "pubDate": "Tue, 15 Dec 2026 15:44:26 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Responders removed a container involved in a methyl bromide release from the&#160;Maersk Yosemite&#160;at the Port of Los Angeles Monday, moving it to a secure location for further mitigation, the U.S....",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/12/Eleanora-Maersk-Los-Angeles-Record.jpg",
-      "en": {
-        "headline": "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles",
-        "summary": "Responders removed a container involved in a methyl bromide release from the&#160;Maersk Yosemite&#160;at the Port of Los Angeles Monday, moving it to a secure location for further mitigation, the U.S....",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Japan to Delay Replacing Aegis Destroyers as Budget Pressures Bite, Sources Say",
-      "link": "https://gcaptain.com/japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite-sources-say/",
-      "pubDate": "Tue, 15 Dec 2026 09:49:44 +0000",
+      "title": "EU&#8217;s Starlink Rival Will Offer Alternative to Starshield, Eutelsat CEO Says",
+      "link": "https://gcaptain.com/eus-starlink-rival-will-offer-alternative-to-starshield-eutelsat-ceo-says/",
+      "pubDate": "Wed, 16 Dec 2026 10:11:09 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "Japan plans to delay replacing four aging Aegis missile defense destroyers by several years as budget pressures force Tokyo to rethink its military spending priorities, three people familiar with the discussions said.",
+      "summary": "The EU's planned rival to Elon Musk's Starlink satellite internet service will have military-grade security capabilities that could eventually offer an alternative to SpaceX's Starshield, the CEO of satellite operator Eutelsat said.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 24,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/12/USS_Mason.jpg",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-16T060026Z_1351496122_RC23FKA125E8_RTRMADP_3_EUROPE-SPACE-EUTELSAT-800x533.jpg",
       "en": {
-        "headline": "Japan to Delay Replacing Aegis Destroyers as Budget Pressures Bite, Sources Say",
-        "summary": "Japan plans to delay replacing four aging Aegis missile defense destroyers by several years as budget pressures force Tokyo to rethink its military spending priorities, three people familiar with the discussions said.",
+        "headline": "EU&#8217;s Starlink Rival Will Offer Alternative to Starshield, Eutelsat CEO Says",
+        "summary": "The EU's planned rival to Elon Musk's Starlink satellite internet service will have military-grade security capabilities that could eventually offer an alternative to SpaceX's Starshield, the CEO of satellite operator Eutelsat said.",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Qatar Appears to Resume Nearly All Operable LNG Production Units",
-      "link": "https://gcaptain.com/qatar-appears-to-resume-nearly-all-operable-lng-production-units/",
-      "pubDate": "Tue, 15 Dec 2026 09:45:43 +0000",
-      "source": "gCaptain",
+      "title": "Denmark extends life of one of its earliest offshore wind farms",
+      "link": "https://splash247.com/denmark-extends-life-of-one-of-its-earliest-offshore-wind-farms/",
+      "pubDate": "Wed, 16 Dec 2026 10:00:00 +0000",
+      "source": "Splash247",
       "category": "Trade",
-      "summary": "Qatar appears to have now restarted operations at nearly all of the undamaged production units at its liquefied natural gas export facility, according to a Bloomberg analysis of satellite data, at a time when shipments have also increased.",
+      "summary": "Ørsted and its partners have opted to keep Denmark’s Nysted offshore wind farm running for up to another decade beyond its original 25-year lifespan. The Danish developer said Nysted was the world&#8217;s first large-scale offshore wind farm to secure such an extension. The 161MW",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 24,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/03/2026-03-18T190759Z_469246041_RC2EWJAW7GUK_RTRMADP_3_IRAN-CRISIS-QATAR-ATTACK.jpg",
+      "hoursAgo": 7,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2021/10/Orsted-offshore-wind.jpg",
       "en": {
-        "headline": "Qatar Appears to Resume Nearly All Operable LNG Production Units",
-        "summary": "Qatar appears to have now restarted operations at nearly all of the undamaged production units at its liquefied natural gas export facility, according to a Bloomberg analysis of satellite data, at a time when shipments have also increased.",
-        "source": "gCaptain"
+        "headline": "Denmark extends life of one of its earliest offshore wind farms",
+        "summary": "Ørsted and its partners have opted to keep Denmark’s Nysted offshore wind farm running for up to another decade beyond its original 25-year lifespan. The Danish developer said Nysted was the world&#8217;s first large-scale offshore wind farm to secure such an extension. The 161MW",
+        "source": "Splash247"
       }
     },
     {
-      "title": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
-      "link": "https://gcaptain.com/britoil-to-take-seacor-marine-private-in-502-million-deal/",
-      "pubDate": "Mon, 14 Dec 2026 21:31:22 +0000",
-      "source": "gCaptain",
+      "title": "Splash Crew latest: The men who survived this burning tanker only to be robbed at sea",
+      "link": "https://splash247.com/splash-crew-latest-the-men-who-survived-this-burning-tanker-only-to-be-robbed-at-sea/",
+      "pubDate": "Wed, 16 Dec 2026 09:32:40 +0000",
+      "source": "Splash247",
       "category": "Trade",
-      "summary": "Britoil Offshore Services has agreed to acquire SEACOR Marine in an all-cash transaction valued at approximately $501.9 million, including debt, expanding the Singapore-based offshore vessel operator’s fleet and reach into...",
+      "summary": "Seafarers who escaped a burning LPG carrier in the Strait of Hormuz were subsequently robbed of their possessions, including identity documents, in an extraordinary account of survival featured on Splash Crew today. Survivors of the Tara Gas, attacked twice last month, have revea",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 36,
-      "imageUrl": "https://images.unsplash.com/photo-1494412574643-7cec40c5a2bf?auto=format&fit=crop&w=800&q=80",
+      "hoursAgo": 8,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg",
       "en": {
-        "headline": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
-        "summary": "Britoil Offshore Services has agreed to acquire SEACOR Marine in an all-cash transaction valued at approximately $501.9 million, including debt, expanding the Singapore-based offshore vessel operator’s fleet and reach into...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
-      "link": "https://gcaptain.com/stena-immaculate-crew-receives-imo-bravery-honor-for-response-to-tanker-inferno/",
-      "pubDate": "Mon, 14 Dec 2026 21:27:25 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Captain Thomas Michael Leaf and the crew of the tanker Stena Immaculate received an IMO Certificate of Commendation in London on Monday for their response to the collision and fire that forced...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 36,
-      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80",
-      "en": {
-        "headline": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
-        "summary": "Captain Thomas Michael Leaf and the crew of the tanker Stena Immaculate received an IMO Certificate of Commendation in London on Monday for their response to the collision and fire that forced...",
-        "source": "gCaptain"
+        "headline": "Splash Crew latest: The men who survived this burning tanker only to be robbed at sea",
+        "summary": "Seafarers who escaped a burning LPG carrier in the Strait of Hormuz were subsequently robbed of their possessions, including identity documents, in an extraordinary account of survival featured on Splash Crew today. Survivors of the Tara Gas, attacked twice last month, have revea",
+        "source": "Splash247"
       }
     }
   ]
