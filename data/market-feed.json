@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T17:44:19.058Z",
-    "updatedAt": "2026-12-16T17:44:19.028Z",
+    "generatedAt": "2026-12-17T02:56:35.355Z",
+    "updatedAt": "2026-12-17T02:56:35.347Z",
     "benchmarkAsOf": "2026-12-16",
     "fetchStatus": "partial",
     "rssErrors": [
@@ -18,8 +18,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 16",
-    "updatedLabelKo": "12월 16일"
+    "updatedLabelEn": "Dec 17",
+    "updatedLabelKo": "12월 17일"
   },
   "bunker": {
     "hubs": [
@@ -77,13 +77,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 780,
-        "deltaPct": 1.3,
-        "asOf": "2026-12-15T22:41:17.437Z",
+        "priceUsdMt": 750,
+        "deltaPct": -3.85,
+        "asOf": "2026-12-16T22:41:11.619Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 770,
-        "comparisonAsOf": "2026-12-14T22:41:15.090Z"
+        "previousPriceUsdMt": 780,
+        "comparisonAsOf": "2026-12-15T22:41:17.437Z"
       },
       {
         "port": "Busan",
@@ -91,13 +91,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 575,
-        "deltaPct": -0.86,
-        "asOf": "2026-12-15T22:41:17.336Z",
+        "priceUsdMt": 560,
+        "deltaPct": -2.61,
+        "asOf": "2026-12-16T22:41:11.540Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 580,
-        "comparisonAsOf": "2026-12-14T22:41:14.967Z"
+        "previousPriceUsdMt": 575,
+        "comparisonAsOf": "2026-12-15T22:41:17.336Z"
       },
       {
         "port": "Singapore",
@@ -245,24 +245,24 @@
   "indices": {
     "bdi": {
       "value": 3193,
-      "deltaPct": -0.93,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-16T15:00:30.873Z"
+      "asOf": "2026-12-16T22:00:12.510Z"
     },
     "capesizeTc": {
       "value": 5033,
-      "deltaPct": -0.89,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-16T15:00:31.097Z"
+      "asOf": "2026-12-16T22:00:12.594Z"
     },
     "panamaxTc": {
       "value": 2333,
-      "deltaPct": -1.73,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-16T15:00:31.208Z"
+      "asOf": "2026-12-16T22:00:12.608Z"
     },
     "bdti": {
       "value": 1185,
@@ -275,6 +275,125 @@
   },
   "news": [
     {
+      "title": "Maersk Upgrades U.S.-Flag Fleet With Larger, Newer Ships",
+      "link": "https://gcaptain.com/maersk-upgrades-u-s-flag-fleet-with-larger-newer-ships/",
+      "pubDate": "Wed, 16 Dec 2026 22:05:23 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Maersk is replacing older, smaller ships on its U.S.-flag MECL service with larger, newer vessels, increasing cargo capacity on a route connecting the United States with the Mediterranean, Middle East...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/02/2023-02-20T081736Z_1947939712_RC29UY9ACLOV_RTRMADP_3_MAERSK-RUSSIA.jpg",
+      "en": {
+        "headline": "Maersk Upgrades U.S.-Flag Fleet With Larger, Newer Ships",
+        "summary": "Maersk is replacing older, smaller ships on its U.S.-flag MECL service with larger, newer vessels, increasing cargo capacity on a route connecting the United States with the Mediterranean, Middle East...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Georgia Ports Orders Four More Giant Cranes for Savannah’s Ocean Terminal",
+      "link": "https://gcaptain.com/georgia-ports-orders-four-more-giant-cranes-for-savannahs-ocean-terminal/",
+      "pubDate": "Wed, 16 Dec 2026 19:09:37 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Georgia Ports Authority has ordered four additional electric ship-to-shore cranes from Finland’s Konecranes for Savannah’s Ocean Terminal, expanding its ability to work large containerships as a $1.6 billion redevelopment moves...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/261216-Garden-City-Terminal-FOR-RELEASE.jpg",
+      "en": {
+        "headline": "Georgia Ports Orders Four More Giant Cranes for Savannah’s Ocean Terminal",
+        "summary": "Georgia Ports Authority has ordered four additional electric ship-to-shore cranes from Finland’s Konecranes for Savannah’s Ocean Terminal, expanding its ability to work large containerships as a $1.6 billion redevelopment moves...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "UK Vows to Keep Smyrtos Detained to Raise Cost of Russian Oil Trade",
+      "link": "https://gcaptain.com/uk-vows-to-keep-smyrtos-detained-to-raise-cost-of-russian-oil-trade/",
+      "pubDate": "Wed, 16 Dec 2026 18:46:02 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Britain will continue holding the shadow fleet tanker Smyrtos, Transport Secretary Heidi Alexander said, estimating that six months of detention have cost its owners £24 million in lost earnings.  In a&#160;written...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/Smyrtos-seizure-UK-800x533.jpeg",
+      "en": {
+        "headline": "UK Vows to Keep Smyrtos Detained to Raise Cost of Russian Oil Trade",
+        "summary": "Britain will continue holding the shadow fleet tanker Smyrtos, Transport Secretary Heidi Alexander said, estimating that six months of detention have cost its owners £24 million in lost earnings.  In a&#160;written...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "U.S. Center for Maritime Innovation Convenes Regulators and Stakeholders to Derisk Approval Pathways for Maritime Advanced Nuclear Applications",
+      "link": "https://gcaptain.com/u-s-center-for-maritime-innovation-convenes-regulators-and-stakeholders-to-derisk-approval-pathways-for-maritime-advanced-nuclear-applications/",
+      "pubDate": "Wed, 16 Dec 2026 18:18:49 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "From&#160;November 17–19, the Maritime Administration through the U.S. Center for Maritime Innovation (USCMI) held an Interactive Exercise to Derisk Regulatory Approval Pathways for Maritime Advanced Nuclear Applications. The three-day event...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/USCMI-NR-Generic-1.jpg",
+      "en": {
+        "headline": "U.S. Center for Maritime Innovation Convenes Regulators and Stakeholders to Derisk Approval Pathways for Maritime Advanced Nuclear Applications",
+        "summary": "From&#160;November 17–19, the Maritime Administration through the U.S. Center for Maritime Innovation (USCMI) held an Interactive Exercise to Derisk Regulatory Approval Pathways for Maritime Advanced Nuclear Applications. The three-day event...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+      "link": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+      "pubDate": "Wed, 16 Dec 2026 17:29:11 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "A tanker sank after being struck by an unidentified projectile off Djibouti on Wednesday, with multiple casualties reported, the United Kingdom Maritime Trade Operations (UKMTO) said. UKMTO said a verified...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 9,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/08/2026-08-03T073334Z_269669342_RC2RQMA1TKMQ_RTRMADP_3_IRAN-CRISIS-SHIPPING-800x518.jpg",
+      "en": {
+        "headline": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+        "summary": "A tanker sank after being struck by an unidentified projectile off Djibouti on Wednesday, with multiple casualties reported, the United Kingdom Maritime Trade Operations (UKMTO) said. UKMTO said a verified...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Italy&#8217;s Shipyard Ports Seen as Natural Sites for Nuclear Reactors, Minister Says",
+      "link": "https://gcaptain.com/italys-shipyard-ports-seen-as-natural-sites-for-nuclear-reactors-minister-says/",
+      "pubDate": "Wed, 16 Dec 2026 17:06:53 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Ports with shipyards and large industrial zones could be among locations chosen to host new nuclear reactors as Italy aims to revive atomic power generation after nearly four decades, Energy Minister Gilberto Pichetto Fratin told Reuters on Wednesday.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 9,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/04/2026-04-10T071356Z_2054090774_RC2RWM5Z6Z2W_RTRMADP_3_BELGIUM-PORT-ACCIDENT-OIL-800x545.jpg",
+      "en": {
+        "headline": "Italy&#8217;s Shipyard Ports Seen as Natural Sites for Nuclear Reactors, Minister Says",
+        "summary": "Ports with shipyards and large industrial zones could be among locations chosen to host new nuclear reactors as Italy aims to revive atomic power generation after nearly four decades, Energy Minister Gilberto Pichetto Fratin told Reuters on Wednesday.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "TotalEnergies, Sembcorp Plan Singapore LNG Bunkering Venture With New Vessel",
+      "link": "https://gcaptain.com/totalenergies-sembcorp-plan-singapore-lng-bunkering-venture-with-new-vessel/",
+      "pubDate": "Wed, 16 Dec 2026 17:05:18 +0000",
+      "source": "gCaptain",
+      "category": "Bunker",
+      "summary": "TotalEnergies and Sembcorp Fuels have agreed to establish a 50:50 LNG bunkering joint venture in Singapore, with a new 18,600-cubic-meter bunker vessel scheduled to begin operating in January 2027. The...",
+      "tag": "Bunker",
+      "tagClass": "",
+      "hoursAgo": 9,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/02/2025-02-28T040906Z_1654370270_RC2F3DAXILTB_RTRMADP_3_SINGAPORE-MARITIME-800x487.jpg",
+      "en": {
+        "headline": "TotalEnergies, Sembcorp Plan Singapore LNG Bunkering Venture With New Vessel",
+        "summary": "TotalEnergies and Sembcorp Fuels have agreed to establish a 50:50 LNG bunkering joint venture in Singapore, with a new 18,600-cubic-meter bunker vessel scheduled to begin operating in January 2027. The...",
+        "source": "gCaptain"
+      }
+    },
+    {
       "title": "MSC Cruises Wins Bid to Block U.S. Suit Over Trade Secrets Misuse",
       "link": "https://gcaptain.com/msc-cruises-wins-bid-to-block-u-s-suit-over-trade-secrets-misuse/",
       "pubDate": "Wed, 16 Dec 2026 16:22:08 +0000",
@@ -283,7 +402,7 @@
       "summary": "MSC Cruises SA won a bid to block part of a $1.8 billion US lawsuit over allegations that it stole trade secrets from a startup whose founder is also accusing one of the cruise firm’s senior executives of sexual misconduct.",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 1,
+      "hoursAgo": 10,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/08/MSC-Cruise-Ship-Euribia-800x575.jpeg",
       "en": {
         "headline": "MSC Cruises Wins Bid to Block U.S. Suit Over Trade Secrets Misuse",
@@ -300,7 +419,7 @@
       "summary": "DP World has deployed four methanol dual-fuel container ships across its European shipping network, adding a combined 5,000 TEU of capacity to regional services in Northern Europe and the Mediterranean....",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 1,
+      "hoursAgo": 10,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/DP-World-Rotterdam-JG-290826-11.jpg",
       "en": {
         "headline": "DP World Adds Four Methanol Dual-Fuel Feeders to European Network",
@@ -317,7 +436,7 @@
       "summary": "Maersk and Hapag-Lloyd will revise their Gemini Cooperation network after severe weather, port congestion and inland transport constraints disrupted operations in the second half of 2026. The changes will cover...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 1,
+      "hoursAgo": 10,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/vessel-arrival-in-rotterdam-v1_1024x576.jpg",
       "en": {
         "headline": "Maersk and Hapag-Lloyd Revamp Gemini Network as Disruptions Test Reliability",
@@ -334,8 +453,8 @@
       "summary": "The U.S. Army has launched a 90-day cargo mission with Saronic’s autonomous ship&#160;Marauder, testing whether the vessel can reliably move military supplies between the continental United States and ports in...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 2,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/saronic-and-u-s-army-begin-90-day-autonomous-logistics-mission-with-marauder-2.jpg",
+      "hoursAgo": 11,
+      "imageUrl": "https://images.unsplash.com/photo-1494412574643-7cec40c5a2bf?auto=format&fit=crop&w=800&q=80",
       "en": {
         "headline": "U.S. Army Puts Autonomous Shipping to the Test With Real Cargo",
         "summary": "The U.S. Army has launched a 90-day cargo mission with Saronic’s autonomous ship&#160;Marauder, testing whether the vessel can reliably move military supplies between the continental United States and ports in...",
@@ -351,7 +470,7 @@
       "summary": "British energy giant BP is planning an exploration campaign of up to 30 wells between 2027 and 2029 as part of a strategy to focus investment on higher-value oil and gas resources. The company outlined plans for 21 to 30 exploration and appraisal wells during a strategy update on",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 13,
       "imageUrl": "https://splash247.com/wp-content/uploads/2024/12/BP-logo-BP.jpg",
       "en": {
         "headline": "BP plots 30-well exploration campaign through 2029",
@@ -368,8 +487,8 @@
       "summary": "Eric F. Smith Named Chief Executive Officer; Founder Roy Hetherington to Become Executive Chairman; Jon Shaton Appointed Chief Operating Officer Oceanwide Repair Group (“Oceanwide”)&#160;today&#160;announced the appointment of&#160;Eric F. Smith as...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/EFS_Headshot_1600x1200.jpg",
+      "hoursAgo": 14,
+      "imageUrl": "https://images.unsplash.com/photo-1494412574643-7cec40c5a2bf?auto=format&fit=crop&w=800&q=80",
       "en": {
         "headline": "Oceanwide Repair Group Announces Executive Leadership Transition",
         "summary": "Eric F. Smith Named Chief Executive Officer; Founder Roy Hetherington to Become Executive Chairman; Jon Shaton Appointed Chief Operating Officer Oceanwide Repair Group (“Oceanwide”)&#160;today&#160;announced the appointment of&#160;Eric F. Smith as...",
@@ -385,7 +504,7 @@
       "summary": "Offshore investment holding company Paratus Energy Services has appointed former Edda Wind executive Marius Rønnevik as interim chief executive amid a strategic review that could lead to the sale of its Brazilian subsea business. Rønnevik takes over immediately from Baton Haxhime",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 5,
+      "hoursAgo": 14,
       "imageUrl": "https://splash247.com/wp-content/uploads/2024/05/Sapura-Diamante.jpg",
       "en": {
         "headline": "Paratus taps former Edda Wind executive for top job",
@@ -402,7 +521,7 @@
       "summary": "French energy major TotalEnergies and Singapore&#8217;s Sembcorp Fuels have agreed to establish a 50:50 joint venture to supply liquefied natural gas (LNG) as a marine fuel in Singapore. The new company, Sembcorp TotalEnergies LNG Bunkering, will deploy an 18,600 cu m LNG bunkeri",
       "tag": "Bunker",
       "tagClass": "",
-      "hoursAgo": 5,
+      "hoursAgo": 14,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/TotalEnergies-LNG.jpg",
       "en": {
         "headline": "TotalEnergies and Sembcorp launch Singapore LNG bunkering venture",
@@ -419,130 +538,11 @@
       "summary": "Norwegian energy major Equinor has pushed back the expected restart of its Visund oil and gas platform in the North Sea by 25 days as repairs following a November fire take longer than planned. According to Reuters, Equinor now expects production to resume on January 26, 2027, ag",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
+      "hoursAgo": 14,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/11/Visund-Norsk-Petroleum-Equinor.jpg",
       "en": {
         "headline": "North Sea platform faces nearly 12 weeks offline after fire",
         "summary": "Norwegian energy major Equinor has pushed back the expected restart of its Visund oil and gas platform in the North Sea by 25 days as repairs following a November fire take longer than planned. According to Reuters, Equinor now expects production to resume on January 26, 2027, ag",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Bourbon expands offshore fleet with four PSV acquisitions",
-      "link": "https://splash247.com/bourbon-expands-offshore-fleet-with-four-psv-acquisitions/",
-      "pubDate": "Wed, 16 Dec 2026 11:30:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "French offshore vessel owner Bourbon has acquired four platform supply vessels (PSVs) and stepped up its vessel reactivation programme as it looks to capitalise on strengthening offshore support demand. The Marseille-based group has purchased two large PSVs, CBO Energy and CBO Wi",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Eduardo-Rodrigues-Lima-CBO-Wiser.jpg",
-      "en": {
-        "headline": "Bourbon expands offshore fleet with four PSV acquisitions",
-        "summary": "French offshore vessel owner Bourbon has acquired four platform supply vessels (PSVs) and stepped up its vessel reactivation programme as it looks to capitalise on strengthening offshore support demand. The Marseille-based group has purchased two large PSVs, CBO Energy and CBO Wi",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "TGS lands North Sea seismic contract for 2027 season",
-      "link": "https://splash247.com/tgs-lands-north-sea-seismic-contract-for-2027-season/",
-      "pubDate": "Wed, 16 Dec 2026 11:00:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Norwegian seismic specialist TGS has secured a new 4D streamer acquisition contract in the North Sea, adding to its offshore survey backlog for the 2027 summer season. The campaign is scheduled to begin in May 2027 and is expected to last approximately 35 days. TGS will deploy it",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/05/TGS-Ramform-Atlas.jpg",
-      "en": {
-        "headline": "TGS lands North Sea seismic contract for 2027 season",
-        "summary": "Norwegian seismic specialist TGS has secured a new 4D streamer acquisition contract in the North Sea, adding to its offshore survey backlog for the 2027 summer season. The campaign is scheduled to begin in May 2027 and is expected to last approximately 35 days. TGS will deploy it",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Trump&#8217;s Greenland Push Tests Denmark&#8217;s Arctic Security Buildup as Patrol Ship Costs Double",
-      "link": "https://gcaptain.com/trumps-greenland-push-tests-denmarks-arctic-security-buildup-as-patrol-ship-costs-double/",
-      "pubDate": "Wed, 16 Dec 2026 10:19:55 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Denmark's effort to strengthen Arctic security around Greenland is facing a major procurement setback, with the estimated cost of five new patrol vessels more than doubling to $5.2 billion as Copenhagen reviews its shipbuilding plans.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 7,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/1-New-Danish-patrol-ships.jpg",
-      "en": {
-        "headline": "Trump&#8217;s Greenland Push Tests Denmark&#8217;s Arctic Security Buildup as Patrol Ship Costs Double",
-        "summary": "Denmark's effort to strengthen Arctic security around Greenland is facing a major procurement setback, with the estimated cost of five new patrol vessels more than doubling to $5.2 billion as Copenhagen reviews its shipbuilding plans.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
-      "link": "https://gcaptain.com/us-and-mideast-oil-states-discuss-unlocking-sanctioned-tankers/",
-      "pubDate": "Wed, 16 Dec 2026 10:14:09 +0000",
-      "source": "gCaptain",
-      "category": "S&P",
-      "summary": "The US government has held talks with companies including major Middle East oil producers about ways to overcome legal hurdles to the sale of sanctioned tankers, nearly two months after it outlined plans to boost crude flows through the Strait of Hormuz by returning blacklisted v",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 7,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/10/2026-09-23T022632Z_854404780_RC2TVKA6D7ZU_RTRMADP_3_OIL-ASIA-COLUMN-RUSSELL-800x450.jpg",
-      "en": {
-        "headline": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
-        "summary": "The US government has held talks with companies including major Middle East oil producers about ways to overcome legal hurdles to the sale of sanctioned tankers, nearly two months after it outlined plans to boost crude flows through the Strait of Hormuz by returning blacklisted v",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "EU&#8217;s Starlink Rival Will Offer Alternative to Starshield, Eutelsat CEO Says",
-      "link": "https://gcaptain.com/eus-starlink-rival-will-offer-alternative-to-starshield-eutelsat-ceo-says/",
-      "pubDate": "Wed, 16 Dec 2026 10:11:09 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The EU's planned rival to Elon Musk's Starlink satellite internet service will have military-grade security capabilities that could eventually offer an alternative to SpaceX's Starshield, the CEO of satellite operator Eutelsat said.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 7,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-16T060026Z_1351496122_RC23FKA125E8_RTRMADP_3_EUROPE-SPACE-EUTELSAT-800x533.jpg",
-      "en": {
-        "headline": "EU&#8217;s Starlink Rival Will Offer Alternative to Starshield, Eutelsat CEO Says",
-        "summary": "The EU's planned rival to Elon Musk's Starlink satellite internet service will have military-grade security capabilities that could eventually offer an alternative to SpaceX's Starshield, the CEO of satellite operator Eutelsat said.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Denmark extends life of one of its earliest offshore wind farms",
-      "link": "https://splash247.com/denmark-extends-life-of-one-of-its-earliest-offshore-wind-farms/",
-      "pubDate": "Wed, 16 Dec 2026 10:00:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Ørsted and its partners have opted to keep Denmark’s Nysted offshore wind farm running for up to another decade beyond its original 25-year lifespan. The Danish developer said Nysted was the world&#8217;s first large-scale offshore wind farm to secure such an extension. The 161MW",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 7,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2021/10/Orsted-offshore-wind.jpg",
-      "en": {
-        "headline": "Denmark extends life of one of its earliest offshore wind farms",
-        "summary": "Ørsted and its partners have opted to keep Denmark’s Nysted offshore wind farm running for up to another decade beyond its original 25-year lifespan. The Danish developer said Nysted was the world&#8217;s first large-scale offshore wind farm to secure such an extension. The 161MW",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Splash Crew latest: The men who survived this burning tanker only to be robbed at sea",
-      "link": "https://splash247.com/splash-crew-latest-the-men-who-survived-this-burning-tanker-only-to-be-robbed-at-sea/",
-      "pubDate": "Wed, 16 Dec 2026 09:32:40 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Seafarers who escaped a burning LPG carrier in the Strait of Hormuz were subsequently robbed of their possessions, including identity documents, in an extraordinary account of survival featured on Splash Crew today. Survivors of the Tara Gas, attacked twice last month, have revea",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 8,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg",
-      "en": {
-        "headline": "Splash Crew latest: The men who survived this burning tanker only to be robbed at sea",
-        "summary": "Seafarers who escaped a burning LPG carrier in the Strait of Hormuz were subsequently robbed of their possessions, including identity documents, in an extraordinary account of survival featured on Splash Crew today. Survivors of the Tara Gas, attacked twice last month, have revea",
         "source": "Splash247"
       }
     }
