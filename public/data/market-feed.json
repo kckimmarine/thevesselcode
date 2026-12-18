@@ -1,11 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T01:53:10.319Z",
-    "updatedAt": "2026-12-18T01:53:10.305Z",
+    "generatedAt": "2026-12-18T13:34:06.645Z",
+    "updatedAt": "2026-12-18T13:34:06.636Z",
     "benchmarkAsOf": "2026-12-17",
     "fetchStatus": "partial",
     "rssErrors": [
-      "Maritime Executive: HTTP 404"
+      "Maritime Executive: HTTP 404",
+      "Splash247: HTTP 415"
     ],
     "marketErrors": [
       "bunker-marine: Missing or invalid API key. Include header: Authorization: Token YOUR_API_KEY",
@@ -245,21 +246,21 @@
   "indices": {
     "bdi": {
       "value": 3173,
-      "deltaPct": -0.63,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-17T15:30:18.146Z"
     },
     "capesizeTc": {
       "value": 5012,
-      "deltaPct": -0.42,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-17T15:30:18.366Z"
     },
     "panamaxTc": {
       "value": 2308,
-      "deltaPct": -1.07,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-17T15:30:18.535Z"
@@ -283,7 +284,7 @@
       "summary": "The Port of Los Angeles surpassed 10 million TEUs in just 11 months for the first time, as a record November capped the busiest six-month stretch in its history and...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 16,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/11/ONE-Henry-Hudson-berth-800x450.jpeg",
       "en": {
         "headline": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
@@ -300,97 +301,12 @@
       "summary": "CMA CGM and Fenix Marine Services on Thursday unveiled a proposed $1 billion modernization of the Pier 300 terminal at the Port of Los Angeles that would add a new...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 16,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/CMA-CGM-Image.jpeg",
       "en": {
         "headline": "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles",
         "summary": "CMA CGM and Fenix Marine Services on Thursday unveiled a proposed $1 billion modernization of the Pier 300 terminal at the Port of Los Angeles that would add a new...",
         "source": "gCaptain"
-      }
-    },
-    {
-      "title": "2026: The year shipping monetised mayhem",
-      "link": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/",
-      "pubDate": "Thu, 17 Dec 2026 21:00:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China&#8217;s accession to ",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 4,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Picture-of-the-year-2026.jpg",
-      "en": {
-        "headline": "2026: The year shipping monetised mayhem",
-        "summary": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China&#8217;s accession to ",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Precious Shipping ramps up tanker push",
-      "link": "https://splash247.com/precious-shipping-ramps-up-tanker-push/",
-      "pubDate": "Thu, 17 Dec 2026 20:40:00 +0000",
-      "source": "Splash247",
-      "category": "Dry Bulk",
-      "summary": "Thailand’s Precious Shipping has stepped up its diversification into the tanker market in a big way, snapping up four modern MR product carriers for a combined $182.4m. The Khalid Hashim-led dry bulk owner revealed in a stock exchange filing that it has struck deals for the Chine",
-      "tag": "Dry Bulk",
-      "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2024/11/Khalid-Hashim.jpg",
-      "en": {
-        "headline": "Precious Shipping ramps up tanker push",
-        "summary": "Thailand’s Precious Shipping has stepped up its diversification into the tanker market in a big way, snapping up four modern MR product carriers for a combined $182.4m. The Khalid Hashim-led dry bulk owner revealed in a stock exchange filing that it has struck deals for the Chine",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "BW LPG moves to buy chartered-in VLGC",
-      "link": "https://splash247.com/bw-lpg-moves-to-buy-chartered-in-vlgc/",
-      "pubDate": "Thu, 17 Dec 2026 20:20:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Singapore-based gas shipping giant BW LPG is taking ownership of a chartered-in VLGC in a $74m deal with South Korea’s KSS Line. The Seoul-listed shipowner said that BW LPG Product Services had exercised an early purchase option on an 84,000 cu m gas carrier under a deal worth KR",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Gas-Gabriela-KSS-Line.jpg",
-      "en": {
-        "headline": "BW LPG moves to buy chartered-in VLGC",
-        "summary": "Singapore-based gas shipping giant BW LPG is taking ownership of a chartered-in VLGC in a $74m deal with South Korea’s KSS Line. The Seoul-listed shipowner said that BW LPG Product Services had exercised an early purchase option on an 84,000 cu m gas carrier under a deal worth KR",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Seacon orders $42m chemical tanker pair in China",
-      "link": "https://splash247.com/seacon-orders-42m-chemical-tanker-pair-in-china/",
-      "pubDate": "Thu, 17 Dec 2026 20:00:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Hong Kong-listed Seacon Shipping is adding more chemical tanker tonnage to its fleet with a RMB279m ($41.6m) newbuilding deal in China. The Qingdao-based shipowner&#8217;s Singapore subsidiary has signed contracts with Qidong Jisheng Shipbuilding for two 7,000 dwt chemical and oi",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/06/Seacon.jpg",
-      "en": {
-        "headline": "Seacon orders $42m chemical tanker pair in China",
-        "summary": "Hong Kong-listed Seacon Shipping is adding more chemical tanker tonnage to its fleet with a RMB279m ($41.6m) newbuilding deal in China. The Qingdao-based shipowner&#8217;s Singapore subsidiary has signed contracts with Qidong Jisheng Shipbuilding for two 7,000 dwt chemical and oi",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Former Eagle Bulk chairman lands top boardroom role at Pangaea",
-      "link": "https://splash247.com/former-eagle-bulk-chairman-lands-top-boardroom-role-at-pangaea/",
-      "pubDate": "Thu, 17 Dec 2026 19:30:00 +0000",
-      "source": "Splash247",
-      "category": "Dry Bulk",
-      "summary": "Nasdaq-listed dry bulk shipping and logistics group Pangaea Logistics Solutions has picked shipping finance veteran and former Eagle Bulk Shipping chairman Paul Leand to head its board. The chief executive of maritime investment banking specialist AMA Capital Partners will take o",
-      "tag": "Dry Bulk",
-      "tagClass": "tag-trade",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/03/Pangaea-Logistics-Bulker-sunset.jpg",
-      "en": {
-        "headline": "Former Eagle Bulk chairman lands top boardroom role at Pangaea",
-        "summary": "Nasdaq-listed dry bulk shipping and logistics group Pangaea Logistics Solutions has picked shipping finance veteran and former Eagle Bulk Shipping chairman Paul Leand to head its board. The chief executive of maritime investment banking specialist AMA Capital Partners will take o",
-        "source": "Splash247"
       }
     },
     {
@@ -402,29 +318,12 @@
       "summary": "An&#160;American Heritage&#160;crew member who says she was forced to jump from the riverboat after last month’s tanker collision is suing her employer, American Cruise Lines, along with the tanker’s owner...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 6,
+      "hoursAgo": 18,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/American-Heritage-capsized.jpeg",
       "en": {
         "headline": "American Heritage Crew Member Sues Her Employer After New Orleans Tanker Collision",
         "summary": "An&#160;American Heritage&#160;crew member who says she was forced to jump from the riverboat after last month’s tanker collision is suing her employer, American Cruise Lines, along with the tanker’s owner...",
         "source": "gCaptain"
-      }
-    },
-    {
-      "title": "KSS Line scores $76m charter with Indonesian ammonia producer",
-      "link": "https://splash247.com/kss-line-scores-76m-charter-with-indonesian-ammonia-producer/",
-      "pubDate": "Thu, 17 Dec 2026 19:00:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "South Korean gas carrier owner KSS Line has secured a five-year charter with Indonesian ammonia producer PT Kaltim Parna Industri worth KRW102.53bn ($75.9m). The Seoul-listed company said the contract will run from April 2027 to April 2032, generating annual revenue of about $15.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/05/Gas-Kaiserin-VLGC-KSS-Line.jpg",
-      "en": {
-        "headline": "KSS Line scores $76m charter with Indonesian ammonia producer",
-        "summary": "South Korean gas carrier owner KSS Line has secured a five-year charter with Indonesian ammonia producer PT Kaltim Parna Industri worth KRW102.53bn ($75.9m). The Seoul-listed company said the contract will run from April 2027 to April 2032, generating annual revenue of about $15.",
-        "source": "Splash247"
       }
     },
     {
@@ -436,7 +335,7 @@
       "summary": "The United States has sanctioned a Bahamas-based drug trafficking network that Treasury says used commercial ships and smaller boats to move cocaine, including an alleged trafficker who purchased a large...",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 7,
+      "hoursAgo": 18,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/03/shutterstock_665249254.jpg",
       "en": {
         "headline": "U.S. Sanctions Bahamas Drug Network Accused of Using Commercial Ships to Move Cocaine",
@@ -453,7 +352,7 @@
       "summary": "Norwegian shipping firm Hunter Group ASA has been asked to return a supertanker to Mercuria Energy Group, the latest twist in a financial dispute now worth more than $100 million.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 7,
+      "hoursAgo": 18,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2017/11/shutterstock_639107626.jpg",
       "en": {
         "headline": "Mercuria Demands Tanker Back After Losing Baltic Exchange Court Battle",
@@ -470,7 +369,7 @@
       "summary": "The Indian Navy is participating in search and rescue operations following the December 16 attack on the tanker&#160;Lilac&#160;off Djibouti, with two Indian nationals feared missing and officials issuing differing accounts...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 9,
+      "hoursAgo": 20,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/08/2026-08-03T073334Z_269669342_RC2RQMA1TKMQ_RTRMADP_3_IRAN-CRISIS-SHIPPING-800x518.jpg",
       "en": {
         "headline": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti",
@@ -487,7 +386,7 @@
       "summary": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 9,
+      "hoursAgo": 20,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070638Z_338547315_RC2HZOA5BTXG_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x453.jpg",
       "en": {
         "headline": "Iran Hits at Least Eight Oil Tankers in a Day",
@@ -504,7 +403,7 @@
       "summary": "Australia&#8217;s Port Hedland has completed dredging of a 14-kilometer bypass channel designed to keep lightly loaded ships moving if a grounding blocks part of the main shipping route at one...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 9,
+      "hoursAgo": 21,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2016/05/Aerials_PH-19.jpg",
       "en": {
         "headline": "Port Hedland Completes Bypass to Guard Against Channel Blockages",
@@ -521,7 +420,7 @@
       "summary": "Enterprise Products Partners has abandoned its proposed Sea Port Oil Terminal off Texas, surrendering the federal license for a facility designed to export up to 2 million barrels of crude...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 9,
+      "hoursAgo": 21,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/08/shutterstock_134979962.jpg",
       "en": {
         "headline": "Enterprise Abandons SPOT Offshore Oil Export Project, Surrenders Federal License",
@@ -538,11 +437,45 @@
       "summary": "The European Union has reimposed sanctions on three LNG carriers previously removed from its blacklist after their former owner, Japanese shipping company Mitsui O.S.K. Lines (MOL), assured Brussels they would no longer transport Russian gas.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 11,
+      "hoursAgo": 23,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/05/North-Series-Arc4-LNG.png",
       "en": {
         "headline": "EU Reimposes Sanctions on Three LNG Tankers After Russian Gas Deliveries",
         "summary": "The European Union has reimposed sanctions on three LNG carriers previously removed from its blacklist after their former owner, Japanese shipping company Mitsui O.S.K. Lines (MOL), assured Brussels they would no longer transport Russian gas.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "China and Houthis Traded Red Sea Safe Passage for Arms Parts",
+      "link": "https://gcaptain.com/china-and-houthis-traded-red-sea-safe-passage-for-arms-parts/",
+      "pubDate": "Thu, 17 Dec 2026 13:41:15 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "China agreed to allow further flows of arms components to be shipped to the Tehran-backed Houthis in Yemen in return for safe passage for oil tankers through the Red Sea, according to Western security officials.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 23,
+      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80",
+      "en": {
+        "headline": "China and Houthis Traded Red Sea Safe Passage for Arms Parts",
+        "summary": "China agreed to allow further flows of arms components to be shipped to the Tehran-backed Houthis in Yemen in return for safe passage for oil tankers through the Red Sea, according to Western security officials.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Exxon, TotalEnergies, Santos Approve $14 Billion Investment for Papua LNG Project",
+      "link": "https://gcaptain.com/exxon-totalenergies-santos-approve-14-billion-investment-for-papua-lng-project/",
+      "pubDate": "Thu, 17 Dec 2026 13:38:09 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "ExxonMobil XOM.N, France's TotalEnergiesTTEF.PA and Australia's Santos STO.AX have given final approval for a roughly $14 billion investment in the long-delayed Papua LNG project in Papua New Guinea, the companies said on Thursday.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 23,
+      "imageUrl": "https://images.unsplash.com/photo-1494412574643-7cec40c5a2bf?auto=format&fit=crop&w=800&q=80",
+      "en": {
+        "headline": "Exxon, TotalEnergies, Santos Approve $14 Billion Investment for Papua LNG Project",
+        "summary": "ExxonMobil XOM.N, France's TotalEnergiesTTEF.PA and Australia's Santos STO.AX have given final approval for a roughly $14 billion investment in the long-delayed Papua LNG project in Papua New Guinea, the companies said on Thursday.",
         "source": "gCaptain"
       }
     }
