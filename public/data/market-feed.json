@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T13:56:15.764Z",
-    "updatedAt": "2026-12-17T13:56:15.748Z",
-    "benchmarkAsOf": "2026-12-16",
+    "generatedAt": "2026-12-18T01:53:10.319Z",
+    "updatedAt": "2026-12-18T01:53:10.305Z",
+    "benchmarkAsOf": "2026-12-17",
     "fetchStatus": "partial",
     "rssErrors": [
       "Maritime Executive: HTTP 404"
@@ -18,8 +18,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 17",
-    "updatedLabelKo": "12월 17일"
+    "updatedLabelEn": "Dec 18",
+    "updatedLabelKo": "12월 18일"
   },
   "bunker": {
     "hubs": [
@@ -77,13 +77,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 750,
-        "deltaPct": -3.85,
-        "asOf": "2026-12-16T22:41:11.619Z",
+        "priceUsdMt": 755,
+        "deltaPct": 0.67,
+        "asOf": "2026-12-17T22:41:15.518Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 780,
-        "comparisonAsOf": "2026-12-15T22:41:17.437Z"
+        "previousPriceUsdMt": 750,
+        "comparisonAsOf": "2026-12-16T22:41:11.619Z"
       },
       {
         "port": "Busan",
@@ -91,13 +91,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 560,
-        "deltaPct": -2.61,
-        "asOf": "2026-12-16T22:41:11.540Z",
+        "priceUsdMt": 570,
+        "deltaPct": 1.79,
+        "asOf": "2026-12-17T22:41:15.423Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 575,
-        "comparisonAsOf": "2026-12-15T22:41:17.336Z"
+        "previousPriceUsdMt": 560,
+        "comparisonAsOf": "2026-12-16T22:41:11.540Z"
       },
       {
         "port": "Singapore",
@@ -244,25 +244,25 @@
   },
   "indices": {
     "bdi": {
-      "value": 3193,
-      "deltaPct": 0,
+      "value": 3173,
+      "deltaPct": -0.63,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-16T22:00:12.510Z"
+      "asOf": "2026-12-17T15:30:18.146Z"
     },
     "capesizeTc": {
-      "value": 5033,
-      "deltaPct": 0,
+      "value": 5012,
+      "deltaPct": -0.42,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-16T22:00:12.594Z"
+      "asOf": "2026-12-17T15:30:18.366Z"
     },
     "panamaxTc": {
-      "value": 2333,
-      "deltaPct": 0,
+      "value": 2308,
+      "deltaPct": -1.07,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-16T22:00:12.608Z"
+      "asOf": "2026-12-17T15:30:18.535Z"
     },
     "bdti": {
       "value": 1185,
@@ -275,274 +275,274 @@
   },
   "news": [
     {
-      "title": "Noble jackup lined up for North Sea CO2 well",
-      "link": "https://splash247.com/noble-jackup-lined-up-for-north-sea-co2-well/",
-      "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
-      "source": "Splash247",
-      "category": "Carbon",
-      "summary": "Noble Corporation’s Noble Intrepid jackup is in line for up to 76 days of drilling and testing at the Northern Endurance Partnership’s carbon storage project in the UK sector of the southern North Sea. An environmental screening decision issued on December 16 names the rig for th",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/12/Noble-Intrepid.jpg",
-      "en": {
-        "headline": "Noble jackup lined up for North Sea CO2 well",
-        "summary": "Noble Corporation’s Noble Intrepid jackup is in line for up to 76 days of drilling and testing at the Northern Endurance Partnership’s carbon storage project in the UK sector of the southern North Sea. An environmental screening decision issued on December 16 names the rig for th",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Wood secures fresh work on three Irish Sea gas fields",
-      "link": "https://splash247.com/wood-secures-fresh-work-on-three-irish-sea-gas-fields/",
-      "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
-      "source": "Splash247",
+      "title": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
+      "link": "https://gcaptain.com/port-of-los-angeles-tops-10-million-teus-as-record-cargo-surge-rolls-on/",
+      "pubDate": "Thu, 17 Dec 2026 21:32:50 +0000",
+      "source": "gCaptain",
       "category": "Trade",
-      "summary": "Aberdeen-based engineering contractor Wood has secured a $68m deal from Spirit Energy covering three gas fields in the East Irish Sea and the terminal that processes their output. The three-year award covers North Morecambe, South Morecambe and Rhyl, as well as the Barrow Gas Ter",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 1,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2024/05/Wood-workers.jpg",
-      "en": {
-        "headline": "Wood secures fresh work on three Irish Sea gas fields",
-        "summary": "Aberdeen-based engineering contractor Wood has secured a $68m deal from Spirit Energy covering three gas fields in the East Irish Sea and the terminal that processes their output. The three-year award covers North Morecambe, South Morecambe and Rhyl, as well as the Barrow Gas Ter",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Eastern Pacific linked to Wallenius Wilhelmsen’s six-ship deal",
-      "link": "https://splash247.com/eastern-pacific-linked-to-wallenius-wilhelmsens-six-ship-deal/",
-      "pubDate": "Thu, 17 Dec 2026 11:26:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Idan Ofer-controlled Eastern Pacific Shipping (EPS) has emerged as the counterparty behind Norwegian car carrier giant Wallenius Wilhelmsen’s latest fleet expansion deal involving six newbuilds. The Singapore-based shipowner has been linked to the sale of three 7,050 ceu vessels ",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 2,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/06/Wallenius-Wilhelmsen.jpg",
-      "en": {
-        "headline": "Eastern Pacific linked to Wallenius Wilhelmsen’s six-ship deal",
-        "summary": "Idan Ofer-controlled Eastern Pacific Shipping (EPS) has emerged as the counterparty behind Norwegian car carrier giant Wallenius Wilhelmsen’s latest fleet expansion deal involving six newbuilds. The Singapore-based shipowner has been linked to the sale of three 7,050 ceu vessels ",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Shell taps Halliburton for Malaysian deepwater expansion",
-      "link": "https://splash247.com/shell-taps-halliburton-for-malaysian-deepwater-expansion/",
-      "pubDate": "Thu, 17 Dec 2026 11:00:00 +0000",
-      "source": "Splash247",
-      "category": "Bunker",
-      "summary": "US oilfield services giant Halliburton has landed a multi-year contract from Shell for the third phase of the Malikai deepwater development offshore Malaysia. Sabah Shell Petroleum has picked Halliburton to supply well completion systems and sand control equipment, with engineeri",
-      "tag": "Bunker",
-      "tagClass": "",
-      "hoursAgo": 2,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2024/04/Halliburton.jpg",
-      "en": {
-        "headline": "Shell taps Halliburton for Malaysian deepwater expansion",
-        "summary": "US oilfield services giant Halliburton has landed a multi-year contract from Shell for the third phase of the Malikai deepwater development offshore Malaysia. Sabah Shell Petroleum has picked Halliburton to supply well completion systems and sand control equipment, with engineeri",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Nordic American Tankers pockets more than $100m for 16-year-old suezmax",
-      "link": "https://splash247.com/nordic-american-tankers-pockets-more-than-100m-for-16-year-old-suezmax/",
-      "pubDate": "Thu, 17 Dec 2026 10:40:00 +0000",
-      "source": "Splash247",
-      "category": "Carbon",
-      "summary": "Herbjørn Hansson-led Nordic American Tankers (NAT) has netted more than $100m from the sale of a 16-year-old suezmax, providing another striking illustration of the strength of the secondhand tanker market. The New York-listed owner revealed that the 2010-built Nordic Vega had ch",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 3,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Nordic-Vega-suezmax-Brian-Kushner-Marine-Traffic.jpg",
-      "en": {
-        "headline": "Nordic American Tankers pockets more than $100m for 16-year-old suezmax",
-        "summary": "Herbjørn Hansson-led Nordic American Tankers (NAT) has netted more than $100m from the sale of a 16-year-old suezmax, providing another striking illustration of the strength of the secondhand tanker market. The New York-listed owner revealed that the 2010-built Nordic Vega had ch",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Alberta Shipmanagement adds ultramax to Japanese orderbook",
-      "link": "https://splash247.com/alberta-shipmanagement-adds-ultramax-to-japanese-orderbook/",
-      "pubDate": "Thu, 17 Dec 2026 10:16:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Nicholas Inglessis-led Alberta Shipmanagement has added dry bulk tonnage to its newbuilding programme with an ultramax order in Japan. The Athens-based owner has revealed a 64,000 dwt bulker on order at Imabari Shipbuilding, with delivery scheduled for February 2028. No price has",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 3,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2025/06/Imabari-shipyard-DryDel-Shipping.jpg",
-      "en": {
-        "headline": "Alberta Shipmanagement adds ultramax to Japanese orderbook",
-        "summary": "Nicholas Inglessis-led Alberta Shipmanagement has added dry bulk tonnage to its newbuilding programme with an ultramax order in Japan. The Athens-based owner has revealed a 64,000 dwt bulker on order at Imabari Shipbuilding, with delivery scheduled for February 2028. No price has",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "CMA CGM&#8217;s CEVA strikes triple acquisition deal in Chile",
-      "link": "https://splash247.com/cma-cgms-ceva-strikes-triple-acquisition-deal-in-chile/",
-      "pubDate": "Thu, 17 Dec 2026 09:49:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "CMA CGM&#8217;s logistics arm CEVA is expanding its automotive transport business in Latin America through a string of acquisitions in Chile. The French shipping giant&#8217;s subsidiary has bought out its partners in Transauto BSM Logística, acquiring the remaining 50% of the jo",
+      "summary": "The Port of Los Angeles surpassed 10 million TEUs in just 11 months for the first time, as a record November capped the busiest six-month stretch in its history and...",
       "tag": "Trade",
       "tagClass": "tag-trade",
       "hoursAgo": 4,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/CMA-CGM-car-carrier.jpg",
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/11/ONE-Henry-Hudson-berth-800x450.jpeg",
       "en": {
-        "headline": "CMA CGM&#8217;s CEVA strikes triple acquisition deal in Chile",
-        "summary": "CMA CGM&#8217;s logistics arm CEVA is expanding its automotive transport business in Latin America through a string of acquisitions in Chile. The French shipping giant&#8217;s subsidiary has bought out its partners in Transauto BSM Logística, acquiring the remaining 50% of the jo",
+        "headline": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
+        "summary": "The Port of Los Angeles surpassed 10 million TEUs in just 11 months for the first time, as a record November capped the busiest six-month stretch in its history and...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles",
+      "link": "https://gcaptain.com/cma-cgm-unveils-1-billion-plan-to-expand-pier-300-at-port-of-los-angeles/",
+      "pubDate": "Thu, 17 Dec 2026 21:17:05 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "CMA CGM and Fenix Marine Services on Thursday unveiled a proposed $1 billion modernization of the Pier 300 terminal at the Port of Los Angeles that would add a new...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/CMA-CGM-Image.jpeg",
+      "en": {
+        "headline": "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles",
+        "summary": "CMA CGM and Fenix Marine Services on Thursday unveiled a proposed $1 billion modernization of the Pier 300 terminal at the Port of Los Angeles that would add a new...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "2026: The year shipping monetised mayhem",
+      "link": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/",
+      "pubDate": "Thu, 17 Dec 2026 21:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China&#8217;s accession to ",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Picture-of-the-year-2026.jpg",
+      "en": {
+        "headline": "2026: The year shipping monetised mayhem",
+        "summary": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China&#8217;s accession to ",
         "source": "Splash247"
       }
     },
     {
-      "title": "Golar frees up $472m in $960m FLNG refinancing",
-      "link": "https://splash247.com/golar-frees-up-472m-in-960m-flng-refinancing/",
-      "pubDate": "Thu, 17 Dec 2026 09:30:00 +0000",
+      "title": "Precious Shipping ramps up tanker push",
+      "link": "https://splash247.com/precious-shipping-ramps-up-tanker-push/",
+      "pubDate": "Thu, 17 Dec 2026 20:40:00 +0000",
+      "source": "Splash247",
+      "category": "Dry Bulk",
+      "summary": "Thailand’s Precious Shipping has stepped up its diversification into the tanker market in a big way, snapping up four modern MR product carriers for a combined $182.4m. The Khalid Hashim-led dry bulk owner revealed in a stock exchange filing that it has struck deals for the Chine",
+      "tag": "Dry Bulk",
+      "tagClass": "tag-trade",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2024/11/Khalid-Hashim.jpg",
+      "en": {
+        "headline": "Precious Shipping ramps up tanker push",
+        "summary": "Thailand’s Precious Shipping has stepped up its diversification into the tanker market in a big way, snapping up four modern MR product carriers for a combined $182.4m. The Khalid Hashim-led dry bulk owner revealed in a stock exchange filing that it has struck deals for the Chine",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "BW LPG moves to buy chartered-in VLGC",
+      "link": "https://splash247.com/bw-lpg-moves-to-buy-chartered-in-vlgc/",
+      "pubDate": "Thu, 17 Dec 2026 20:20:00 +0000",
       "source": "Splash247",
       "category": "S&P",
-      "summary": "Golar LNG has closed a $960m refinancing of its floating liquefied natural gas (FLNG) unit Hilli, unlocking around $472m in cash as it presses ahead with its fleet expansion programme. The Nasdaq-listed company has reworked its existing sale-and-leaseback arrangement with an affi",
+      "summary": "Singapore-based gas shipping giant BW LPG is taking ownership of a chartered-in VLGC in a $74m deal with South Korea’s KSS Line. The Seoul-listed shipowner said that BW LPG Product Services had exercised an early purchase option on an 84,000 cu m gas carrier under a deal worth KR",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 4,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/02/Hilli-FLNG.jpg",
-      "en": {
-        "headline": "Golar frees up $472m in $960m FLNG refinancing",
-        "summary": "Golar LNG has closed a $960m refinancing of its floating liquefied natural gas (FLNG) unit Hilli, unlocking around $472m in cash as it presses ahead with its fleet expansion programme. The Nasdaq-listed company has reworked its existing sale-and-leaseback arrangement with an affi",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "TP ICAP swoops for IFCHOR Galbraiths in major shipbroking takeover",
-      "link": "https://splash247.com/tp-icap-swoops-for-ifchor-galbraiths-in-major-shipbroking-takeover/",
-      "pubDate": "Thu, 17 Dec 2026 08:10:46 +0000",
-      "source": "Splash247",
-      "category": "Carbon",
-      "summary": "London-listed financial markets group TP ICAP has agreed to acquire global shipbroker IFCHOR Galbraiths, marking another major consolidation move in the international shipbroking sector. The Swiss-headquartered brokerage operates from 26 offices worldwide, covering dry bulk, tank",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
       "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/04/IFCHOR-Galbraiths.jpg",
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Gas-Gabriela-KSS-Line.jpg",
       "en": {
-        "headline": "TP ICAP swoops for IFCHOR Galbraiths in major shipbroking takeover",
-        "summary": "London-listed financial markets group TP ICAP has agreed to acquire global shipbroker IFCHOR Galbraiths, marking another major consolidation move in the international shipbroking sector. The Swiss-headquartered brokerage operates from 26 offices worldwide, covering dry bulk, tank",
+        "headline": "BW LPG moves to buy chartered-in VLGC",
+        "summary": "Singapore-based gas shipping giant BW LPG is taking ownership of a chartered-in VLGC in a $74m deal with South Korea’s KSS Line. The Seoul-listed shipowner said that BW LPG Product Services had exercised an early purchase option on an 84,000 cu m gas carrier under a deal worth KR",
         "source": "Splash247"
       }
     },
     {
-      "title": "Middle East shipping crisis deepens with tanker sinking and missing crews",
-      "link": "https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews/",
-      "pubDate": "Thu, 17 Dec 2026 08:00:39 +0000",
+      "title": "Seacon orders $42m chemical tanker pair in China",
+      "link": "https://splash247.com/seacon-orders-42m-chemical-tanker-pair-in-china/",
+      "pubDate": "Thu, 17 Dec 2026 20:00:00 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Hong Kong-listed Seacon Shipping is adding more chemical tanker tonnage to its fleet with a RMB279m ($41.6m) newbuilding deal in China. The Qingdao-based shipowner&#8217;s Singapore subsidiary has signed contracts with Qidong Jisheng Shipbuilding for two 7,000 dwt chemical and oi",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/06/Seacon.jpg",
+      "en": {
+        "headline": "Seacon orders $42m chemical tanker pair in China",
+        "summary": "Hong Kong-listed Seacon Shipping is adding more chemical tanker tonnage to its fleet with a RMB279m ($41.6m) newbuilding deal in China. The Qingdao-based shipowner&#8217;s Singapore subsidiary has signed contracts with Qidong Jisheng Shipbuilding for two 7,000 dwt chemical and oi",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Former Eagle Bulk chairman lands top boardroom role at Pangaea",
+      "link": "https://splash247.com/former-eagle-bulk-chairman-lands-top-boardroom-role-at-pangaea/",
+      "pubDate": "Thu, 17 Dec 2026 19:30:00 +0000",
+      "source": "Splash247",
+      "category": "Dry Bulk",
+      "summary": "Nasdaq-listed dry bulk shipping and logistics group Pangaea Logistics Solutions has picked shipping finance veteran and former Eagle Bulk Shipping chairman Paul Leand to head its board. The chief executive of maritime investment banking specialist AMA Capital Partners will take o",
+      "tag": "Dry Bulk",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/03/Pangaea-Logistics-Bulker-sunset.jpg",
+      "en": {
+        "headline": "Former Eagle Bulk chairman lands top boardroom role at Pangaea",
+        "summary": "Nasdaq-listed dry bulk shipping and logistics group Pangaea Logistics Solutions has picked shipping finance veteran and former Eagle Bulk Shipping chairman Paul Leand to head its board. The chief executive of maritime investment banking specialist AMA Capital Partners will take o",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "American Heritage Crew Member Sues Her Employer After New Orleans Tanker Collision",
+      "link": "https://gcaptain.com/american-heritage-crew-member-sues-her-employer-after-new-orleans-tanker-collision/",
+      "pubDate": "Thu, 17 Dec 2026 19:03:05 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "An&#160;American Heritage&#160;crew member who says she was forced to jump from the riverboat after last month’s tanker collision is suing her employer, American Cruise Lines, along with the tanker’s owner...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/American-Heritage-capsized.jpeg",
+      "en": {
+        "headline": "American Heritage Crew Member Sues Her Employer After New Orleans Tanker Collision",
+        "summary": "An&#160;American Heritage&#160;crew member who says she was forced to jump from the riverboat after last month’s tanker collision is suing her employer, American Cruise Lines, along with the tanker’s owner...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "KSS Line scores $76m charter with Indonesian ammonia producer",
+      "link": "https://splash247.com/kss-line-scores-76m-charter-with-indonesian-ammonia-producer/",
+      "pubDate": "Thu, 17 Dec 2026 19:00:00 +0000",
       "source": "Splash247",
       "category": "Trade",
-      "summary": "A Saudi-linked tanker has been sunk off Djibouti, leaving four seafarers missing, as a fresh wave of attacks on commercial shipping spreads across the Persian Gulf and Gulf of Oman. The Dominica-flagged, 5,581 gt Lilac, built in 2009, was struck by an unidentified projectile yest",
+      "summary": "South Korean gas carrier owner KSS Line has secured a five-year charter with Indonesian ammonia producer PT Kaltim Parna Industri worth KRW102.53bn ($75.9m). The Seoul-listed company said the contract will run from April 2027 to April 2032, generating annual revenue of about $15.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/03/US-Navy-Epic-Fury-Iran.jpeg",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/05/Gas-Kaiserin-VLGC-KSS-Line.jpg",
       "en": {
-        "headline": "Middle East shipping crisis deepens with tanker sinking and missing crews",
-        "summary": "A Saudi-linked tanker has been sunk off Djibouti, leaving four seafarers missing, as a fresh wave of attacks on commercial shipping spreads across the Persian Gulf and Gulf of Oman. The Dominica-flagged, 5,581 gt Lilac, built in 2009, was struck by an unidentified projectile yest",
+        "headline": "KSS Line scores $76m charter with Indonesian ammonia producer",
+        "summary": "South Korean gas carrier owner KSS Line has secured a five-year charter with Indonesian ammonia producer PT Kaltim Parna Industri worth KRW102.53bn ($75.9m). The Seoul-listed company said the contract will run from April 2027 to April 2032, generating annual revenue of about $15.",
         "source": "Splash247"
       }
     },
     {
-      "title": "Maersk Upgrades U.S.-Flag Fleet With Larger, Newer Ships",
-      "link": "https://gcaptain.com/maersk-upgrades-u-s-flag-fleet-with-larger-newer-ships/",
-      "pubDate": "Wed, 16 Dec 2026 22:05:23 +0000",
+      "title": "U.S. Sanctions Bahamas Drug Network Accused of Using Commercial Ships to Move Cocaine",
+      "link": "https://gcaptain.com/u-s-sanctions-bahamas-drug-network-accused-of-using-commercial-ships-to-move-cocaine/",
+      "pubDate": "Thu, 17 Dec 2026 18:50:22 +0000",
       "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Maersk is replacing older, smaller ships on its U.S.-flag MECL service with larger, newer vessels, increasing cargo capacity on a route connecting the United States with the Mediterranean, Middle East...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 15,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/02/2023-02-20T081736Z_1947939712_RC29UY9ACLOV_RTRMADP_3_MAERSK-RUSSIA.jpg",
+      "category": "S&P",
+      "summary": "The United States has sanctioned a Bahamas-based drug trafficking network that Treasury says used commercial ships and smaller boats to move cocaine, including an alleged trafficker who purchased a large...",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/03/shutterstock_665249254.jpg",
       "en": {
-        "headline": "Maersk Upgrades U.S.-Flag Fleet With Larger, Newer Ships",
-        "summary": "Maersk is replacing older, smaller ships on its U.S.-flag MECL service with larger, newer vessels, increasing cargo capacity on a route connecting the United States with the Mediterranean, Middle East...",
+        "headline": "U.S. Sanctions Bahamas Drug Network Accused of Using Commercial Ships to Move Cocaine",
+        "summary": "The United States has sanctioned a Bahamas-based drug trafficking network that Treasury says used commercial ships and smaller boats to move cocaine, including an alleged trafficker who purchased a large...",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Georgia Ports Orders Four More Giant Cranes for Savannah’s Ocean Terminal",
-      "link": "https://gcaptain.com/georgia-ports-orders-four-more-giant-cranes-for-savannahs-ocean-terminal/",
-      "pubDate": "Wed, 16 Dec 2026 19:09:37 +0000",
+      "title": "Mercuria Demands Tanker Back After Losing Baltic Exchange Court Battle",
+      "link": "https://gcaptain.com/mercuria-demands-tanker-back-after-losing-baltic-exchange-court-battle/",
+      "pubDate": "Thu, 17 Dec 2026 18:48:05 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "Georgia Ports Authority has ordered four additional electric ship-to-shore cranes from Finland’s Konecranes for Savannah’s Ocean Terminal, expanding its ability to work large containerships as a $1.6 billion redevelopment moves...",
+      "summary": "Norwegian shipping firm Hunter Group ASA has been asked to return a supertanker to Mercuria Energy Group, the latest twist in a financial dispute now worth more than $100 million.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/261216-Garden-City-Terminal-FOR-RELEASE.jpg",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2017/11/shutterstock_639107626.jpg",
       "en": {
-        "headline": "Georgia Ports Orders Four More Giant Cranes for Savannah’s Ocean Terminal",
-        "summary": "Georgia Ports Authority has ordered four additional electric ship-to-shore cranes from Finland’s Konecranes for Savannah’s Ocean Terminal, expanding its ability to work large containerships as a $1.6 billion redevelopment moves...",
+        "headline": "Mercuria Demands Tanker Back After Losing Baltic Exchange Court Battle",
+        "summary": "Norwegian shipping firm Hunter Group ASA has been asked to return a supertanker to Mercuria Energy Group, the latest twist in a financial dispute now worth more than $100 million.",
         "source": "gCaptain"
       }
     },
     {
-      "title": "UK Vows to Keep Smyrtos Detained to Raise Cost of Russian Oil Trade",
-      "link": "https://gcaptain.com/uk-vows-to-keep-smyrtos-detained-to-raise-cost-of-russian-oil-trade/",
-      "pubDate": "Wed, 16 Dec 2026 18:46:02 +0000",
+      "title": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti",
+      "link": "https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti/",
+      "pubDate": "Thu, 17 Dec 2026 16:40:10 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "Britain will continue holding the shadow fleet tanker Smyrtos, Transport Secretary Heidi Alexander said, estimating that six months of detention have cost its owners £24 million in lost earnings.  In a&#160;written...",
+      "summary": "The Indian Navy is participating in search and rescue operations following the December 16 attack on the tanker&#160;Lilac&#160;off Djibouti, with two Indian nationals feared missing and officials issuing differing accounts...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 19,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/Smyrtos-seizure-UK-800x533.jpeg",
-      "en": {
-        "headline": "UK Vows to Keep Smyrtos Detained to Raise Cost of Russian Oil Trade",
-        "summary": "Britain will continue holding the shadow fleet tanker Smyrtos, Transport Secretary Heidi Alexander said, estimating that six months of detention have cost its owners £24 million in lost earnings.  In a&#160;written...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "U.S. Center for Maritime Innovation Convenes Regulators and Stakeholders to Derisk Approval Pathways for Maritime Advanced Nuclear Applications",
-      "link": "https://gcaptain.com/u-s-center-for-maritime-innovation-convenes-regulators-and-stakeholders-to-derisk-approval-pathways-for-maritime-advanced-nuclear-applications/",
-      "pubDate": "Wed, 16 Dec 2026 18:18:49 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "From&#160;November 17–19, the Maritime Administration through the U.S. Center for Maritime Innovation (USCMI) held an Interactive Exercise to Derisk Regulatory Approval Pathways for Maritime Advanced Nuclear Applications. The three-day event...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 19,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/USCMI-NR-Generic-1.jpg",
-      "en": {
-        "headline": "U.S. Center for Maritime Innovation Convenes Regulators and Stakeholders to Derisk Approval Pathways for Maritime Advanced Nuclear Applications",
-        "summary": "From&#160;November 17–19, the Maritime Administration through the U.S. Center for Maritime Innovation (USCMI) held an Interactive Exercise to Derisk Regulatory Approval Pathways for Maritime Advanced Nuclear Applications. The three-day event...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
-      "link": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
-      "pubDate": "Wed, 16 Dec 2026 17:29:11 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "A tanker sank after being struck by an unidentified projectile off Djibouti on Wednesday, with multiple casualties reported, the United Kingdom Maritime Trade Operations (UKMTO) said. UKMTO said a verified...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 20,
+      "hoursAgo": 9,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/08/2026-08-03T073334Z_269669342_RC2RQMA1TKMQ_RTRMADP_3_IRAN-CRISIS-SHIPPING-800x518.jpg",
       "en": {
-        "headline": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
-        "summary": "A tanker sank after being struck by an unidentified projectile off Djibouti on Wednesday, with multiple casualties reported, the United Kingdom Maritime Trade Operations (UKMTO) said. UKMTO said a verified...",
+        "headline": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti",
+        "summary": "The Indian Navy is participating in search and rescue operations following the December 16 attack on the tanker&#160;Lilac&#160;off Djibouti, with two Indian nationals feared missing and officials issuing differing accounts...",
         "source": "gCaptain"
       }
     },
     {
-      "title": "Italy&#8217;s Shipyard Ports Seen as Natural Sites for Nuclear Reactors, Minister Says",
-      "link": "https://gcaptain.com/italys-shipyard-ports-seen-as-natural-sites-for-nuclear-reactors-minister-says/",
-      "pubDate": "Wed, 16 Dec 2026 17:06:53 +0000",
+      "title": "Iran Hits at Least Eight Oil Tankers in a Day",
+      "link": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
+      "pubDate": "Thu, 17 Dec 2026 16:37:34 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "Ports with shipyards and large industrial zones could be among locations chosen to host new nuclear reactors as Italy aims to revive atomic power generation after nearly four decades, Energy Minister Gilberto Pichetto Fratin told Reuters on Wednesday.",
+      "summary": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 20,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/04/2026-04-10T071356Z_2054090774_RC2RWM5Z6Z2W_RTRMADP_3_BELGIUM-PORT-ACCIDENT-OIL-800x545.jpg",
+      "hoursAgo": 9,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070638Z_338547315_RC2HZOA5BTXG_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x453.jpg",
       "en": {
-        "headline": "Italy&#8217;s Shipyard Ports Seen as Natural Sites for Nuclear Reactors, Minister Says",
-        "summary": "Ports with shipyards and large industrial zones could be among locations chosen to host new nuclear reactors as Italy aims to revive atomic power generation after nearly four decades, Energy Minister Gilberto Pichetto Fratin told Reuters on Wednesday.",
+        "headline": "Iran Hits at Least Eight Oil Tankers in a Day",
+        "summary": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Port Hedland Completes Bypass to Guard Against Channel Blockages",
+      "link": "https://gcaptain.com/port-hedland-completes-bypass-to-guard-against-channel-blockages/",
+      "pubDate": "Thu, 17 Dec 2026 16:23:42 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Australia&#8217;s Port Hedland has completed dredging of a 14-kilometer bypass channel designed to keep lightly loaded ships moving if a grounding blocks part of the main shipping route at one...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 9,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2016/05/Aerials_PH-19.jpg",
+      "en": {
+        "headline": "Port Hedland Completes Bypass to Guard Against Channel Blockages",
+        "summary": "Australia&#8217;s Port Hedland has completed dredging of a 14-kilometer bypass channel designed to keep lightly loaded ships moving if a grounding blocks part of the main shipping route at one...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Enterprise Abandons SPOT Offshore Oil Export Project, Surrenders Federal License",
+      "link": "https://gcaptain.com/enterprise-abandons-spot-offshore-oil-export-project-surrenders-federal-license/",
+      "pubDate": "Thu, 17 Dec 2026 16:13:46 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Enterprise Products Partners has abandoned its proposed Sea Port Oil Terminal off Texas, surrendering the federal license for a facility designed to export up to 2 million barrels of crude...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 9,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/08/shutterstock_134979962.jpg",
+      "en": {
+        "headline": "Enterprise Abandons SPOT Offshore Oil Export Project, Surrenders Federal License",
+        "summary": "Enterprise Products Partners has abandoned its proposed Sea Port Oil Terminal off Texas, surrendering the federal license for a facility designed to export up to 2 million barrels of crude...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "EU Reimposes Sanctions on Three LNG Tankers After Russian Gas Deliveries",
+      "link": "https://gcaptain.com/eu-reimposes-sanctions-on-three-lng-tankers-after-russian-gas-deliveries/",
+      "pubDate": "Thu, 17 Dec 2026 14:13:44 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The European Union has reimposed sanctions on three LNG carriers previously removed from its blacklist after their former owner, Japanese shipping company Mitsui O.S.K. Lines (MOL), assured Brussels they would no longer transport Russian gas.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 11,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/05/North-Series-Arc4-LNG.png",
+      "en": {
+        "headline": "EU Reimposes Sanctions on Three LNG Tankers After Russian Gas Deliveries",
+        "summary": "The European Union has reimposed sanctions on three LNG carriers previously removed from its blacklist after their former owner, Japanese shipping company Mitsui O.S.K. Lines (MOL), assured Brussels they would no longer transport Russian gas.",
         "source": "gCaptain"
       }
     }
