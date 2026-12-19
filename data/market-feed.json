@@ -1,12 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T13:34:06.645Z",
-    "updatedAt": "2026-12-18T13:34:06.636Z",
-    "benchmarkAsOf": "2026-12-17",
+    "generatedAt": "2026-12-19T01:49:42.003Z",
+    "updatedAt": "2026-12-19T01:49:41.993Z",
+    "benchmarkAsOf": "2026-12-18",
     "fetchStatus": "partial",
     "rssErrors": [
-      "Maritime Executive: HTTP 404",
-      "Splash247: HTTP 415"
+      "Maritime Executive: HTTP 404"
     ],
     "marketErrors": [
       "bunker-marine: Missing or invalid API key. Include header: Authorization: Token YOUR_API_KEY",
@@ -19,8 +18,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 18",
-    "updatedLabelKo": "12월 18일"
+    "updatedLabelEn": "Dec 19",
+    "updatedLabelKo": "12월 19일"
   },
   "bunker": {
     "hubs": [
@@ -78,13 +77,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 755,
-        "deltaPct": 0.67,
-        "asOf": "2026-12-17T22:41:15.518Z",
+        "priceUsdMt": 780,
+        "deltaPct": 3.31,
+        "asOf": "2026-12-18T22:41:24.585Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 750,
-        "comparisonAsOf": "2026-12-16T22:41:11.619Z"
+        "previousPriceUsdMt": 755,
+        "comparisonAsOf": "2026-12-17T22:41:15.518Z"
       },
       {
         "port": "Busan",
@@ -92,13 +91,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 570,
-        "deltaPct": 1.79,
-        "asOf": "2026-12-17T22:41:15.423Z",
+        "priceUsdMt": 590,
+        "deltaPct": 3.51,
+        "asOf": "2026-12-18T22:41:24.539Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 560,
-        "comparisonAsOf": "2026-12-16T22:41:11.540Z"
+        "previousPriceUsdMt": 570,
+        "comparisonAsOf": "2026-12-17T22:41:15.423Z"
       },
       {
         "port": "Singapore",
@@ -245,25 +244,25 @@
   },
   "indices": {
     "bdi": {
-      "value": 3173,
-      "deltaPct": 0,
+      "value": 3172,
+      "deltaPct": -0.03,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-17T15:30:18.146Z"
+      "asOf": "2026-12-18T14:49:19.499Z"
     },
     "capesizeTc": {
-      "value": 5012,
-      "deltaPct": 0,
+      "value": 5045,
+      "deltaPct": 0.66,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-17T15:30:18.366Z"
+      "asOf": "2026-12-18T14:49:19.597Z"
     },
     "panamaxTc": {
-      "value": 2308,
-      "deltaPct": 0,
+      "value": 2289,
+      "deltaPct": -0.82,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-17T15:30:18.535Z"
+      "asOf": "2026-12-18T14:49:19.736Z"
     },
     "bdti": {
       "value": 1185,
@@ -276,207 +275,275 @@
   },
   "news": [
     {
-      "title": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
-      "link": "https://gcaptain.com/port-of-los-angeles-tops-10-million-teus-as-record-cargo-surge-rolls-on/",
-      "pubDate": "Thu, 17 Dec 2026 21:32:50 +0000",
+      "title": "COSCO Approves Construction of Nine Giant Car Carriers",
+      "link": "https://gcaptain.com/cosco-approves-construction-of-nine-giant-car-carriers/",
+      "pubDate": "Fri, 18 Dec 2026 19:04:22 +0000",
       "source": "gCaptain",
       "category": "Trade",
-      "summary": "The Port of Los Angeles surpassed 10 million TEUs in just 11 months for the first time, as a record November capped the busiest six-month stretch in its history and...",
+      "summary": "COSCO Shipping Specialized Carriers has approved plans to build nine LNG dual-fuel car carriers, each capable of transporting 11,000 vehicles, in an investment of up to 8.1 billion yuan. Guangzhou...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2017/01/COSCO.jpg",
+      "en": {
+        "headline": "COSCO Approves Construction of Nine Giant Car Carriers",
+        "summary": "COSCO Shipping Specialized Carriers has approved plans to build nine LNG dual-fuel car carriers, each capable of transporting 11,000 vehicles, in an investment of up to 8.1 billion yuan. Guangzhou...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
+      "link": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges/",
+      "pubDate": "Fri, 18 Dec 2026 18:59:29 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Greek shipmanager Interunity Management Company was fined $2 million and placed on four years’ probation Thursday after pleading guilty to concealing oily waste discharges from the tanker&#160;Symi, the U.S. Justice...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/01/shutterstock_49551571.jpg",
+      "en": {
+        "headline": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
+        "summary": "Greek shipmanager Interunity Management Company was fined $2 million and placed on four years’ probation Thursday after pleading guilty to concealing oily waste discharges from the tanker&#160;Symi, the U.S. Justice...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Rheinmetall Eyes Tampa Frigate Shipyard, Contingent on U.S. Navy Selection",
+      "link": "https://gcaptain.com/rheinmetall-eyes-tampa-frigate-shipyard-contingent-on-u-s-navy-selection/",
+      "pubDate": "Fri, 18 Dec 2026 18:49:19 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "American Rheinmetall and Port Tampa Bay announced an agreement Friday to pursue a new Florida shipyard for GMF140 frigates, with development dependent on procurement decisions and the design’s selection by...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/Tampa-Port-Rendering2-1600x893-1.jpg",
+      "en": {
+        "headline": "Rheinmetall Eyes Tampa Frigate Shipyard, Contingent on U.S. Navy Selection",
+        "summary": "American Rheinmetall and Port Tampa Bay announced an agreement Friday to pursue a new Florida shipyard for GMF140 frigates, with development dependent on procurement decisions and the design’s selection by...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
+      "link": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/",
+      "pubDate": "Fri, 18 Dec 2026 17:06:54 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "(Bloomberg) &#8212; The cost of insuring tankers to haul oil cargoes from the Persian Gulf is rising from already-elevated levels as Iran widens attacks on vessels in the region.  War...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/05/2026-05-22T121323Z_1819482205_RC26ELATGE3R_RTRMADP_3_IRAN-CRISIS-800x533.jpg",
+      "en": {
+        "headline": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
+        "summary": "(Bloomberg) &#8212; The cost of insuring tankers to haul oil cargoes from the Persian Gulf is rising from already-elevated levels as Iran widens attacks on vessels in the region.  War...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "EU Naval Forces Board Second Sanctioned Tanker in Gulf of Aden",
+      "link": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/",
+      "pubDate": "Fri, 18 Dec 2026 17:00:56 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "European Union naval forces boarded the sanctioned tanker MD Miranda in the Gulf of Aden on December 16 and confirmed it was operating without nationality, marking Operation Atalanta’s second flag-verification boarding this...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/20261217-FVB-3-800x534.jpg",
+      "en": {
+        "headline": "EU Naval Forces Board Second Sanctioned Tanker in Gulf of Aden",
+        "summary": "European Union naval forces boarded the sanctioned tanker MD Miranda in the Gulf of Aden on December 16 and confirmed it was operating without nationality, marking Operation Atalanta’s second flag-verification boarding this...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Gulf Shipping Attacks Reach Wartime High",
+      "link": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
+      "pubDate": "Fri, 18 Dec 2026 16:37:20 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Iranian attacks on merchant shipping in the Gulf have reached their highest intensity since the war began, according to Orbital Risk Intelligence, with 14 ships struck over four days and...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 9,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-800x467.jpg",
+      "en": {
+        "headline": "Gulf Shipping Attacks Reach Wartime High",
+        "summary": "Iranian attacks on merchant shipping in the Gulf have reached their highest intensity since the war began, according to Orbital Risk Intelligence, with 14 ships struck over four days and...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships",
+      "link": "https://gcaptain.com/fincantieri-wins-1-2-billion-contract-to-build-four-u-s-navy-landing-ships/",
+      "pubDate": "Fri, 18 Dec 2026 16:22:31 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Fincantieri Marine Group has won a contract worth approximately $1.2 billion to build four landing ships for the U.S. Navy, securing the lead shipyard role in a program that could...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 9,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/10/LSM-larger.jpg",
+      "en": {
+        "headline": "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships",
+        "summary": "Fincantieri Marine Group has won a contract worth approximately $1.2 billion to build four landing ships for the U.S. Navy, securing the lead shipyard role in a program that could...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
+      "link": "https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/",
+      "pubDate": "Fri, 18 Dec 2026 13:44:26 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Europe is about to cut off its second-largest source of liquefied natural gas at a particularly precarious moment, with gas reserves running low, energy bills set to rise and the coldest months of winter still ahead.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 12,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/05/Eduard-Toll-Arc7-800x508.png",
+      "en": {
+        "headline": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
+        "summary": "Europe is about to cut off its second-largest source of liquefied natural gas at a particularly precarious moment, with gas reserves running low, energy bills set to rise and the coldest months of winter still ahead.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Eight Nations Discuss Shipping Security in Berlin",
+      "link": "https://gcaptain.com/eight-nations-discuss-shipping-security-in-berlin/",
+      "pubDate": "Fri, 18 Dec 2026 13:42:13 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Foreign ministers from eight countries will meet in Berlin on Friday to discuss diplomatic efforts to end conflicts threatening vital shipping routes and driving up energy and food prices.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 12,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/08/HN6NbYAXgAAHozO.jpeg",
+      "en": {
+        "headline": "Eight Nations Discuss Shipping Security in Berlin",
+        "summary": "Foreign ministers from eight countries will meet in Berlin on Friday to discuss diplomatic efforts to end conflicts threatening vital shipping routes and driving up energy and food prices.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "2026: The year shipping monetised mayhem",
+      "link": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/",
+      "pubDate": "Fri, 18 Dec 2026 09:55:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China&#8217;s accession to ",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 15,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Picture-of-the-year-2026.jpg",
+      "en": {
+        "headline": "2026: The year shipping monetised mayhem",
+        "summary": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China&#8217;s accession to ",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Avenir LNG returns to China for bunker newbuild brace",
+      "link": "https://splash247.com/avenir-lng-returns-to-china-for-bunker-newbuild-brace/",
+      "pubDate": "Fri, 18 Dec 2026 09:54:16 +0000",
+      "source": "Splash247",
+      "category": "Bunker",
+      "summary": "Stolt-Nielsen and Japan’s NYK have moved to expand their jointly owned Avenir LNG fleet with an order for two LNG bunker vessels in China, securing nine years of employment for the first ship. The London-based small-scale LNG specialist has returned to Nantong CIMC Sinopacific Of",
+      "tag": "Bunker",
+      "tagClass": "",
+      "hoursAgo": 15,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2023/09/Avenir-Aspiration-and-Avenir-Ascension-Avenir-LNG.jpg",
+      "en": {
+        "headline": "Avenir LNG returns to China for bunker newbuild brace",
+        "summary": "Stolt-Nielsen and Japan’s NYK have moved to expand their jointly owned Avenir LNG fleet with an order for two LNG bunker vessels in China, securing nine years of employment for the first ship. The London-based small-scale LNG specialist has returned to Nantong CIMC Sinopacific Of",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Mixed fortunes for Ørsted on two Irish Sea wind farms",
+      "link": "https://splash247.com/mixed-fortunes-for-orsted-on-two-irish-sea-wind-farms/",
+      "pubDate": "Fri, 18 Dec 2026 09:40:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Danish offshore wind giant Ørsted has won the auction for the Morgan offshore wind site in the Irish Sea, a day after an independent panel recommended turning down its plans for another large wind farm off the Isle of Man. The Crown Estate picked Ørsted to develop the site, which",
       "tag": "Trade",
       "tagClass": "tag-trade",
       "hoursAgo": 16,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/11/ONE-Henry-Hudson-berth-800x450.jpeg",
+      "imageUrl": "https://splash247.com/wp-content/uploads/2021/07/Bay-state-wind-Orsted.jpg",
       "en": {
-        "headline": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
-        "summary": "The Port of Los Angeles surpassed 10 million TEUs in just 11 months for the first time, as a record November capped the busiest six-month stretch in its history and...",
-        "source": "gCaptain"
+        "headline": "Mixed fortunes for Ørsted on two Irish Sea wind farms",
+        "summary": "Danish offshore wind giant Ørsted has won the auction for the Morgan offshore wind site in the Irish Sea, a day after an independent panel recommended turning down its plans for another large wind farm off the Isle of Man. The Crown Estate picked Ørsted to develop the site, which",
+        "source": "Splash247"
       }
     },
     {
-      "title": "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles",
-      "link": "https://gcaptain.com/cma-cgm-unveils-1-billion-plan-to-expand-pier-300-at-port-of-los-angeles/",
-      "pubDate": "Thu, 17 Dec 2026 21:17:05 +0000",
-      "source": "gCaptain",
+      "title": "PTTEP targets 2028 start for first of five Malaysian gas fields",
+      "link": "https://splash247.com/pttep-targets-2028-start-for-first-of-five-malaysian-gas-fields/",
+      "pubDate": "Fri, 18 Dec 2026 09:30:00 +0000",
+      "source": "Splash247",
+      "category": "Carbon",
+      "summary": "Thailand’s PTTEP expects to start producing gas from five fields off Malaysia by the end of 2029, with Babadon due onstream first in 2028. The Bangkok-listed company said on Thursday that all five discoveries had cleared the final investment decision stage, with the partners plan",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 16,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2021/08/PTTEP.jpg",
+      "en": {
+        "headline": "PTTEP targets 2028 start for first of five Malaysian gas fields",
+        "summary": "Thailand’s PTTEP expects to start producing gas from five fields off Malaysia by the end of 2029, with Babadon due onstream first in 2028. The Bangkok-listed company said on Thursday that all five discoveries had cleared the final investment decision stage, with the partners plan",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Vår Energi keeps COSL semisub busy into 2028",
+      "link": "https://splash247.com/var-energi-keeps-cosl-semisub-busy-into-2028/",
+      "pubDate": "Fri, 18 Dec 2026 09:25:00 +0000",
+      "source": "Splash247",
       "category": "Trade",
-      "summary": "CMA CGM and Fenix Marine Services on Thursday unveiled a proposed $1 billion modernization of the Pier 300 terminal at the Port of Los Angeles that would add a new...",
+      "summary": "Norwegian oil and gas producer Vår Energi has extended the drilling contract for COSL Drilling’s semisubmersible rig COSLProspector by another six months. The operator&#8217;s third option extends the rig’s firm employment into the second quarter of 2028. Three further six-month ",
       "tag": "Trade",
       "tagClass": "tag-trade",
       "hoursAgo": 16,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/CMA-CGM-Image.jpeg",
+      "imageUrl": "https://splash247.com/wp-content/uploads/2021/09/cosl-prospector.jpg",
       "en": {
-        "headline": "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles",
-        "summary": "CMA CGM and Fenix Marine Services on Thursday unveiled a proposed $1 billion modernization of the Pier 300 terminal at the Port of Los Angeles that would add a new...",
-        "source": "gCaptain"
+        "headline": "Vår Energi keeps COSL semisub busy into 2028",
+        "summary": "Norwegian oil and gas producer Vår Energi has extended the drilling contract for COSL Drilling’s semisubmersible rig COSLProspector by another six months. The operator&#8217;s third option extends the rig’s firm employment into the second quarter of 2028. Three further six-month ",
+        "source": "Splash247"
       }
     },
     {
-      "title": "American Heritage Crew Member Sues Her Employer After New Orleans Tanker Collision",
-      "link": "https://gcaptain.com/american-heritage-crew-member-sues-her-employer-after-new-orleans-tanker-collision/",
-      "pubDate": "Thu, 17 Dec 2026 19:03:05 +0000",
-      "source": "gCaptain",
+      "title": "DOF adds subsea installation job to 2027 backlog",
+      "link": "https://splash247.com/dof-adds-subsea-installation-job-to-2027-backlog/",
+      "pubDate": "Fri, 18 Dec 2026 09:20:00 +0000",
+      "source": "Splash247",
       "category": "Trade",
-      "summary": "An&#160;American Heritage&#160;crew member who says she was forced to jump from the riverboat after last month’s tanker collision is suing her employer, American Cruise Lines, along with the tanker’s owner...",
+      "summary": "Norwegian offshore vessel owner DOF has picked up a construction support contract worth between $25m and $50m for its 2017-built Skandi Installer. The 137.6 m subsea construction vessel is set to start work in March 2027 for a firm 110 days, with options for a further 30 days. DO",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/American-Heritage-capsized.jpeg",
+      "hoursAgo": 16,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Kjell-Randa-Skandi-Installer-DOF.jpg",
       "en": {
-        "headline": "American Heritage Crew Member Sues Her Employer After New Orleans Tanker Collision",
-        "summary": "An&#160;American Heritage&#160;crew member who says she was forced to jump from the riverboat after last month’s tanker collision is suing her employer, American Cruise Lines, along with the tanker’s owner...",
-        "source": "gCaptain"
+        "headline": "DOF adds subsea installation job to 2027 backlog",
+        "summary": "Norwegian offshore vessel owner DOF has picked up a construction support contract worth between $25m and $50m for its 2017-built Skandi Installer. The 137.6 m subsea construction vessel is set to start work in March 2027 for a firm 110 days, with options for a further 30 days. DO",
+        "source": "Splash247"
       }
     },
     {
-      "title": "U.S. Sanctions Bahamas Drug Network Accused of Using Commercial Ships to Move Cocaine",
-      "link": "https://gcaptain.com/u-s-sanctions-bahamas-drug-network-accused-of-using-commercial-ships-to-move-cocaine/",
-      "pubDate": "Thu, 17 Dec 2026 18:50:22 +0000",
-      "source": "gCaptain",
-      "category": "S&P",
-      "summary": "The United States has sanctioned a Bahamas-based drug trafficking network that Treasury says used commercial ships and smaller boats to move cocaine, including an alleged trafficker who purchased a large...",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/03/shutterstock_665249254.jpg",
-      "en": {
-        "headline": "U.S. Sanctions Bahamas Drug Network Accused of Using Commercial Ships to Move Cocaine",
-        "summary": "The United States has sanctioned a Bahamas-based drug trafficking network that Treasury says used commercial ships and smaller boats to move cocaine, including an alleged trafficker who purchased a large...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Mercuria Demands Tanker Back After Losing Baltic Exchange Court Battle",
-      "link": "https://gcaptain.com/mercuria-demands-tanker-back-after-losing-baltic-exchange-court-battle/",
-      "pubDate": "Thu, 17 Dec 2026 18:48:05 +0000",
-      "source": "gCaptain",
+      "title": "Chinese railway engineering giant lands four-ship offshore order",
+      "link": "https://splash247.com/chinese-railway-engineering-giant-lands-four-ship-offshore-order/",
+      "pubDate": "Fri, 18 Dec 2026 09:15:00 +0000",
+      "source": "Splash247",
       "category": "Trade",
-      "summary": "Norwegian shipping firm Hunter Group ASA has been asked to return a supertanker to Mercuria Energy Group, the latest twist in a financial dispute now worth more than $100 million.",
+      "summary": "China Railway Science and Industry Group has secured an order for four offshore support vessels from Tianjin Xingzhou International Shipping as the Chinese industrial group expands its marine equipment business. The two companies signed contracts yesterday in Wuhan to build four ",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2017/11/shutterstock_639107626.jpg",
+      "hoursAgo": 16,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/MPSV-sunset.jpg",
       "en": {
-        "headline": "Mercuria Demands Tanker Back After Losing Baltic Exchange Court Battle",
-        "summary": "Norwegian shipping firm Hunter Group ASA has been asked to return a supertanker to Mercuria Energy Group, the latest twist in a financial dispute now worth more than $100 million.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti",
-      "link": "https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti/",
-      "pubDate": "Thu, 17 Dec 2026 16:40:10 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The Indian Navy is participating in search and rescue operations following the December 16 attack on the tanker&#160;Lilac&#160;off Djibouti, with two Indian nationals feared missing and officials issuing differing accounts...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 20,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/08/2026-08-03T073334Z_269669342_RC2RQMA1TKMQ_RTRMADP_3_IRAN-CRISIS-SHIPPING-800x518.jpg",
-      "en": {
-        "headline": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti",
-        "summary": "The Indian Navy is participating in search and rescue operations following the December 16 attack on the tanker&#160;Lilac&#160;off Djibouti, with two Indian nationals feared missing and officials issuing differing accounts...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Iran Hits at Least Eight Oil Tankers in a Day",
-      "link": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
-      "pubDate": "Thu, 17 Dec 2026 16:37:34 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 20,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070638Z_338547315_RC2HZOA5BTXG_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x453.jpg",
-      "en": {
-        "headline": "Iran Hits at Least Eight Oil Tankers in a Day",
-        "summary": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Port Hedland Completes Bypass to Guard Against Channel Blockages",
-      "link": "https://gcaptain.com/port-hedland-completes-bypass-to-guard-against-channel-blockages/",
-      "pubDate": "Thu, 17 Dec 2026 16:23:42 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Australia&#8217;s Port Hedland has completed dredging of a 14-kilometer bypass channel designed to keep lightly loaded ships moving if a grounding blocks part of the main shipping route at one...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 21,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2016/05/Aerials_PH-19.jpg",
-      "en": {
-        "headline": "Port Hedland Completes Bypass to Guard Against Channel Blockages",
-        "summary": "Australia&#8217;s Port Hedland has completed dredging of a 14-kilometer bypass channel designed to keep lightly loaded ships moving if a grounding blocks part of the main shipping route at one...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Enterprise Abandons SPOT Offshore Oil Export Project, Surrenders Federal License",
-      "link": "https://gcaptain.com/enterprise-abandons-spot-offshore-oil-export-project-surrenders-federal-license/",
-      "pubDate": "Thu, 17 Dec 2026 16:13:46 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Enterprise Products Partners has abandoned its proposed Sea Port Oil Terminal off Texas, surrendering the federal license for a facility designed to export up to 2 million barrels of crude...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 21,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/08/shutterstock_134979962.jpg",
-      "en": {
-        "headline": "Enterprise Abandons SPOT Offshore Oil Export Project, Surrenders Federal License",
-        "summary": "Enterprise Products Partners has abandoned its proposed Sea Port Oil Terminal off Texas, surrendering the federal license for a facility designed to export up to 2 million barrels of crude...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "EU Reimposes Sanctions on Three LNG Tankers After Russian Gas Deliveries",
-      "link": "https://gcaptain.com/eu-reimposes-sanctions-on-three-lng-tankers-after-russian-gas-deliveries/",
-      "pubDate": "Thu, 17 Dec 2026 14:13:44 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The European Union has reimposed sanctions on three LNG carriers previously removed from its blacklist after their former owner, Japanese shipping company Mitsui O.S.K. Lines (MOL), assured Brussels they would no longer transport Russian gas.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 23,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/05/North-Series-Arc4-LNG.png",
-      "en": {
-        "headline": "EU Reimposes Sanctions on Three LNG Tankers After Russian Gas Deliveries",
-        "summary": "The European Union has reimposed sanctions on three LNG carriers previously removed from its blacklist after their former owner, Japanese shipping company Mitsui O.S.K. Lines (MOL), assured Brussels they would no longer transport Russian gas.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "China and Houthis Traded Red Sea Safe Passage for Arms Parts",
-      "link": "https://gcaptain.com/china-and-houthis-traded-red-sea-safe-passage-for-arms-parts/",
-      "pubDate": "Thu, 17 Dec 2026 13:41:15 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "China agreed to allow further flows of arms components to be shipped to the Tehran-backed Houthis in Yemen in return for safe passage for oil tankers through the Red Sea, according to Western security officials.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 23,
-      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80",
-      "en": {
-        "headline": "China and Houthis Traded Red Sea Safe Passage for Arms Parts",
-        "summary": "China agreed to allow further flows of arms components to be shipped to the Tehran-backed Houthis in Yemen in return for safe passage for oil tankers through the Red Sea, according to Western security officials.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Exxon, TotalEnergies, Santos Approve $14 Billion Investment for Papua LNG Project",
-      "link": "https://gcaptain.com/exxon-totalenergies-santos-approve-14-billion-investment-for-papua-lng-project/",
-      "pubDate": "Thu, 17 Dec 2026 13:38:09 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "ExxonMobil XOM.N, France's TotalEnergiesTTEF.PA and Australia's Santos STO.AX have given final approval for a roughly $14 billion investment in the long-delayed Papua LNG project in Papua New Guinea, the companies said on Thursday.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 23,
-      "imageUrl": "https://images.unsplash.com/photo-1494412574643-7cec40c5a2bf?auto=format&fit=crop&w=800&q=80",
-      "en": {
-        "headline": "Exxon, TotalEnergies, Santos Approve $14 Billion Investment for Papua LNG Project",
-        "summary": "ExxonMobil XOM.N, France's TotalEnergiesTTEF.PA and Australia's Santos STO.AX have given final approval for a roughly $14 billion investment in the long-delayed Papua LNG project in Papua New Guinea, the companies said on Thursday.",
-        "source": "gCaptain"
+        "headline": "Chinese railway engineering giant lands four-ship offshore order",
+        "summary": "China Railway Science and Industry Group has secured an order for four offshore support vessels from Tianjin Xingzhou International Shipping as the Chinese industrial group expands its marine equipment business. The two companies signed contracts yesterday in Wuhan to build four ",
+        "source": "Splash247"
       }
     }
   ]
