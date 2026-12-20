@@ -1,24 +1,53 @@
 {
   "v": 1,
-  "startedAt": "2026-12-20T01:34:59.596Z",
+  "startedAt": "2026-12-20T08:50:23.619Z",
   "flags": {
-    "market": true,
-    "fleet": false,
+    "market": false,
+    "fleet": true,
     "impa": false
   },
   "steps": {
-    "market": {
-      "ok": true,
-      "exitCode": 0,
-      "durationMs": 6066,
-      "label": "market:fetch",
-      "normalize": {
+    "fleet": {
+      "steps": [
+        {
+          "name": "ingest",
+          "ok": true,
+          "exitCode": 0,
+          "durationMs": 2407,
+          "label": "fleet:ingest"
+        },
+        {
+          "name": "generateEnrichment",
+          "ok": true,
+          "count": 831
+        },
+        {
+          "name": "enrich",
+          "ok": true,
+          "exitCode": 0,
+          "durationMs": 216,
+          "label": "fleet:enrich"
+        },
+        {
+          "name": "normalizeChunks",
+          "ok": true,
+          "normalized": 49634
+        }
+      ],
+      "warnings": [],
+      "validation": {
         "ok": true,
-        "news": 16
+        "warnings": [],
+        "errors": [],
+        "vesselCount": 49634,
+        "chunkCount": 66,
+        "indexSha256": "bc04a594b4c2d897072d663c8a40cd9c8baead6b6cd15e52052366348bf61947",
+        "generated": "2026-12-20T08:50:25.992Z",
+        "enrichedAt": "2026-12-20T08:50:26.194Z"
       }
     }
   },
   "warnings": [],
   "ok": true,
-  "completedAt": "2026-12-20T01:35:05.665Z"
+  "completedAt": "2026-12-20T08:50:26.611Z"
 }
