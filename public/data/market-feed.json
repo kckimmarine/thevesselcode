@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T01:45:03.934Z",
-    "updatedAt": "2026-12-21T01:45:03.920Z",
-    "benchmarkAsOf": "2026-12-20",
+    "generatedAt": "2026-12-21T16:30:31.865Z",
+    "updatedAt": "2026-12-21T16:30:31.852Z",
+    "benchmarkAsOf": "2026-12-21",
     "fetchStatus": "partial",
     "rssErrors": [
       "Maritime Executive: HTTP 404"
@@ -240,25 +240,25 @@
   },
   "indices": {
     "bdi": {
-      "value": 3172,
-      "deltaPct": 0,
+      "value": 3251,
+      "deltaPct": 2.49,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-18T14:49:19.499Z"
+      "asOf": "2026-12-21T14:50:01.485Z"
     },
     "capesizeTc": {
-      "value": 5045,
-      "deltaPct": 0,
+      "value": 5298,
+      "deltaPct": 5.01,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-18T14:49:19.597Z"
+      "asOf": "2026-12-21T14:50:01.709Z"
     },
     "panamaxTc": {
-      "value": 2289,
-      "deltaPct": 0,
+      "value": 2274,
+      "deltaPct": -0.66,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-18T14:49:19.736Z"
+      "asOf": "2026-12-21T14:50:01.806Z"
     },
     "bdti": {
       "value": 1185,
@@ -271,6 +271,57 @@
   },
   "news": [
     {
+      "title": "China&#8217;s &#8216;Liaoning&#8217; Carrier Returns After Record Two-month Combat Training Mission",
+      "link": "https://gcaptain.com/chinas-liaoning-carrier-returns-after-record-two-month-combat-training-mission/",
+      "pubDate": "Mon, 21 Dec 2026 13:33:36 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "China's Liaoning aircraft carrier completed a record stretch of more than two months of far-sea combat training and returned to its home port in ?Qingdao, in eastern China, on Monday, the Chinese Navy said.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 2,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2017/04/2017-04-26T040634Z_651025604_RC1ADD34D540_RTRMADP_3_CHINA-MILITARY-CARRIER.jpg",
+      "en": {
+        "headline": "China&#8217;s &#8216;Liaoning&#8217; Carrier Returns After Record Two-month Combat Training Mission",
+        "summary": "China's Liaoning aircraft carrier completed a record stretch of more than two months of far-sea combat training and returned to its home port in ?Qingdao, in eastern China, on Monday, the Chinese Navy said.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Refinery Attacks Push Russia’s Oil Output to 23-Year Low",
+      "link": "https://gcaptain.com/refinery-attacks-push-russias-oil-output-to-23-year-low/",
+      "pubDate": "Mon, 21 Dec 2026 13:30:57 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Russia’s crude oil output has dropped to the lowest in almost a quarter century, as it struggles to export or store barrels that it can’t process because of Ukraine’s attacks on its refineries.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 2,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/2026-11-10T121054Z_860283693_RC2QMNADH8MD_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-OIL-REFINING-800x538.jpg",
+      "en": {
+        "headline": "Refinery Attacks Push Russia’s Oil Output to 23-Year Low",
+        "summary": "Russia’s crude oil output has dropped to the lowest in almost a quarter century, as it struggles to export or store barrels that it can’t process because of Ukraine’s attacks on its refineries.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Two Vessels Struck By Projectiles In Strait Of Hormuz",
+      "link": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/",
+      "pubDate": "Mon, 21 Dec 2026 03:03:56 +0000",
+      "source": "gCaptain",
+      "category": "Dry Bulk",
+      "summary": "Dec 21 (Reuters) &#8211; A bulk carrier and a tanker were struck by unknown projectiles in separate incidents in the Strait of Hormuz, causing fires on board both vessels, the United Kingdom...",
+      "tag": "Dry Bulk",
+      "tagClass": "tag-trade",
+      "hoursAgo": 13,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x467.jpg",
+      "en": {
+        "headline": "Two Vessels Struck By Projectiles In Strait Of Hormuz",
+        "summary": "Dec 21 (Reuters) &#8211; A bulk carrier and a tanker were struck by unknown projectiles in separate incidents in the Strait of Hormuz, causing fires on board both vessels, the United Kingdom...",
+        "source": "gCaptain"
+      }
+    },
+    {
       "title": "COSCO moves to pool multipurpose fleets",
       "link": "https://splash247.com/cosco-moves-to-pool-multipurpose-fleets/",
       "pubDate": "Sun, 20 Dec 2026 20:14:48 +0000",
@@ -279,7 +330,7 @@
       "summary": "China&#8217;s COSCO Shipping Group is moving to consolidate the commercial operations of its multipurpose fleets through a new shipping pool that could eventually bring third-party owners into the fold. Shanghai-listed COSCO Shipping Specialized Carriers has secured board approva",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 5,
+      "hoursAgo": 20,
       "imageUrl": "https://splash247.com/wp-content/uploads/2025/06/COSCO-Shipping-Specialized-Carriers.jpg",
       "en": {
         "headline": "COSCO moves to pool multipurpose fleets",
@@ -296,7 +347,7 @@
       "summary": "German shipowner Ernst Russ has stepped up its diversification into dry bulk with the acquisition of two modern handymax bulkers, both fixed to commodities giant Cargill for five years. The Hamburg-based outfit has struck deals for two 2024-built, 40,500 dwt vessels, taking its b",
       "tag": "Dry Bulk",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
+      "hoursAgo": 20,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Reggie-Russ-Paul-Spillane-Marine-Traffic.jpg",
       "en": {
         "headline": "Ernst Russ triples bulker fleet with Cargill-backed double",
@@ -313,7 +364,7 @@
       "summary": "Turkey’s Karpowership has secured a deal to deploy two of its floating power plants in Venezuela, expanding its presence in South America. The Istanbul-based outfit, part of Karadeniz Holding, has signed agreements with Venezuelan state-owned electricity utility Corpoelec to supp",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
+      "hoursAgo": 20,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Karpowership-Venezuela.jpg",
       "en": {
         "headline": "Karpowership lands two-vessel deal in Venezuela",
@@ -330,7 +381,7 @@
       "summary": "German shipowner Peter Döhle Schiffahrts has emerged as the buyer of a modern Japanese-built handymax previously operated by Greece&#8217;s DryDel Shipping, according to shipping market reports. The Hamburg-based outfit has taken over the 2026-built Super Dry, now trading as the ",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
+      "hoursAgo": 20,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Super-Dry-handy-bulker-David-Mathew-Marine-Traffic.jpg",
       "en": {
         "headline": "Peter Döhle picks up modern handy bulker",
@@ -347,7 +398,7 @@
       "summary": "China’s COSCO Shipping Specialized Carriers has set aside up to RMB8.1bn ($1.21bn) for nine of the largest car carriers on the market. The Shanghai-listed arm of state-owned shipping giant COSCO has secured board approval for a series of LNG dual-fuel 11,000 ceu newbuildings at t",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 5,
+      "hoursAgo": 20,
       "imageUrl": "https://splash247.com/wp-content/uploads/2017/01/COSCO-car-carrier-e1658904096186.jpg",
       "en": {
         "headline": "COSCO lines up $1.2bn car carrier spree",
@@ -364,7 +415,7 @@
       "summary": "Singapore’s Keppel has completed the $957m sale of six working jackups to an offshore fund backed by US investment giant Apollo. Keppel subsidiary RigCo received about $940m at closing, with a further payment of up to $16m tied to the charter status of the rigs. Keppel and Apollo",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 5,
+      "hoursAgo": 20,
       "imageUrl": "https://splash247.com/wp-content/uploads/2021/06/Keppel-yard-rigs.jpg",
       "en": {
         "headline": "Keppel nets $470m from first leg of rig sell-off",
@@ -381,7 +432,7 @@
       "summary": "Norwegian energy giant Equinor and its partners have agreed to move the Wisting oil project forward with an FPSO and a new pipeline that could also enable gas exports from the nearby Johan Castberg field. The line would carry gas from Wisting to Snøhvit via Johan Castberg in the ",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
+      "hoursAgo": 20,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/10/Wisting-FPSO-Aibel.jpg",
       "en": {
         "headline": "Equinor pushes ahead with Barents Sea FPSO plans",
@@ -398,7 +449,7 @@
       "summary": "Danish offshore wind giant Ørsted has agreed to sell its 50% stake in Poland’s 1,045MW Baltica 3 project to joint venture partner PGE, which has already lined up a buyer for the holding. The Polish utility said it had signed a separate deal to sell the entire stake to Skyborn Ren",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
+      "hoursAgo": 20,
       "imageUrl": "https://splash247.com/wp-content/uploads/2023/08/Orsted-logo.jpg",
       "en": {
         "headline": "Skyborn set to replace Ørsted on 1GW Polish offshore wind project",
@@ -415,7 +466,7 @@
       "summary": "Italian cable giant Prysmian has secured the go-ahead from Spanish grid operator Red Eléctrica to lay a second subsea power link between mainland Spain and Mallorca. The Milan-listed company said it would add around €700m ($749m) to its orderbook after receiving the notice to pro",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 5,
+      "hoursAgo": 20,
       "imageUrl": "https://splash247.com/wp-content/uploads/2021/03/Prysmian-Leonardo-Da-Vinci.jpg",
       "en": {
         "headline": "Prysmian gets green light for $749m Mallorca cable deal",
@@ -432,7 +483,7 @@
       "summary": "By&#160;Myles Miller Dec 16, 2026, (Bloomberg) &#8211;A shipbuilder that has received almost $1.5 billion from taxpayers to build US Coast Guard cutters hasn’t delivered a single vessel. Now a House...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 10,
+      "hoursAgo": 24,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/11/OPC-1-construction.jpg",
       "en": {
         "headline": "House Panel Urges Criminal Probe Of Coast Guard Shipbuilder",
@@ -449,7 +500,7 @@
       "summary": "Dec 20 (Reuters) &#8211; Two oil tankers were struck by a drone in the ship-to-ship loading area at Iraq&#8217;s Basra ports, security and port sources said on Sunday.  An unidentified drone hit the SHT2, a Marshall Islands-flagged...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 10,
+      "hoursAgo": 25,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-16T183504Z_1748592451_RC269PAAEHS4_RTRMADP_3_IRAN-CRISIS-IRAQ-TANKER-800x450.jpg",
       "en": {
         "headline": "Two Oil Tankers Struck By Drone At Iraq&#8217;s Basra Ports",
@@ -466,7 +517,7 @@
       "summary": "By&#160;Judy Lagrou Dec 19, 2026 (Bloomberg) &#8211;Three people were rescued alive after a US military strike on a suspected drug-smuggling boat in the eastern Pacific on Friday, an unusual outcome...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 22,
+      "hoursAgo": 37,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/02/USCG-Pacific-Viper.jpg",
       "en": {
         "headline": "Three People Survive US Strike On Suspected Drug-Smuggling Boat",
@@ -483,62 +534,11 @@
       "summary": "Dec 19 (Reuters) &#8211; Yemen&#8217;s Iran-aligned Houthis threatened to strike Saudi Arabia&#8217;s Red Sea ports on Saturday after Saudi-led forces targeted Yemen&#8217;s port of Ras Isa. The Saudi-led coalition said it took action against three...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 23,
+      "hoursAgo": 37,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/07/2026-07-23T181804Z_1693800061_RC2TJMAPQRRY_RTRMADP_3_YEMEN-SHIPPING-ADEN-800x521.jpg",
       "en": {
         "headline": "Yemen&#8217;s Houthis Threaten Saudi Ports After Ras Isa Operation",
         "summary": "Dec 19 (Reuters) &#8211; Yemen&#8217;s Iran-aligned Houthis threatened to strike Saudi Arabia&#8217;s Red Sea ports on Saturday after Saudi-led forces targeted Yemen&#8217;s port of Ras Isa. The Saudi-led coalition said it took action against three...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
-      "link": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/",
-      "pubDate": "Sat, 19 Dec 2026 18:55:49 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "DUBAI, Dec 19 (Reuters)&#160;&#8211;&#160;The US Treasury Department on Friday lifted sanctions on six companies and nine tankers it had linked to a network accused of smuggling Iranian oil disguised as...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 30,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-16T025144Z_818491265_RC2Q8PA63EUD_RTRMADP_3_IRAQ-OIL.jpg",
-      "en": {
-        "headline": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
-        "summary": "DUBAI, Dec 19 (Reuters)&#160;&#8211;&#160;The US Treasury Department on Friday lifted sanctions on six companies and nine tankers it had linked to a network accused of smuggling Iranian oil disguised as...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
-      "link": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
-      "pubDate": "Sat, 19 Dec 2026 17:05:06 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "By Luiza Ilie BUCHAREST, Dec 19 (Reuters) &#8211; Two more merchant vessels were struck by drones in Romania&#8217;s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed Arafat...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 32,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
-      "en": {
-        "headline": "Search For Missing Captain Continues After Black Sea Drone Strikes",
-        "summary": "By Luiza Ilie BUCHAREST, Dec 19 (Reuters) &#8211; Two more merchant vessels were struck by drones in Romania&#8217;s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed Arafat...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "COSCO Approves Construction of Nine Giant Car Carriers",
-      "link": "https://gcaptain.com/cosco-approves-construction-of-nine-giant-car-carriers/",
-      "pubDate": "Fri, 18 Dec 2026 19:04:22 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "COSCO Shipping Specialized Carriers has approved plans to build nine LNG dual-fuel car carriers, each capable of transporting 11,000 vehicles, in an investment of up to 8.1 billion yuan. Guangzhou...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 54,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2017/01/COSCO.jpg",
-      "en": {
-        "headline": "COSCO Approves Construction of Nine Giant Car Carriers",
-        "summary": "COSCO Shipping Specialized Carriers has approved plans to build nine LNG dual-fuel car carriers, each capable of transporting 11,000 vehicles, in an investment of up to 8.1 billion yuan. Guangzhou...",
         "source": "gCaptain"
       }
     }
