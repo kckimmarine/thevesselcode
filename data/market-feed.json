@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T03:38:35.967Z",
-    "updatedAt": "2026-12-22T03:38:35.959Z",
-    "benchmarkAsOf": "2026-12-21",
+    "generatedAt": "2026-12-22T14:45:07.066Z",
+    "updatedAt": "2026-12-22T14:45:07.052Z",
+    "benchmarkAsOf": "2026-12-22",
     "fetchStatus": "partial",
     "rssErrors": [
       "Maritime Executive: HTTP 404"
@@ -242,25 +242,25 @@
   },
   "indices": {
     "bdi": {
-      "value": 3251,
-      "deltaPct": 0,
+      "value": 3277,
+      "deltaPct": 0.8,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-21T14:50:01.485Z"
+      "asOf": "2026-12-22T14:22:11.497Z"
     },
     "capesizeTc": {
-      "value": 5298,
-      "deltaPct": 0,
+      "value": 5410,
+      "deltaPct": 2.11,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-21T14:50:01.709Z"
+      "asOf": "2026-12-22T14:22:11.795Z"
     },
     "panamaxTc": {
-      "value": 2274,
-      "deltaPct": 0,
+      "value": 2263,
+      "deltaPct": -0.48,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-21T14:50:01.806Z"
+      "asOf": "2026-12-22T14:22:11.968Z"
     },
     "bdti": {
       "value": 1185,
@@ -273,6 +273,125 @@
   },
   "news": [
     {
+      "title": "Coast Guard Adds $60 Million to Kodiak Pier Upgrade for Arctic Security Cutters",
+      "link": "https://gcaptain.com/coast-guard-adds-60-million-to-kodiak-pier-upgrade-for-arctic-security-cutters/",
+      "pubDate": "Tue, 22 Dec 2026 11:26:02 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The U.S. Coast Guard is upgrading Kodiak's waterfront infrastructure to accommodate its next generation of Arctic cutters, with a new $60 million contract modification adding berthing capacity for two major vessels, including Arctic Security Cutters.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 3,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/09/250820-G-G0200-1002.jpg",
+      "en": {
+        "headline": "Coast Guard Adds $60 Million to Kodiak Pier Upgrade for Arctic Security Cutters",
+        "summary": "The U.S. Coast Guard is upgrading Kodiak's waterfront infrastructure to accommodate its next generation of Arctic cutters, with a new $60 million contract modification adding berthing capacity for two major vessels, including Arctic Security Cutters.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
+      "link": "https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/",
+      "pubDate": "Tue, 22 Dec 2026 11:10:32 +0000",
+      "source": "gCaptain",
+      "category": "S&P",
+      "summary": "Iran has ramped up purchases of food and animal feed from Russia through its northern ports on the Caspian Sea as it tries to offset the impact of the US military blockade of its major trade hubs on the Persian Gulf.",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 3,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/07/CENTCOM-Blockade.jpeg",
+      "en": {
+        "headline": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
+        "summary": "Iran has ramped up purchases of food and animal feed from Russia through its northern ports on the Caspian Sea as it tries to offset the impact of the US military blockade of its major trade hubs on the Persian Gulf.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Greenland Wants Prosperity Payoff from US and Danish Military Buildup",
+      "link": "https://gcaptain.com/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+      "pubDate": "Tue, 22 Dec 2026 11:05:26 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Greenland wants to turn a growing Danish and US military presence into a new pillar for its economy, which relies on fishing and grants from Denmark, as local firms find ways to scale up to cope with rising demand.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 3,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/09/2026-09-07T140157Z_1942348378_RC2AENAUEHNW_RTRMADP_3_EU-GREENLAND-800x533.jpg",
+      "en": {
+        "headline": "Greenland Wants Prosperity Payoff from US and Danish Military Buildup",
+        "summary": "Greenland wants to turn a growing Danish and US military presence into a new pillar for its economy, which relies on fishing and grants from Denmark, as local firms find ways to scale up to cope with rising demand.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Hubei shipbuilder lands deal for up to 20 electric bulkers",
+      "link": "https://splash247.com/hubei-shipbuilder-lands-deal-for-up-to-20-electric-bulkers/",
+      "pubDate": "Tue, 22 Dec 2026 08:33:44 +0000",
+      "source": "Splash247",
+      "category": "Bunker",
+      "summary": "China’s Hubei Guangji Green Energy Shipbuilding has secured a deal covering up to 20 battery-powered inland bulk carriers featuring swappable battery systems. The Wuxue-based builder signed an agreement with compatriot Hubei Yunhui Navigation Technology on December 18 for a serie",
+      "tag": "Bunker",
+      "tagClass": "",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2015/03/Bulker_at_sunset-e1620797827712.jpg",
+      "en": {
+        "headline": "Hubei shipbuilder lands deal for up to 20 electric bulkers",
+        "summary": "China’s Hubei Guangji Green Energy Shipbuilding has secured a deal covering up to 20 battery-powered inland bulk carriers featuring swappable battery systems. The Wuxue-based builder signed an agreement with compatriot Hubei Yunhui Navigation Technology on December 18 for a serie",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Pistiolis hands Chinese shipyard venture its first tanker order",
+      "link": "https://splash247.com/pistiolis-hands-chinese-shipyard-venture-its-first-tanker-order/",
+      "pubDate": "Tue, 22 Dec 2026 08:27:12 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Greek shipowner Evangelos Pistiolis has returned to Guangzhou Shipyard International (GSI) for four MR product tankers, providing a newly established Chinese shipbuilding venture with its first tanker contract. Pistiolis’ privately held Central Group signed up for the four 50,000",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2021/05/Guangzhou-Shipyard-International-GSI.jpg",
+      "en": {
+        "headline": "Pistiolis hands Chinese shipyard venture its first tanker order",
+        "summary": "Greek shipowner Evangelos Pistiolis has returned to Guangzhou Shipyard International (GSI) for four MR product tankers, providing a newly established Chinese shipbuilding venture with its first tanker contract. Pistiolis’ privately held Central Group signed up for the four 50,000",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Great Eastern offloads ageing MR in tanker fleet reshuffle",
+      "link": "https://splash247.com/great-eastern-offloads-ageing-mr-in-tanker-fleet-reshuffle/",
+      "pubDate": "Tue, 22 Dec 2026 08:13:48 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "India’s Great Eastern Shipping has moved to offload one of its oldest product tankers, days after striking a deal to acquire a younger MR. The Mumbai-listed shipowner said in a filing it has struck a deal to sell the 2007-built Jag Pushpa to an unrelated third party. The 47,400 d",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2024/02/Great-Eastern-Shipping-e1708333002877.jpg",
+      "en": {
+        "headline": "Great Eastern offloads ageing MR in tanker fleet reshuffle",
+        "summary": "India’s Great Eastern Shipping has moved to offload one of its oldest product tankers, days after striking a deal to acquire a younger MR. The Mumbai-listed shipowner said in a filing it has struck a deal to sell the 2007-built Jag Pushpa to an unrelated third party. The 47,400 d",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "DOF lands major North Sea decommissioning deal with TAQA",
+      "link": "https://splash247.com/dof-lands-major-north-sea-decommissioning-deal-with-taqa/",
+      "pubDate": "Tue, 22 Dec 2026 08:09:53 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Norwegian offshore vessel owner and subsea contractor DOF has landed one of the largest decommissioning contracts in its history, securing work across several UK North Sea fields through 2033. The Oslo-listed company’s UK subsea arm has been tapped by Abu Dhabi-owned TAQA Bratani",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2023/07/Cormorant-Alpha-TAQA.jpg",
+      "en": {
+        "headline": "DOF lands major North Sea decommissioning deal with TAQA",
+        "summary": "Norwegian offshore vessel owner and subsea contractor DOF has landed one of the largest decommissioning contracts in its history, securing work across several UK North Sea fields through 2033. The Oslo-listed company’s UK subsea arm has been tapped by Abu Dhabi-owned TAQA Bratani",
+        "source": "Splash247"
+      }
+    },
+    {
       "title": "Lawmakers Demand Saltchuk End Refusal to Bargain With U.S. Mariners",
       "link": "https://gcaptain.com/lawmakers-demand-saltchuk-end-refusal-to-bargain-with-u-s-mariners/",
       "pubDate": "Mon, 21 Dec 2026 21:56:24 +0000",
@@ -281,7 +400,7 @@
       "summary": "Twenty-four members of Congress are pressing Seattle-based Saltchuk Resources and its tanker subsidiaries to end a nearly three-year labor dispute involving U.S. merchant mariners, raising concerns over the companies’ continued...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
+      "hoursAgo": 16,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/07/shutterstock_167611454.jpg",
       "en": {
         "headline": "Lawmakers Demand Saltchuk End Refusal to Bargain With U.S. Mariners",
@@ -298,7 +417,7 @@
       "summary": "Bahrain’s Arab Shipbuilding and Repair Yard (ASRY) is expanding into Oman through a joint venture with local industrial and maritime services player Seven Seas Group. The two companies have signed a pair of agreements covering the establishment of ASRY Oman and the management, op",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 6,
+      "hoursAgo": 17,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/05/ASRY.jpg",
       "en": {
         "headline": "Bahrain’s ASRY expands into Oman with shipyard deal",
@@ -315,7 +434,7 @@
       "summary": "Finnish shipowner Langh Ship has booked three multipurpose vessels at China’s Guangji shipyard, extending its longstanding partnership with compatriot stainless steel producer Outokumpu. The 7,800 dwt newbuildings are scheduled to enter service in the summer of 2029, replacing th",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 7,
+      "hoursAgo": 18,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Langh-Ship-MPP.jpg",
       "en": {
         "headline": "Langh Ship returns to China for MPP trio",
@@ -332,7 +451,7 @@
       "summary": "A U.S. federal appeals court has upheld a $17.6 million award against Maersk’s Hamburg Süd, rejecting a constitutional challenge to the Federal Maritime Commission’s authority to adjudicate complaints against ocean...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 7,
+      "hoursAgo": 18,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/shutterstock_2632941739.jpg",
       "en": {
         "headline": "Court Upholds FMC Enforcement Powers in $18 Million Shipping Retaliation Case",
@@ -349,7 +468,7 @@
       "summary": "The International Maritime Organization (IMO) has taken another step toward establishing mandatory international safety regulations for autonomous and remotely operated commercial ships, with binding rules targeted to enter into force...",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 9,
+      "hoursAgo": 20,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/MSC-pic_inside-800x600.jpeg",
       "en": {
         "headline": "IMO Sets Course for Mandatory Autonomous Shipping Rules by 2032",
@@ -366,7 +485,7 @@
       "summary": "Knutsen NYK Offshore Tankers has returned with a 25% higher offer to take its New York-listed shuttle tanker arm private, nine months after its previous takeover attempt fell through. The joint venture between Trygve Seglem’s TS Shipping Invest and Japan’s NYK has tabled a fresh ",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 9,
+      "hoursAgo": 20,
       "imageUrl": "https://splash247.com/wp-content/uploads/2022/07/Ingrid-Knutsen.jpg",
       "en": {
         "headline": "Knutsen NYK sweetens bid to take KNOT Offshore Partners private",
@@ -383,7 +502,7 @@
       "summary": "International Maritime Organization (IMO) Secretary-General Arsenio Dominguez has issued a renewed call for governments to take concrete action to protect merchant shipping after 15 vessels were attacked worldwide last week,...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 9,
+      "hoursAgo": 20,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/IMO-Sec-Gen-MSC-112.jpg",
       "en": {
         "headline": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
@@ -400,7 +519,7 @@
       "summary": "Oslo- and New York-listed BW LPG is set to pocket more than $100m from the sale of one of the very large gas carriers picked up in its landmark fleet deal with Avance Gas. The Andreas Sohmen-Pao-led BW Group company has struck a deal to offload the 2015-built BW Breeze to an undi",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 9,
+      "hoursAgo": 20,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/BW-Breeze.jpg",
       "en": {
         "headline": "BW LPG to pocket $103m from VLGC sale",
@@ -417,131 +536,12 @@
       "summary": "Greek shipowner Vyron Vasileiadis is stepping up his push into container shipping with a fresh batch of larger feeders at China’s Hengli Shipbuilding. Shipbuilding sources have linked his OceanV Maritime to an order for two 3,200 teu boxships at the Dalian-based yard, with option",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 9,
+      "hoursAgo": 20,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/01/Hengli-Shipbuilding.jpg",
       "en": {
         "headline": "Vasileiadis upsizes boxship ambitions with Hengli deal",
         "summary": "Greek shipowner Vyron Vasileiadis is stepping up his push into container shipping with a fresh batch of larger feeders at China’s Hengli Shipbuilding. Shipbuilding sources have linked his OceanV Maritime to an order for two 3,200 teu boxships at the Dalian-based yard, with option",
         "source": "Splash247"
-      }
-    },
-    {
-      "title": "Great Eastern back in the market for MR tonnage",
-      "link": "https://splash247.com/great-eastern-back-in-the-market-for-mr-tonnage/",
-      "pubDate": "Mon, 21 Dec 2026 17:47:59 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "India’s Great Eastern Shipping has returned to the secondhand tanker market, striking a deal for a 2013-built MR as it continues to expand its diversified fleet. The Mumbai-listed shipowner revealed in a stock exchange announcement that it had contracted to buy the 49,999 dwt ves",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 9,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping.jpg",
-      "en": {
-        "headline": "Great Eastern back in the market for MR tonnage",
-        "summary": "India’s Great Eastern Shipping has returned to the secondhand tanker market, striking a deal for a 2013-built MR as it continues to expand its diversified fleet. The Mumbai-listed shipowner revealed in a stock exchange announcement that it had contracted to buy the 49,999 dwt ves",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Chinese shipping newcomer books ultramax pair",
-      "link": "https://splash247.com/chinese-shipping-newcomer-books-ultramax-pair/",
-      "pubDate": "Mon, 21 Dec 2026 17:42:41 +0000",
-      "source": "Splash247",
-      "category": "Dry Bulk",
-      "summary": "Emerging Chinese shipowner Hainan Zhonglin Shipping has emerged behind an order for two ultramax bulk carriers at Jiangsu-based Yizheng Yangzi Marine. No price or delivery dates 64,500 dwt vessels have been disclosed. The deal marks a further investment in new tonnage by the Hain",
-      "tag": "Dry Bulk",
-      "tagClass": "tag-trade",
-      "hoursAgo": 9,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2015/03/Bulker_at_sunset-e1620797827712.jpg",
-      "en": {
-        "headline": "Chinese shipping newcomer books ultramax pair",
-        "summary": "Emerging Chinese shipowner Hainan Zhonglin Shipping has emerged behind an order for two ultramax bulk carriers at Jiangsu-based Yizheng Yangzi Marine. No price or delivery dates 64,500 dwt vessels have been disclosed. The deal marks a further investment in new tonnage by the Hain",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Italian class society RINA brings in new investors",
-      "link": "https://splash247.com/italian-class-society-rina-brings-in-new-investors/",
-      "pubDate": "Mon, 21 Dec 2026 17:38:55 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Italian classification society RINA has lined up fresh investment from private equity heavyweight Permira and Italy’s CDP Equity to support its international expansion and further acquisitions. Funds advised by Permira have agreed to make a significant investment in the Genoa-hea",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 9,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/10/Paolo-Moretti-RINA-CEO.jpg",
-      "en": {
-        "headline": "Italian class society RINA brings in new investors",
-        "summary": "Italian classification society RINA has lined up fresh investment from private equity heavyweight Permira and Italy’s CDP Equity to support its international expansion and further acquisitions. Funds advised by Permira have agreed to make a significant investment in the Genoa-hea",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Norway bankrolls hydrogen and ammonia-powered sextet",
-      "link": "https://splash247.com/norway-bankrolls-hydrogen-and-ammonia-powered-sextet/",
-      "pubDate": "Mon, 21 Dec 2026 17:36:17 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Norway has committed a record NOK1.35bn ($135m) in funding to three shipowners pursuing the construction of six hydrogen- and ammonia-powered cargo vessels. State-backed funding agency Enova has awarded grants to Veer Norway, Romy Shipping and Færder Tankers Norway for a pair of ",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 10,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Veer-Zero_Emission_Bulk_Carriers.jpg",
-      "en": {
-        "headline": "Norway bankrolls hydrogen and ammonia-powered sextet",
-        "summary": "Norway has committed a record NOK1.35bn ($135m) in funding to three shipowners pursuing the construction of six hydrogen- and ammonia-powered cargo vessels. State-backed funding agency Enova has awarded grants to Veer Norway, Romy Shipping and Færder Tankers Norway for a pair of ",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "MSC Cruises Finalizes Mega-Order for Four Cruise Ships at Meyer Werft, Eyes Potential Stake in Shipyard",
-      "link": "https://gcaptain.com/msc-cruises-finalizes-mega-order-for-four-cruise-ships-at-meyer-werft-eyes-potential-stake-in-shipyard/",
-      "pubDate": "Mon, 21 Dec 2026 16:46:20 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "MSC Cruises has finalized a major order for four next-generation cruise ships from Germany’s Meyer Werft, securing the shipyard’s workload well into the 2030s while opening the door to a...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 10,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/MW_Aussen_DH1_3498.jpg",
-      "en": {
-        "headline": "MSC Cruises Finalizes Mega-Order for Four Cruise Ships at Meyer Werft, Eyes Potential Stake in Shipyard",
-        "summary": "MSC Cruises has finalized a major order for four next-generation cruise ships from Germany’s Meyer Werft, securing the shipyard’s workload well into the 2030s while opening the door to a...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast",
-      "link": "https://gcaptain.com/lebanese-judge-issues-long-awaited-indictment-over-2020-port-blast/",
-      "pubDate": "Mon, 21 Dec 2026 16:42:26 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "A Lebanese judge on Monday issued the long-awaited indictment over the devastating 2020 Beirut port blast, Lebanese media reported, in a major step towards accountability over the explosion that killed more than 220 people, wounded thousands and left swathes of the capital destro",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 10,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2020/08/2020-08-04T161324Z_288192049_RC247I990QI3_RTRMADP_3_LEBANON-SECURITY-BLAST.jpg",
-      "en": {
-        "headline": "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast",
-        "summary": "A Lebanese judge on Monday issued the long-awaited indictment over the devastating 2020 Beirut port blast, Lebanese media reported, in a major step towards accountability over the explosion that killed more than 220 people, wounded thousands and left swathes of the capital destro",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Congress Passes Sweeping U.S. Ports and Waterways Infrastructure Bill",
-      "link": "https://gcaptain.com/congress-passes-sweeping-u-s-ports-and-waterways-infrastructure-bill/",
-      "pubDate": "Mon, 21 Dec 2026 16:30:12 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Congress has approved sweeping bipartisan water infrastructure legislation advancing major navigation projects at U.S. ports, addressing aging inland waterway infrastructure and providing greater funding certainty for some of the nation&#8217;s...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 11,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/07/port_of_long_beach-800x532.jpeg",
-      "en": {
-        "headline": "Congress Passes Sweeping U.S. Ports and Waterways Infrastructure Bill",
-        "summary": "Congress has approved sweeping bipartisan water infrastructure legislation advancing major navigation projects at U.S. ports, addressing aging inland waterway infrastructure and providing greater funding certainty for some of the nation&#8217;s...",
-        "source": "gCaptain"
       }
     }
   ]
