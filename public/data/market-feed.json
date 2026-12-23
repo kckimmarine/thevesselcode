@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T14:45:07.066Z",
-    "updatedAt": "2026-12-22T14:45:07.052Z",
+    "generatedAt": "2026-12-23T03:00:44.185Z",
+    "updatedAt": "2026-12-23T03:00:44.172Z",
     "benchmarkAsOf": "2026-12-22",
     "fetchStatus": "partial",
     "rssErrors": [
@@ -17,8 +17,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 22",
-    "updatedLabelKo": "12월 22일"
+    "updatedLabelEn": "Dec 23",
+    "updatedLabelKo": "12월 23일"
   },
   "bunker": {
     "hubs": [
@@ -76,13 +76,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 785,
-        "deltaPct": 2.61,
-        "asOf": "2026-12-21T21:38:05.094Z",
+        "priceUsdMt": 778,
+        "deltaPct": -0.89,
+        "asOf": "2026-12-22T21:38:09.722Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 765,
-        "comparisonAsOf": "2026-12-20T21:38:05.549Z"
+        "previousPriceUsdMt": 785,
+        "comparisonAsOf": "2026-12-21T21:38:05.094Z"
       },
       {
         "port": "Busan",
@@ -90,13 +90,13 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 990,
-        "deltaPct": 3.66,
-        "asOf": "2026-12-21T21:38:05.544Z",
+        "priceUsdMt": 980,
+        "deltaPct": -1.01,
+        "asOf": "2026-12-22T21:38:10.034Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 955,
-        "comparisonAsOf": "2026-12-20T21:38:06.056Z"
+        "previousPriceUsdMt": 990,
+        "comparisonAsOf": "2026-12-21T21:38:05.544Z"
       },
       {
         "port": "Busan",
@@ -105,12 +105,12 @@
         "fuel": "HSFO",
         "defaultDensity": 991,
         "priceUsdMt": 610,
-        "deltaPct": 4.99,
-        "asOf": "2026-12-21T22:41:14.003Z",
+        "deltaPct": 0,
+        "asOf": "2026-12-22T21:38:09.869Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 581,
-        "comparisonAsOf": "2026-12-20T21:38:05.853Z"
+        "previousPriceUsdMt": 610,
+        "comparisonAsOf": "2026-12-21T22:41:14.003Z"
       },
       {
         "port": "Singapore",
@@ -243,24 +243,24 @@
   "indices": {
     "bdi": {
       "value": 3277,
-      "deltaPct": 0.8,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-22T14:22:11.497Z"
+      "asOf": "2026-12-22T14:49:31.520Z"
     },
     "capesizeTc": {
       "value": 5410,
-      "deltaPct": 2.11,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-22T14:22:11.795Z"
+      "asOf": "2026-12-22T14:49:31.668Z"
     },
     "panamaxTc": {
       "value": 2263,
-      "deltaPct": -0.48,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-22T14:22:11.968Z"
+      "asOf": "2026-12-22T14:49:31.692Z"
     },
     "bdti": {
       "value": 1185,
@@ -273,6 +273,261 @@
   },
   "news": [
     {
+      "title": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
+      "link": "https://gcaptain.com/trump-rolls-back-biden-era-financial-safeguards-for-offshore-oil-and-gas-decommissioning/",
+      "pubDate": "Tue, 22 Dec 2026 22:19:27 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The Trump administration on Tuesday finalized a rule easing financial assurance requirements for offshore oil and gas companies, rolling back Biden-era safeguards designed to protect taxpayers from the cost of...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 4,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/10/2018-10-09T013728Z_1641398557_RC1134347600_RTRMADP_3_STORM-MICHAEL-ENERGY.jpg",
+      "en": {
+        "headline": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
+        "summary": "The Trump administration on Tuesday finalized a rule easing financial assurance requirements for offshore oil and gas companies, rolling back Biden-era safeguards designed to protect taxpayers from the cost of...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+      "link": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+      "pubDate": "Tue, 22 Dec 2026 21:26:10 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S....",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 5,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-2.22.51-PM-800x475.jpg",
+      "en": {
+        "headline": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+        "summary": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S....",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
+      "link": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
+      "pubDate": "Tue, 22 Dec 2026 20:19:08 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The European Union is moving to cut oil and LNG tankers carrying Russian protection and indemnity (P&#38;I) insurance off from European ports and maritime services, significantly expanding its sanctions regime...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/20261217-FVB-3-800x534.jpg",
+      "en": {
+        "headline": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
+        "summary": "The European Union is moving to cut oil and LNG tankers carrying Russian protection and indemnity (P&#38;I) insurance off from European ports and maritime services, significantly expanding its sanctions regime...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Supertanker Rates Likely to Stay Elevated After Soaring in 2026",
+      "link": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
+      "pubDate": "Tue, 22 Dec 2026 20:09:49 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The cost of shipping oil on the largest tankers has stabilized at historically high levels after October's record peaks and will likely remain above pre-war levels in 2027 as attacks on ships continue around the Strait of Hormuz.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/04/shutterstock_2673491375.jpg",
+      "en": {
+        "headline": "Supertanker Rates Likely to Stay Elevated After Soaring in 2026",
+        "summary": "The cost of shipping oil on the largest tankers has stabilized at historically high levels after October's record peaks and will likely remain above pre-war levels in 2027 as attacks on ships continue around the Strait of Hormuz.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
+      "link": "https://gcaptain.com/china-bound-tankers-with-venezuelan-oil-pivot-to-southeast-asia/",
+      "pubDate": "Tue, 22 Dec 2026 20:09:08 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Two tankers carrying Venezuelan oil are heading toward Southeast Asia, after previously signaling they would deliver the first cargoes from the country to China since the ouster of Nicolás Maduro.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/09/shutterstock_435369952.jpg",
+      "en": {
+        "headline": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
+        "summary": "Two tankers carrying Venezuelan oil are heading toward Southeast Asia, after previously signaling they would deliver the first cargoes from the country to China since the ouster of Nicolás Maduro.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Jones Act Waiver Shipments Top 100 Million Barrels as Debate Intensifies",
+      "link": "https://gcaptain.com/jones-act-waiver-shipments-top-100-million-barrels-as-debate-intensifies/",
+      "pubDate": "Tue, 22 Dec 2026 20:08:13 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Foreign-flagged vessels have transported more than 100 million barrels of energy and fertilizer products between U.S. ports under the Trump administration’s emergency Jones Act waiver, according to a new analysis...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/09/shutterstock_2507213927-800x450.jpg",
+      "en": {
+        "headline": "Jones Act Waiver Shipments Top 100 Million Barrels as Debate Intensifies",
+        "summary": "Foreign-flagged vessels have transported more than 100 million barrels of energy and fertilizer products between U.S. ports under the Trump administration’s emergency Jones Act waiver, according to a new analysis...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
+      "link": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market/",
+      "pubDate": "Tue, 22 Dec 2026 20:00:00 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the 9,800 dwt chemical a",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 7,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2023/11/City-Island-Stainless-Tankers.jpg",
+      "en": {
+        "headline": "Jiangsu Zhiyuan breaks into chemical tanker market",
+        "summary": "China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the 9,800 dwt chemical a",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Yang Ming’s dry bulk arm seals $32m coal shipping deal",
+      "link": "https://splash247.com/yang-mings-dry-bulk-arm-seals-32m-coal-shipping-deal/",
+      "pubDate": "Tue, 22 Dec 2026 19:34:00 +0000",
+      "source": "Splash247",
+      "category": "Bunker",
+      "summary": "Taiwanese liner giant Yang Ming’s dry bulk subsidiary Kuang Ming Shipping has secured a NT$1.05bn ($31.9m) contract to transport coal from Colombia for state-owned utility Taiwan Power Company. The award, disclosed through Taiwan’s government procurement system this week, follows",
+      "tag": "Bunker",
+      "tagClass": "",
+      "hoursAgo": 7,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2025/10/Kuang-Ming-Shipping.jpg",
+      "en": {
+        "headline": "Yang Ming’s dry bulk arm seals $32m coal shipping deal",
+        "summary": "Taiwanese liner giant Yang Ming’s dry bulk subsidiary Kuang Ming Shipping has secured a NT$1.05bn ($31.9m) contract to transport coal from Colombia for state-owned utility Taiwan Power Company. The award, disclosed through Taiwan’s government procurement system this week, follows",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Allseas lands $260m pipelayer in Saipem merger fallout",
+      "link": "https://splash247.com/allseas-lands-260m-pipelayer-in-saipem-merger-fallout/",
+      "pubDate": "Tue, 22 Dec 2026 19:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Swiss offshore contractor Allseas has emerged as the buyer of Subsea7’s Seven Borealis, striking a $260m deal for the heavy-lift and pipelay vessel earmarked for disposal under the Norwegian contractor’s merger with Italy’s Saipem. The transaction comes with a leaseback agreement",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2021/07/Seven-Borealis-Subsea-7.jpg",
+      "en": {
+        "headline": "Allseas lands $260m pipelayer in Saipem merger fallout",
+        "summary": "Swiss offshore contractor Allseas has emerged as the buyer of Subsea7’s Seven Borealis, striking a $260m deal for the heavy-lift and pipelay vessel earmarked for disposal under the Norwegian contractor’s merger with Italy’s Saipem. The transaction comes with a leaseback agreement",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Solstad wraps up $250m financing deal covering flagship CSV",
+      "link": "https://splash247.com/solstad-wraps-up-250m-financing-deal-covering-flagship-csv/",
+      "pubDate": "Tue, 22 Dec 2026 18:27:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Norwegian offshore vessel owner Solstad Offshore has secured a $250m financing package covering the refinancing of existing debt and the acquisition of the large construction support vessel Normand Maximus. The Oslo-listed outfit has signed up for $230m in senior secured term loa",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/09/Normand-Maximus.jpg",
+      "en": {
+        "headline": "Solstad wraps up $250m financing deal covering flagship CSV",
+        "summary": "Norwegian offshore vessel owner Solstad Offshore has secured a $250m financing package covering the refinancing of existing debt and the acquisition of the large construction support vessel Normand Maximus. The Oslo-listed outfit has signed up for $230m in senior secured term loa",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Havila Shipping sells subsea vessel to tackle debt",
+      "link": "https://splash247.com/havila-shipping-sells-subsea-vessel-to-tackle-debt/",
+      "pubDate": "Tue, 22 Dec 2026 18:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Norwegian offshore vessel owner Havila Shipping has sold one of its subsea vessels to a company controlled by its parent, Havila Holding, ahead of a bond repayment deadline later this month. The Oslo-listed company has offloaded the 2011-built Havila Subsea in a related-party tra",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 9,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2020/08/Reach-Havila-Subsea.jpg",
+      "en": {
+        "headline": "Havila Shipping sells subsea vessel to tackle debt",
+        "summary": "Norwegian offshore vessel owner Havila Shipping has sold one of its subsea vessels to a company controlled by its parent, Havila Holding, ahead of a bond repayment deadline later this month. The Oslo-listed company has offloaded the 2011-built Havila Subsea in a related-party tra",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Nam Cheong locks in up to 20 years of work for AHTS newbuild",
+      "link": "https://splash247.com/nam-cheong-locks-in-up-to-20-years-of-work-for-ahts-newbuild/",
+      "pubDate": "Tue, 22 Dec 2026 17:23:00 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Malaysian offshore vessel owner and shipbuilder Nam Cheong has secured a build-and-charter deal worth up to $190m, marking its entry into the Papua New Guinea offshore market. The Singapore-listed company will build a 100-tonne bollard pull anchor handling tug supply (AHTS) vesse",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 9,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2025/04/Nam-Cheong-AHTS.jpg",
+      "en": {
+        "headline": "Nam Cheong locks in up to 20 years of work for AHTS newbuild",
+        "summary": "Malaysian offshore vessel owner and shipbuilder Nam Cheong has secured a build-and-charter deal worth up to $190m, marking its entry into the Papua New Guinea offshore market. The Singapore-listed company will build a 100-tonne bollard pull anchor handling tug supply (AHTS) vesse",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "BW Offshore buys out Macquarie in Barossa FPSO deal",
+      "link": "https://splash247.com/bw-offshore-buys-out-macquarie-in-barossa-fpso-deal/",
+      "pubDate": "Tue, 22 Dec 2026 17:00:00 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Oslo-listed FPSO specialist BW Offshore has struck an $86.75m deal to buy out Macquarie&#8217;s interest in the floating production unit serving Santos&#8217; Barossa gas development off northern Australia. The acquisition will lift BW Offshore&#8217;s stake in the company owning",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 10,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/09/FPSO-BW-Offshore-BW-Opal.jpg",
+      "en": {
+        "headline": "BW Offshore buys out Macquarie in Barossa FPSO deal",
+        "summary": "Oslo-listed FPSO specialist BW Offshore has struck an $86.75m deal to buy out Macquarie&#8217;s interest in the floating production unit serving Santos&#8217; Barossa gas development off northern Australia. The acquisition will lift BW Offshore&#8217;s stake in the company owning",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping",
+      "link": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/",
+      "pubDate": "Tue, 22 Dec 2026 16:34:23 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "A fresh wave of attacks on commercial shipping across the Middle East has seen seven vessels reported struck since Sunday, including an LNG tanker off the United Arab Emirates and...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 10,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070638Z_338547315_RC2HZOA5BTXG_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x453.jpg",
+      "en": {
+        "headline": "LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping",
+        "summary": "A fresh wave of attacks on commercial shipping across the Middle East has seen seven vessels reported struck since Sunday, including an LNG tanker off the United Arab Emirates and...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Norway Boosts Shipbuilding Subsidies as Hydrogen and Ammonia Projects Face Rising Costs",
+      "link": "https://gcaptain.com/norway-boosts-shipbuilding-subsidies-as-hydrogen-and-ammonia-projects-face-rising-costs/",
+      "pubDate": "Tue, 22 Dec 2026 16:13:05 +0000",
+      "source": "gCaptain",
+      "category": "Carbon",
+      "summary": "Norway is increasing financial support for hydrogen- and ammonia-powered ships as higher-than-anticipated costs threaten to slow the commercial adoption of zero-emission maritime technologies. Norwegian government funding agency Enova announced a...",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 10,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/Veer_2_x_26000_Zero_Emission_Bulk_Carriers201-800x450.jpeg",
+      "en": {
+        "headline": "Norway Boosts Shipbuilding Subsidies as Hydrogen and Ammonia Projects Face Rising Costs",
+        "summary": "Norway is increasing financial support for hydrogen- and ammonia-powered ships as higher-than-anticipated costs threaten to slow the commercial adoption of zero-emission maritime technologies. Norwegian government funding agency Enova announced a...",
+        "source": "gCaptain"
+      }
+    },
+    {
       "title": "Coast Guard Adds $60 Million to Kodiak Pier Upgrade for Arctic Security Cutters",
       "link": "https://gcaptain.com/coast-guard-adds-60-million-to-kodiak-pier-upgrade-for-arctic-security-cutters/",
       "pubDate": "Tue, 22 Dec 2026 11:26:02 +0000",
@@ -281,267 +536,12 @@
       "summary": "The U.S. Coast Guard is upgrading Kodiak's waterfront infrastructure to accommodate its next generation of Arctic cutters, with a new $60 million contract modification adding berthing capacity for two major vessels, including Arctic Security Cutters.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 3,
+      "hoursAgo": 15,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/09/250820-G-G0200-1002.jpg",
       "en": {
         "headline": "Coast Guard Adds $60 Million to Kodiak Pier Upgrade for Arctic Security Cutters",
         "summary": "The U.S. Coast Guard is upgrading Kodiak's waterfront infrastructure to accommodate its next generation of Arctic cutters, with a new $60 million contract modification adding berthing capacity for two major vessels, including Arctic Security Cutters.",
         "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
-      "link": "https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/",
-      "pubDate": "Tue, 22 Dec 2026 11:10:32 +0000",
-      "source": "gCaptain",
-      "category": "S&P",
-      "summary": "Iran has ramped up purchases of food and animal feed from Russia through its northern ports on the Caspian Sea as it tries to offset the impact of the US military blockade of its major trade hubs on the Persian Gulf.",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 3,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/07/CENTCOM-Blockade.jpeg",
-      "en": {
-        "headline": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
-        "summary": "Iran has ramped up purchases of food and animal feed from Russia through its northern ports on the Caspian Sea as it tries to offset the impact of the US military blockade of its major trade hubs on the Persian Gulf.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Greenland Wants Prosperity Payoff from US and Danish Military Buildup",
-      "link": "https://gcaptain.com/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
-      "pubDate": "Tue, 22 Dec 2026 11:05:26 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Greenland wants to turn a growing Danish and US military presence into a new pillar for its economy, which relies on fishing and grants from Denmark, as local firms find ways to scale up to cope with rising demand.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 3,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/09/2026-09-07T140157Z_1942348378_RC2AENAUEHNW_RTRMADP_3_EU-GREENLAND-800x533.jpg",
-      "en": {
-        "headline": "Greenland Wants Prosperity Payoff from US and Danish Military Buildup",
-        "summary": "Greenland wants to turn a growing Danish and US military presence into a new pillar for its economy, which relies on fishing and grants from Denmark, as local firms find ways to scale up to cope with rising demand.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Hubei shipbuilder lands deal for up to 20 electric bulkers",
-      "link": "https://splash247.com/hubei-shipbuilder-lands-deal-for-up-to-20-electric-bulkers/",
-      "pubDate": "Tue, 22 Dec 2026 08:33:44 +0000",
-      "source": "Splash247",
-      "category": "Bunker",
-      "summary": "China’s Hubei Guangji Green Energy Shipbuilding has secured a deal covering up to 20 battery-powered inland bulk carriers featuring swappable battery systems. The Wuxue-based builder signed an agreement with compatriot Hubei Yunhui Navigation Technology on December 18 for a serie",
-      "tag": "Bunker",
-      "tagClass": "",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2015/03/Bulker_at_sunset-e1620797827712.jpg",
-      "en": {
-        "headline": "Hubei shipbuilder lands deal for up to 20 electric bulkers",
-        "summary": "China’s Hubei Guangji Green Energy Shipbuilding has secured a deal covering up to 20 battery-powered inland bulk carriers featuring swappable battery systems. The Wuxue-based builder signed an agreement with compatriot Hubei Yunhui Navigation Technology on December 18 for a serie",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Pistiolis hands Chinese shipyard venture its first tanker order",
-      "link": "https://splash247.com/pistiolis-hands-chinese-shipyard-venture-its-first-tanker-order/",
-      "pubDate": "Tue, 22 Dec 2026 08:27:12 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Greek shipowner Evangelos Pistiolis has returned to Guangzhou Shipyard International (GSI) for four MR product tankers, providing a newly established Chinese shipbuilding venture with its first tanker contract. Pistiolis’ privately held Central Group signed up for the four 50,000",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2021/05/Guangzhou-Shipyard-International-GSI.jpg",
-      "en": {
-        "headline": "Pistiolis hands Chinese shipyard venture its first tanker order",
-        "summary": "Greek shipowner Evangelos Pistiolis has returned to Guangzhou Shipyard International (GSI) for four MR product tankers, providing a newly established Chinese shipbuilding venture with its first tanker contract. Pistiolis’ privately held Central Group signed up for the four 50,000",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Great Eastern offloads ageing MR in tanker fleet reshuffle",
-      "link": "https://splash247.com/great-eastern-offloads-ageing-mr-in-tanker-fleet-reshuffle/",
-      "pubDate": "Tue, 22 Dec 2026 08:13:48 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "India’s Great Eastern Shipping has moved to offload one of its oldest product tankers, days after striking a deal to acquire a younger MR. The Mumbai-listed shipowner said in a filing it has struck a deal to sell the 2007-built Jag Pushpa to an unrelated third party. The 47,400 d",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2024/02/Great-Eastern-Shipping-e1708333002877.jpg",
-      "en": {
-        "headline": "Great Eastern offloads ageing MR in tanker fleet reshuffle",
-        "summary": "India’s Great Eastern Shipping has moved to offload one of its oldest product tankers, days after striking a deal to acquire a younger MR. The Mumbai-listed shipowner said in a filing it has struck a deal to sell the 2007-built Jag Pushpa to an unrelated third party. The 47,400 d",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "DOF lands major North Sea decommissioning deal with TAQA",
-      "link": "https://splash247.com/dof-lands-major-north-sea-decommissioning-deal-with-taqa/",
-      "pubDate": "Tue, 22 Dec 2026 08:09:53 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Norwegian offshore vessel owner and subsea contractor DOF has landed one of the largest decommissioning contracts in its history, securing work across several UK North Sea fields through 2033. The Oslo-listed company’s UK subsea arm has been tapped by Abu Dhabi-owned TAQA Bratani",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/07/Cormorant-Alpha-TAQA.jpg",
-      "en": {
-        "headline": "DOF lands major North Sea decommissioning deal with TAQA",
-        "summary": "Norwegian offshore vessel owner and subsea contractor DOF has landed one of the largest decommissioning contracts in its history, securing work across several UK North Sea fields through 2033. The Oslo-listed company’s UK subsea arm has been tapped by Abu Dhabi-owned TAQA Bratani",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Lawmakers Demand Saltchuk End Refusal to Bargain With U.S. Mariners",
-      "link": "https://gcaptain.com/lawmakers-demand-saltchuk-end-refusal-to-bargain-with-u-s-mariners/",
-      "pubDate": "Mon, 21 Dec 2026 21:56:24 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Twenty-four members of Congress are pressing Seattle-based Saltchuk Resources and its tanker subsidiaries to end a nearly three-year labor dispute involving U.S. merchant mariners, raising concerns over the companies’ continued...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 16,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/07/shutterstock_167611454.jpg",
-      "en": {
-        "headline": "Lawmakers Demand Saltchuk End Refusal to Bargain With U.S. Mariners",
-        "summary": "Twenty-four members of Congress are pressing Seattle-based Saltchuk Resources and its tanker subsidiaries to end a nearly three-year labor dispute involving U.S. merchant mariners, raising concerns over the companies’ continued...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Bahrain’s ASRY expands into Oman with shipyard deal",
-      "link": "https://splash247.com/bahrains-asry-expands-into-oman-with-shipyard-deal/",
-      "pubDate": "Mon, 21 Dec 2026 20:46:43 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Bahrain’s Arab Shipbuilding and Repair Yard (ASRY) is expanding into Oman through a joint venture with local industrial and maritime services player Seven Seas Group. The two companies have signed a pair of agreements covering the establishment of ASRY Oman and the management, op",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 17,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/05/ASRY.jpg",
-      "en": {
-        "headline": "Bahrain’s ASRY expands into Oman with shipyard deal",
-        "summary": "Bahrain’s Arab Shipbuilding and Repair Yard (ASRY) is expanding into Oman through a joint venture with local industrial and maritime services player Seven Seas Group. The two companies have signed a pair of agreements covering the establishment of ASRY Oman and the management, op",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Langh Ship returns to China for MPP trio",
-      "link": "https://splash247.com/langh-ship-returns-to-china-for-mpp-trio/",
-      "pubDate": "Mon, 21 Dec 2026 20:23:21 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Finnish shipowner Langh Ship has booked three multipurpose vessels at China’s Guangji shipyard, extending its longstanding partnership with compatriot stainless steel producer Outokumpu. The 7,800 dwt newbuildings are scheduled to enter service in the summer of 2029, replacing th",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 18,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Langh-Ship-MPP.jpg",
-      "en": {
-        "headline": "Langh Ship returns to China for MPP trio",
-        "summary": "Finnish shipowner Langh Ship has booked three multipurpose vessels at China’s Guangji shipyard, extending its longstanding partnership with compatriot stainless steel producer Outokumpu. The 7,800 dwt newbuildings are scheduled to enter service in the summer of 2029, replacing th",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Court Upholds FMC Enforcement Powers in $18 Million Shipping Retaliation Case",
-      "link": "https://gcaptain.com/court-upholds-fmc-enforcement-powers-in-18-million-shipping-retaliation-case/",
-      "pubDate": "Mon, 21 Dec 2026 20:04:24 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "A U.S. federal appeals court has upheld a $17.6 million award against Maersk’s Hamburg Süd, rejecting a constitutional challenge to the Federal Maritime Commission’s authority to adjudicate complaints against ocean...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/shutterstock_2632941739.jpg",
-      "en": {
-        "headline": "Court Upholds FMC Enforcement Powers in $18 Million Shipping Retaliation Case",
-        "summary": "A U.S. federal appeals court has upheld a $17.6 million award against Maersk’s Hamburg Süd, rejecting a constitutional challenge to the Federal Maritime Commission’s authority to adjudicate complaints against ocean...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "IMO Sets Course for Mandatory Autonomous Shipping Rules by 2032",
-      "link": "https://gcaptain.com/imo-sets-course-for-mandatory-autonomous-shipping-rules-by-2032/",
-      "pubDate": "Mon, 21 Dec 2026 18:10:41 +0000",
-      "source": "gCaptain",
-      "category": "Carbon",
-      "summary": "The International Maritime Organization (IMO) has taken another step toward establishing mandatory international safety regulations for autonomous and remotely operated commercial ships, with binding rules targeted to enter into force...",
-      "tag": "Carbon",
-      "tagClass": "tag-carbon",
-      "hoursAgo": 20,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/MSC-pic_inside-800x600.jpeg",
-      "en": {
-        "headline": "IMO Sets Course for Mandatory Autonomous Shipping Rules by 2032",
-        "summary": "The International Maritime Organization (IMO) has taken another step toward establishing mandatory international safety regulations for autonomous and remotely operated commercial ships, with binding rules targeted to enter into force...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Knutsen NYK sweetens bid to take KNOT Offshore Partners private",
-      "link": "https://splash247.com/knutsen-nyk-sweetens-bid-to-take-knot-offshore-partners-private/",
-      "pubDate": "Mon, 21 Dec 2026 18:08:31 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Knutsen NYK Offshore Tankers has returned with a 25% higher offer to take its New York-listed shuttle tanker arm private, nine months after its previous takeover attempt fell through. The joint venture between Trygve Seglem’s TS Shipping Invest and Japan’s NYK has tabled a fresh ",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 20,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2022/07/Ingrid-Knutsen.jpg",
-      "en": {
-        "headline": "Knutsen NYK sweetens bid to take KNOT Offshore Partners private",
-        "summary": "Knutsen NYK Offshore Tankers has returned with a 25% higher offer to take its New York-listed shuttle tanker arm private, nine months after its previous takeover attempt fell through. The joint venture between Trygve Seglem’s TS Shipping Invest and Japan’s NYK has tabled a fresh ",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
-      "link": "https://gcaptain.com/imo-chief-demands-action-after-15-ships-attacked-in-a-single-week/",
-      "pubDate": "Mon, 21 Dec 2026 18:07:13 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "International Maritime Organization (IMO) Secretary-General Arsenio Dominguez has issued a renewed call for governments to take concrete action to protect merchant shipping after 15 vessels were attacked worldwide last week,...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 20,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/IMO-Sec-Gen-MSC-112.jpg",
-      "en": {
-        "headline": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
-        "summary": "International Maritime Organization (IMO) Secretary-General Arsenio Dominguez has issued a renewed call for governments to take concrete action to protect merchant shipping after 15 vessels were attacked worldwide last week,...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "BW LPG to pocket $103m from VLGC sale",
-      "link": "https://splash247.com/bw-lpg-to-pocket-103m-from-vlgc-sale/",
-      "pubDate": "Mon, 21 Dec 2026 18:01:50 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Oslo- and New York-listed BW LPG is set to pocket more than $100m from the sale of one of the very large gas carriers picked up in its landmark fleet deal with Avance Gas. The Andreas Sohmen-Pao-led BW Group company has struck a deal to offload the 2015-built BW Breeze to an undi",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 20,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/BW-Breeze.jpg",
-      "en": {
-        "headline": "BW LPG to pocket $103m from VLGC sale",
-        "summary": "Oslo- and New York-listed BW LPG is set to pocket more than $100m from the sale of one of the very large gas carriers picked up in its landmark fleet deal with Avance Gas. The Andreas Sohmen-Pao-led BW Group company has struck a deal to offload the 2015-built BW Breeze to an undi",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Vasileiadis upsizes boxship ambitions with Hengli deal",
-      "link": "https://splash247.com/vasileiadis-upsizes-boxship-ambitions-with-hengli-deal/",
-      "pubDate": "Mon, 21 Dec 2026 17:54:21 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Greek shipowner Vyron Vasileiadis is stepping up his push into container shipping with a fresh batch of larger feeders at China’s Hengli Shipbuilding. Shipbuilding sources have linked his OceanV Maritime to an order for two 3,200 teu boxships at the Dalian-based yard, with option",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 20,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/01/Hengli-Shipbuilding.jpg",
-      "en": {
-        "headline": "Vasileiadis upsizes boxship ambitions with Hengli deal",
-        "summary": "Greek shipowner Vyron Vasileiadis is stepping up his push into container shipping with a fresh batch of larger feeders at China’s Hengli Shipbuilding. Shipbuilding sources have linked his OceanV Maritime to an order for two 3,200 teu boxships at the Dalian-based yard, with option",
-        "source": "Splash247"
       }
     }
   ]
