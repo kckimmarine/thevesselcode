@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "startedAt": "2026-12-24T02:58:55.608Z",
+  "startedAt": "2026-12-24T14:35:17.692Z",
   "flags": {
     "market": true,
     "fleet": false,
@@ -10,7 +10,7 @@
     "market": {
       "ok": true,
       "exitCode": 0,
-      "durationMs": 5368,
+      "durationMs": 7524,
       "label": "market:fetch",
       "normalize": {
         "ok": true,
@@ -20,5 +20,5 @@
   },
   "warnings": [],
   "ok": true,
-  "completedAt": "2026-12-24T02:59:01.001Z"
+  "completedAt": "2026-12-24T14:35:25.218Z"
 }

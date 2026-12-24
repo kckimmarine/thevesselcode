@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T02:59:00.934Z",
-    "updatedAt": "2026-12-24T02:59:00.888Z",
+    "generatedAt": "2026-12-24T14:35:25.210Z",
+    "updatedAt": "2026-12-24T14:35:25.187Z",
     "benchmarkAsOf": "2026-12-24",
     "fetchStatus": "partial",
     "rssErrors": [
@@ -243,21 +243,21 @@
   "indices": {
     "bdi": {
       "value": 3259,
-      "deltaPct": -0.55,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-24T02:40:04.058Z"
     },
     "capesizeTc": {
       "value": 5411,
-      "deltaPct": 0.02,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-23T19:15:13.948Z"
     },
     "panamaxTc": {
       "value": 2251,
-      "deltaPct": -0.53,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-23T19:15:13.967Z"
@@ -281,7 +281,7 @@
       "summary": "Hutchison Ports’ Yantian container terminal in southern China has handled more than 17m teu this year, with a growing inland logistics network and stronger cargo flows through Hong Kong helping push volumes to a new record. The Shenzhen gateway reached the milestone this week, ha",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
+      "hoursAgo": 17,
       "imageUrl": "https://splash247.com/wp-content/uploads/2024/12/Hutchison-Ports-Yantian.jpg",
       "en": {
         "headline": "Yantian breaks 17m teu barrier amid inland cargo surge",
@@ -298,7 +298,7 @@
       "summary": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment, publi",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 6,
+      "hoursAgo": 17,
       "imageUrl": "https://splash247.com/wp-content/uploads/2024/02/Sovcomflot-tanker.jpg",
       "en": {
         "headline": "Sanctions now cover a fifth of global crude tanker capacity",
@@ -315,7 +315,7 @@
       "summary": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the w",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 6,
+      "hoursAgo": 17,
       "imageUrl": "https://splash247.com/wp-content/uploads/2023/04/Mariel-Container-Terminal-TCM-Cuba.jpg",
       "en": {
         "headline": "Cuba-bound shipping faces mounting US enforcement risks",
@@ -332,7 +332,7 @@
       "summary": "Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker sp",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 6,
+      "hoursAgo": 17,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Gulf-Energy-Maritime.jpg",
       "en": {
         "headline": "Abu Dhabi investor swoops for control of Gulf Energy Maritime",
@@ -349,7 +349,7 @@
       "summary": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an un",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 6,
+      "hoursAgo": 18,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping.jpg",
       "en": {
         "headline": "Great Eastern steps up tanker expansion with MR newbuild pair",
@@ -366,7 +366,7 @@
       "summary": "South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800 dwt vessel had lift",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 6,
+      "hoursAgo": 18,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Seong-Ho-Shipping-chemical-tanker.jpg",
       "en": {
         "headline": "Seong Ho ups chemical tanker order at SK Oceanplant",
@@ -383,7 +383,7 @@
       "summary": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region, with only a limited pool of aging carriers available to keep shipments flowing.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 8,
+      "hoursAgo": 19,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/06/shutterstock_38556556.jpg",
       "en": {
         "headline": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
@@ -400,7 +400,7 @@
       "summary": "From war in the Strait of Hormuz to the political impasse over shipping&#8217;s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 9,
+      "hoursAgo": 21,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/01/G-EH9LGXUAA3k85-800x533.png",
       "en": {
         "headline": "Five Stories That Shook the Maritime World in 2026",
@@ -417,7 +417,7 @@
       "summary": "Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 10,
+      "hoursAgo": 21,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-800x467.jpg",
       "en": {
         "headline": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
@@ -434,7 +434,7 @@
       "summary": "Australia’s Woodside Energy has shipped the first liquefied natural gas (LNG) cargo from its $12.5 billion Scarborough Energy Project, bringing a major new source of LNG supply online as disruptions...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 10,
+      "hoursAgo": 21,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/woodside_home_banner_scarborough-first-cargo-1_3840x1520_1_0.tmb-hero.jpg",
       "en": {
         "headline": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
@@ -451,7 +451,7 @@
       "summary": "India is moving ahead with plans to develop five major shipbuilding clusters along its coastline as the country seeks to emerge as a global shipbuilding power and an alternative to...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 10,
+      "hoursAgo": 22,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/07/Cochin-Shipyard-India-800x450.jpg",
       "en": {
         "headline": "India Advances Five Mega Shipbuilding Clusters in $10 Billion Industrial Push",
@@ -468,7 +468,7 @@
       "summary": "China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the 9,800 dwt chemical a",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 17,
+      "hoursAgo": 29,
       "imageUrl": "https://splash247.com/wp-content/uploads/2023/11/City-Island-Stainless-Tankers.jpg",
       "en": {
         "headline": "Jiangsu Zhiyuan breaks into chemical tanker market",
@@ -485,7 +485,7 @@
       "summary": "The Trump administration has finalised a rollback of US offshore oil and gas bonding rules that it estimates will cut the financial guarantees required from the industry by $6.2bn. The Marine Minerals Administration said on Tuesday that operators would remain responsible for plug",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 18,
+      "hoursAgo": 29,
       "imageUrl": "https://splash247.com/wp-content/uploads/2025/01/Donald-Trump-signing.jpg",
       "en": {
         "headline": "US slashes offshore decom guarantees by $6.2bn",
@@ -502,7 +502,7 @@
       "summary": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 18,
+      "hoursAgo": 29,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x467.jpg",
       "en": {
         "headline": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
@@ -519,7 +519,7 @@
       "summary": "South Korean shipbuilder Hanwha Ocean has denied receiving confidential floating LNG designs from rival Samsung Heavy Industries after investigators searched its offices on Tuesday. Investigators from Seoul searched the shipbuilder’s Geoje headquarters and an office in the capita",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 18,
+      "hoursAgo": 29,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Hanwha-Ocean-FLNG.jpg",
       "en": {
         "headline": "Hanwha Ocean denies receiving Samsung FLNG designs after raids",
@@ -536,7 +536,7 @@
       "summary": "Nigeria’s state oil company, NNPC, and its partners have made a final investment decision on the country’s first floating LNG project, a $2.5bn development off Akwa Ibom State. NNPC, UTM FLNG, and the Delta State government signed off on the project in Abuja on Tuesday. The unit ",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 18,
+      "hoursAgo": 29,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/FLNG-AI-generated.jpg",
       "en": {
         "headline": "Nigeria gives go-ahead for $2.5bn FLNG project",
