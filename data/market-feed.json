@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T14:35:45.106Z",
-    "updatedAt": "2026-12-23T14:35:45.095Z",
-    "benchmarkAsOf": "2026-12-22",
+    "generatedAt": "2026-12-24T02:59:00.934Z",
+    "updatedAt": "2026-12-24T02:59:00.888Z",
+    "benchmarkAsOf": "2026-12-24",
     "fetchStatus": "partial",
     "rssErrors": [
       "Maritime Executive: HTTP 404"
@@ -17,8 +17,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 23",
-    "updatedLabelKo": "12월 23일"
+    "updatedLabelEn": "Dec 24",
+    "updatedLabelKo": "12월 24일"
   },
   "bunker": {
     "hubs": [
@@ -76,13 +76,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 778,
-        "deltaPct": -0.89,
-        "asOf": "2026-12-22T21:38:09.722Z",
+        "priceUsdMt": 765,
+        "deltaPct": -1.67,
+        "asOf": "2026-12-23T21:38:13.094Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 785,
-        "comparisonAsOf": "2026-12-21T21:38:05.094Z"
+        "previousPriceUsdMt": 778,
+        "comparisonAsOf": "2026-12-22T21:38:09.722Z"
       },
       {
         "port": "Busan",
@@ -90,13 +90,13 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 980,
-        "deltaPct": -1.01,
-        "asOf": "2026-12-22T21:38:10.034Z",
+        "priceUsdMt": 983,
+        "deltaPct": 0.31,
+        "asOf": "2026-12-23T21:38:14.085Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 990,
-        "comparisonAsOf": "2026-12-21T21:38:05.544Z"
+        "previousPriceUsdMt": 980,
+        "comparisonAsOf": "2026-12-22T21:38:10.034Z"
       },
       {
         "port": "Busan",
@@ -104,13 +104,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 610,
-        "deltaPct": 0,
-        "asOf": "2026-12-22T21:38:09.869Z",
+        "priceUsdMt": 620,
+        "deltaPct": 1.64,
+        "asOf": "2026-12-23T22:41:23.392Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
         "previousPriceUsdMt": 610,
-        "comparisonAsOf": "2026-12-21T22:41:14.003Z"
+        "comparisonAsOf": "2026-12-22T21:38:09.869Z"
       },
       {
         "port": "Singapore",
@@ -242,25 +242,25 @@
   },
   "indices": {
     "bdi": {
-      "value": 3277,
-      "deltaPct": 0,
+      "value": 3259,
+      "deltaPct": -0.55,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-22T14:49:31.520Z"
+      "asOf": "2026-12-24T02:40:04.058Z"
     },
     "capesizeTc": {
-      "value": 5410,
-      "deltaPct": 0,
+      "value": 5411,
+      "deltaPct": 0.02,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-22T14:49:31.668Z"
+      "asOf": "2026-12-23T19:15:13.948Z"
     },
     "panamaxTc": {
-      "value": 2263,
-      "deltaPct": 0,
+      "value": 2251,
+      "deltaPct": -0.53,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-22T14:49:31.692Z"
+      "asOf": "2026-12-23T19:15:13.967Z"
     },
     "bdti": {
       "value": 1185,
@@ -273,6 +273,193 @@
   },
   "news": [
     {
+      "title": "Yantian breaks 17m teu barrier amid inland cargo surge",
+      "link": "https://splash247.com/yantian-breaks-17m-teu-barrier-amid-inland-cargo-surge/",
+      "pubDate": "Wed, 23 Dec 2026 21:09:13 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Hutchison Ports’ Yantian container terminal in southern China has handled more than 17m teu this year, with a growing inland logistics network and stronger cargo flows through Hong Kong helping push volumes to a new record. The Shenzhen gateway reached the milestone this week, ha",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 5,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2024/12/Hutchison-Ports-Yantian.jpg",
+      "en": {
+        "headline": "Yantian breaks 17m teu barrier amid inland cargo surge",
+        "summary": "Hutchison Ports’ Yantian container terminal in southern China has handled more than 17m teu this year, with a growing inland logistics network and stronger cargo flows through Hong Kong helping push volumes to a new record. The Shenzhen gateway reached the milestone this week, ha",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Sanctions now cover a fifth of global crude tanker capacity",
+      "link": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/",
+      "pubDate": "Wed, 23 Dec 2026 20:54:21 +0000",
+      "source": "Splash247",
+      "category": "Carbon",
+      "summary": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment, publi",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2024/02/Sovcomflot-tanker.jpg",
+      "en": {
+        "headline": "Sanctions now cover a fifth of global crude tanker capacity",
+        "summary": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment, publi",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Cuba-bound shipping faces mounting US enforcement risks",
+      "link": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks/",
+      "pubDate": "Wed, 23 Dec 2026 20:40:17 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the w",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2023/04/Mariel-Container-Terminal-TCM-Cuba.jpg",
+      "en": {
+        "headline": "Cuba-bound shipping faces mounting US enforcement risks",
+        "summary": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the w",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Abu Dhabi investor swoops for control of Gulf Energy Maritime",
+      "link": "https://splash247.com/abu-dhabi-investor-swoops-for-control-of-gulf-energy-maritime/",
+      "pubDate": "Wed, 23 Dec 2026 20:37:31 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker sp",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Gulf-Energy-Maritime.jpg",
+      "en": {
+        "headline": "Abu Dhabi investor swoops for control of Gulf Energy Maritime",
+        "summary": "Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker sp",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Great Eastern steps up tanker expansion with MR newbuild pair",
+      "link": "https://splash247.com/great-eastern-steps-up-tanker-expansion-with-mr-newbuild-pair/",
+      "pubDate": "Wed, 23 Dec 2026 20:31:18 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an un",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping.jpg",
+      "en": {
+        "headline": "Great Eastern steps up tanker expansion with MR newbuild pair",
+        "summary": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an un",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Seong Ho ups chemical tanker order at SK Oceanplant",
+      "link": "https://splash247.com/seong-ho-ups-chemical-tanker-order-at-sk-oceanplant/",
+      "pubDate": "Wed, 23 Dec 2026 20:28:21 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800 dwt vessel had lift",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 6,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Seong-Ho-Shipping-chemical-tanker.jpg",
+      "en": {
+        "headline": "Seong Ho ups chemical tanker order at SK Oceanplant",
+        "summary": "South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800 dwt vessel had lift",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
+      "link": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
+      "pubDate": "Wed, 23 Dec 2026 18:36:43 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region, with only a limited pool of aging carriers available to keep shipments flowing.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/06/shutterstock_38556556.jpg",
+      "en": {
+        "headline": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
+        "summary": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region, with only a limited pool of aging carriers available to keep shipments flowing.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Five Stories That Shook the Maritime World in 2026",
+      "link": "https://gcaptain.com/five-stories-that-shook-the-maritime-world-in-2026/",
+      "pubDate": "Wed, 23 Dec 2026 17:02:34 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "From war in the Strait of Hormuz to the political impasse over shipping&#8217;s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 9,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/01/G-EH9LGXUAA3k85-800x533.png",
+      "en": {
+        "headline": "Five Stories That Shook the Maritime World in 2026",
+        "summary": "From war in the Strait of Hormuz to the political impasse over shipping&#8217;s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
+      "link": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
+      "pubDate": "Wed, 23 Dec 2026 16:45:43 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 10,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-800x467.jpg",
+      "en": {
+        "headline": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
+        "summary": "Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
+      "link": "https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan/",
+      "pubDate": "Wed, 23 Dec 2026 16:38:02 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Australia’s Woodside Energy has shipped the first liquefied natural gas (LNG) cargo from its $12.5 billion Scarborough Energy Project, bringing a major new source of LNG supply online as disruptions...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 10,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/woodside_home_banner_scarborough-first-cargo-1_3840x1520_1_0.tmb-hero.jpg",
+      "en": {
+        "headline": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
+        "summary": "Australia’s Woodside Energy has shipped the first liquefied natural gas (LNG) cargo from its $12.5 billion Scarborough Energy Project, bringing a major new source of LNG supply online as disruptions...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "India Advances Five Mega Shipbuilding Clusters in $10 Billion Industrial Push",
+      "link": "https://gcaptain.com/india-advances-five-mega-shipbuilding-clusters-in-10-billion-industrial-push/",
+      "pubDate": "Wed, 23 Dec 2026 16:28:08 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "India is moving ahead with plans to develop five major shipbuilding clusters along its coastline as the country seeks to emerge as a global shipbuilding power and an alternative to...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 10,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/07/Cochin-Shipyard-India-800x450.jpg",
+      "en": {
+        "headline": "India Advances Five Mega Shipbuilding Clusters in $10 Billion Industrial Push",
+        "summary": "India is moving ahead with plans to develop five major shipbuilding clusters along its coastline as the country seeks to emerge as a global shipbuilding power and an alternative to...",
+        "source": "gCaptain"
+      }
+    },
+    {
       "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
       "link": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market/",
       "pubDate": "Wed, 23 Dec 2026 09:00:00 +0000",
@@ -281,7 +468,7 @@
       "summary": "China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the 9,800 dwt chemical a",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 5,
+      "hoursAgo": 17,
       "imageUrl": "https://splash247.com/wp-content/uploads/2023/11/City-Island-Stainless-Tankers.jpg",
       "en": {
         "headline": "Jiangsu Zhiyuan breaks into chemical tanker market",
@@ -298,7 +485,7 @@
       "summary": "The Trump administration has finalised a rollback of US offshore oil and gas bonding rules that it estimates will cut the financial guarantees required from the industry by $6.2bn. The Marine Minerals Administration said on Tuesday that operators would remain responsible for plug",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
+      "hoursAgo": 18,
       "imageUrl": "https://splash247.com/wp-content/uploads/2025/01/Donald-Trump-signing.jpg",
       "en": {
         "headline": "US slashes offshore decom guarantees by $6.2bn",
@@ -315,7 +502,7 @@
       "summary": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
+      "hoursAgo": 18,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x467.jpg",
       "en": {
         "headline": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
@@ -332,7 +519,7 @@
       "summary": "South Korean shipbuilder Hanwha Ocean has denied receiving confidential floating LNG designs from rival Samsung Heavy Industries after investigators searched its offices on Tuesday. Investigators from Seoul searched the shipbuilder’s Geoje headquarters and an office in the capita",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
+      "hoursAgo": 18,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Hanwha-Ocean-FLNG.jpg",
       "en": {
         "headline": "Hanwha Ocean denies receiving Samsung FLNG designs after raids",
@@ -349,198 +536,11 @@
       "summary": "Nigeria’s state oil company, NNPC, and its partners have made a final investment decision on the country’s first floating LNG project, a $2.5bn development off Akwa Ibom State. NNPC, UTM FLNG, and the Delta State government signed off on the project in Abuja on Tuesday. The unit ",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
+      "hoursAgo": 18,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/FLNG-AI-generated.jpg",
       "en": {
         "headline": "Nigeria gives go-ahead for $2.5bn FLNG project",
         "summary": "Nigeria’s state oil company, NNPC, and its partners have made a final investment decision on the country’s first floating LNG project, a $2.5bn development off Akwa Ibom State. NNPC, UTM FLNG, and the Delta State government signed off on the project in Abuja on Tuesday. The unit ",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Subsea 7 keeps Solstad CSV busy through 2028",
-      "link": "https://splash247.com/subsea-7-keeps-solstad-csv-busy-through-2028/",
-      "pubDate": "Wed, 23 Dec 2026 08:30:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Norwegian offshore vessel owner Solstad Maritime has secured another year of employment for its construction support vessel Normand Subsea with long-standing client Subsea 7. The offshore engineering and construction giant has exercised a one-year option, extending the vessel’s f",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2025/03/Normand_Subsea-Subsea7.jpg",
-      "en": {
-        "headline": "Subsea 7 keeps Solstad CSV busy through 2028",
-        "summary": "Norwegian offshore vessel owner Solstad Maritime has secured another year of employment for its construction support vessel Normand Subsea with long-standing client Subsea 7. The offshore engineering and construction giant has exercised a one-year option, extending the vessel’s f",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "DeepOcean bags US Gulf installation job",
-      "link": "https://splash247.com/deepocean-bags-for-us-gulf-installation-job/",
-      "pubDate": "Wed, 23 Dec 2026 08:25:19 +0000",
-      "source": "Splash247",
-      "category": "Bunker",
-      "summary": "Norwegian subsea contractor DeepOcean has lined up Østensjø Rederi’s Edda Freya for a new installation campaign at a platform in the US Gulf of Mexico. An unnamed oil major has hired DeepOcean to install two dynamic umbilicals, each around 6 km long, along with buoyancy systems a",
-      "tag": "Bunker",
-      "tagClass": "",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/08/Edda-Freya.jpg",
-      "en": {
-        "headline": "DeepOcean bags US Gulf installation job",
-        "summary": "Norwegian subsea contractor DeepOcean has lined up Østensjø Rederi’s Edda Freya for a new installation campaign at a platform in the US Gulf of Mexico. An unnamed oil major has hired DeepOcean to install two dynamic umbilicals, each around 6 km long, along with buoyancy systems a",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "NCT Offshore orders two cablelayers at Vard for over $320m",
-      "link": "https://splash247.com/nct-offshore-orders-two-cablelayers-at-vard-for-over-320m/",
-      "pubDate": "Wed, 23 Dec 2026 08:19:37 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Danish owner NCT Offshore has returned to Fincantieri-owned Vard for a pair of fibre-optic cablelaying vessels in a deal worth more than €300m ($320.7m). The first ship is due to be delivered from Norway in the second quarter of 2029, followed by its sister from Vard Vung Tau in ",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/NCT-Offshore-cable-layer.jpg",
-      "en": {
-        "headline": "NCT Offshore orders two cablelayers at Vard for over $320m",
-        "summary": "Danish owner NCT Offshore has returned to Fincantieri-owned Vard for a pair of fibre-optic cablelaying vessels in a deal worth more than €300m ($320.7m). The first ship is due to be delivered from Norway in the second quarter of 2029, followed by its sister from Vard Vung Tau in ",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Archer CEO steps down after nearly seven years",
-      "link": "https://splash247.com/archer-ceo-steps-down-after-nearly-seven-years/",
-      "pubDate": "Wed, 23 Dec 2026 08:18:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Norwegian offshore services group Archer has parted ways with chief executive Dag Skindlo after nearly seven years at the helm. The Oslo-listed company said Skindlo stepped down by mutual agreement on Tuesday, with chief financial officer Espen Joranger taking over as interim CEO",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 6,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2021/04/Archer.jpg",
-      "en": {
-        "headline": "Archer CEO steps down after nearly seven years",
-        "summary": "Norwegian offshore services group Archer has parted ways with chief executive Dag Skindlo after nearly seven years at the helm. The Oslo-listed company said Skindlo stepped down by mutual agreement on Tuesday, with chief financial officer Espen Joranger taking over as interim CEO",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
-      "link": "https://gcaptain.com/trump-rolls-back-biden-era-financial-safeguards-for-offshore-oil-and-gas-decommissioning/",
-      "pubDate": "Tue, 22 Dec 2026 22:19:27 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The Trump administration on Tuesday finalized a rule easing financial assurance requirements for offshore oil and gas companies, rolling back Biden-era safeguards designed to protect taxpayers from the cost of...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 16,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/10/2018-10-09T013728Z_1641398557_RC1134347600_RTRMADP_3_STORM-MICHAEL-ENERGY.jpg",
-      "en": {
-        "headline": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
-        "summary": "The Trump administration on Tuesday finalized a rule easing financial assurance requirements for offshore oil and gas companies, rolling back Biden-era safeguards designed to protect taxpayers from the cost of...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
-      "link": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
-      "pubDate": "Tue, 22 Dec 2026 21:26:10 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S....",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 17,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-2.22.51-PM-800x475.jpg",
-      "en": {
-        "headline": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
-        "summary": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S....",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
-      "link": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
-      "pubDate": "Tue, 22 Dec 2026 20:19:08 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The European Union is moving to cut oil and LNG tankers carrying Russian protection and indemnity (P&#38;I) insurance off from European ports and maritime services, significantly expanding its sanctions regime...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/20261217-FVB-3-800x534.jpg",
-      "en": {
-        "headline": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
-        "summary": "The European Union is moving to cut oil and LNG tankers carrying Russian protection and indemnity (P&#38;I) insurance off from European ports and maritime services, significantly expanding its sanctions regime...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Supertanker Rates Likely to Stay Elevated After Soaring in 2026",
-      "link": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
-      "pubDate": "Tue, 22 Dec 2026 20:09:49 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The cost of shipping oil on the largest tankers has stabilized at historically high levels after October's record peaks and will likely remain above pre-war levels in 2027 as attacks on ships continue around the Strait of Hormuz.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/04/shutterstock_2673491375.jpg",
-      "en": {
-        "headline": "Supertanker Rates Likely to Stay Elevated After Soaring in 2026",
-        "summary": "The cost of shipping oil on the largest tankers has stabilized at historically high levels after October's record peaks and will likely remain above pre-war levels in 2027 as attacks on ships continue around the Strait of Hormuz.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
-      "link": "https://gcaptain.com/china-bound-tankers-with-venezuelan-oil-pivot-to-southeast-asia/",
-      "pubDate": "Tue, 22 Dec 2026 20:09:08 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Two tankers carrying Venezuelan oil are heading toward Southeast Asia, after previously signaling they would deliver the first cargoes from the country to China since the ouster of Nicolás Maduro.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/09/shutterstock_435369952.jpg",
-      "en": {
-        "headline": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
-        "summary": "Two tankers carrying Venezuelan oil are heading toward Southeast Asia, after previously signaling they would deliver the first cargoes from the country to China since the ouster of Nicolás Maduro.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Jones Act Waiver Shipments Top 100 Million Barrels as Debate Intensifies",
-      "link": "https://gcaptain.com/jones-act-waiver-shipments-top-100-million-barrels-as-debate-intensifies/",
-      "pubDate": "Tue, 22 Dec 2026 20:08:13 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Foreign-flagged vessels have transported more than 100 million barrels of energy and fertilizer products between U.S. ports under the Trump administration’s emergency Jones Act waiver, according to a new analysis...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/09/shutterstock_2507213927-800x450.jpg",
-      "en": {
-        "headline": "Jones Act Waiver Shipments Top 100 Million Barrels as Debate Intensifies",
-        "summary": "Foreign-flagged vessels have transported more than 100 million barrels of energy and fertilizer products between U.S. ports under the Trump administration’s emergency Jones Act waiver, according to a new analysis...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Yang Ming’s dry bulk arm seals $32m coal shipping deal",
-      "link": "https://splash247.com/yang-mings-dry-bulk-arm-seals-32m-coal-shipping-deal/",
-      "pubDate": "Tue, 22 Dec 2026 19:34:00 +0000",
-      "source": "Splash247",
-      "category": "Bunker",
-      "summary": "Taiwanese liner giant Yang Ming’s dry bulk subsidiary Kuang Ming Shipping has secured a NT$1.05bn ($31.9m) contract to transport coal from Colombia for state-owned utility Taiwan Power Company. The award, disclosed through Taiwan’s government procurement system this week, follows",
-      "tag": "Bunker",
-      "tagClass": "",
-      "hoursAgo": 19,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2025/10/Kuang-Ming-Shipping.jpg",
-      "en": {
-        "headline": "Yang Ming’s dry bulk arm seals $32m coal shipping deal",
-        "summary": "Taiwanese liner giant Yang Ming’s dry bulk subsidiary Kuang Ming Shipping has secured a NT$1.05bn ($31.9m) contract to transport coal from Colombia for state-owned utility Taiwan Power Company. The award, disclosed through Taiwan’s government procurement system this week, follows",
         "source": "Splash247"
       }
     }
