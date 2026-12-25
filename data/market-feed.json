@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T14:35:25.210Z",
-    "updatedAt": "2026-12-24T14:35:25.187Z",
+    "generatedAt": "2026-12-25T02:52:06.107Z",
+    "updatedAt": "2026-12-25T02:52:06.086Z",
     "benchmarkAsOf": "2026-12-24",
     "fetchStatus": "partial",
     "rssErrors": [
@@ -17,8 +17,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 24",
-    "updatedLabelKo": "12월 24일"
+    "updatedLabelEn": "Dec 25",
+    "updatedLabelKo": "12월 25일"
   },
   "bunker": {
     "hubs": [
@@ -76,13 +76,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 765,
-        "deltaPct": -1.67,
-        "asOf": "2026-12-23T21:38:13.094Z",
+        "priceUsdMt": 780,
+        "deltaPct": 1.96,
+        "asOf": "2026-12-24T22:41:19.273Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 778,
-        "comparisonAsOf": "2026-12-22T21:38:09.722Z"
+        "previousPriceUsdMt": 765,
+        "comparisonAsOf": "2026-12-23T21:38:13.094Z"
       },
       {
         "port": "Busan",
@@ -105,12 +105,12 @@
         "fuel": "HSFO",
         "defaultDensity": 991,
         "priceUsdMt": 620,
-        "deltaPct": 1.64,
-        "asOf": "2026-12-23T22:41:23.392Z",
+        "deltaPct": 0,
+        "asOf": "2026-12-24T22:41:19.204Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 610,
-        "comparisonAsOf": "2026-12-22T21:38:09.869Z"
+        "previousPriceUsdMt": 620,
+        "comparisonAsOf": "2026-12-23T22:41:23.392Z"
       },
       {
         "port": "Singapore",
@@ -242,25 +242,25 @@
   },
   "indices": {
     "bdi": {
-      "value": 3259,
-      "deltaPct": 0,
+      "value": 3248,
+      "deltaPct": -0.34,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-24T02:40:04.058Z"
+      "asOf": "2026-12-24T16:06:18.846Z"
     },
     "capesizeTc": {
-      "value": 5411,
-      "deltaPct": 0,
+      "value": 5398,
+      "deltaPct": -0.24,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-23T19:15:13.948Z"
+      "asOf": "2026-12-24T19:45:11.895Z"
     },
     "panamaxTc": {
-      "value": 2251,
-      "deltaPct": 0,
+      "value": 2246,
+      "deltaPct": -0.22,
       "unit": "pts",
       "source": "market_reporting",
-      "asOf": "2026-12-23T19:15:13.967Z"
+      "asOf": "2026-12-24T19:45:12.186Z"
     },
     "bdti": {
       "value": 1185,
@@ -273,20 +273,122 @@
   },
   "news": [
     {
-      "title": "Yantian breaks 17m teu barrier amid inland cargo surge",
-      "link": "https://splash247.com/yantian-breaks-17m-teu-barrier-amid-inland-cargo-surge/",
-      "pubDate": "Wed, 23 Dec 2026 21:09:13 +0000",
+      "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+      "link": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/",
+      "pubDate": "Thu, 24 Dec 2026 15:44:18 +0000",
       "source": "Splash247",
       "category": "Trade",
-      "summary": "Hutchison Ports’ Yantian container terminal in southern China has handled more than 17m teu this year, with a growing inland logistics network and stronger cargo flows through Hong Kong helping push volumes to a new record. The Shenzhen gateway reached the milestone this week, ha",
+      "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos ",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 17,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2024/12/Hutchison-Ports-Yantian.jpg",
+      "hoursAgo": 11,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2025/04/FPSO-Almirante-Barroso-Petrobras.jpg",
       "en": {
-        "headline": "Yantian breaks 17m teu barrier amid inland cargo surge",
-        "summary": "Hutchison Ports’ Yantian container terminal in southern China has handled more than 17m teu this year, with a growing inland logistics network and stronger cargo flows through Hong Kong helping push volumes to a new record. The Shenzhen gateway reached the milestone this week, ha",
+        "headline": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+        "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos ",
         "source": "Splash247"
+      }
+    },
+    {
+      "title": "Eldorado Drilling strikes deal for SFL semisub",
+      "link": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/",
+      "pubDate": "Thu, 24 Dec 2026 15:40:11 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subjec",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 11,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2022/05/west-hercules.jpg",
+      "en": {
+        "headline": "Eldorado Drilling strikes deal for SFL semisub",
+        "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subjec",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
+      "link": "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/",
+      "pubDate": "Thu, 24 Dec 2026 15:34:37 +0000",
+      "source": "Splash247",
+      "category": "Trade",
+      "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signe",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 11,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker.jpg",
+      "en": {
+        "headline": "Saipem and Subsea 7 backers extend merger pact into 2027",
+        "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signe",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Shearwater finds buyer for two idle seismic vessels",
+      "link": "https://splash247.com/shearwater-finds-buyer-for-two-idle-seismic-vessels/",
+      "pubDate": "Thu, 24 Dec 2026 15:30:36 +0000",
+      "source": "Splash247",
+      "category": "S&P",
+      "summary": "Norwegian seismic player Shearwater GeoServices has struck a deal to sell two cold-stacked vessels for conversion out of the seismic market. The Bergen-based company said the pair would undergo extensive modifications before taking up work in another sector. It did not name the s",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 11,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2024/12/Shearwater.jpg",
+      "en": {
+        "headline": "Shearwater finds buyer for two idle seismic vessels",
+        "summary": "Norwegian seismic player Shearwater GeoServices has struck a deal to sell two cold-stacked vessels for conversion out of the seismic market. The Bergen-based company said the pair would undergo extensive modifications before taking up work in another sector. It did not name the s",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
+      "link": "https://splash247.com/finder-hands-slb-onesubsea-full-timor-leste-contract/",
+      "pubDate": "Thu, 24 Dec 2026 15:25:33 +0000",
+      "source": "Splash247",
+      "category": "Bunker",
+      "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on December 3, when Finder g",
+      "tag": "Bunker",
+      "tagClass": "",
+      "hoursAgo": 11,
+      "imageUrl": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker.jpg",
+      "en": {
+        "headline": "Finder hands SLB OneSubsea full Timor-Leste contract",
+        "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on December 3, when Finder g",
+        "source": "Splash247"
+      }
+    },
+    {
+      "title": "Two Tankers Attacked Off Oman, UKMTO Says",
+      "link": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+      "pubDate": "Thu, 24 Dec 2026 13:14:33 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Thursday, as shipping attacks intensify in the Gulf during a stalemate in the Iran war.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 13,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070638Z_338547315_RC2HZOA5BTXG_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x453.jpg",
+      "en": {
+        "headline": "Two Tankers Attacked Off Oman, UKMTO Says",
+        "summary": "Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Thursday, as shipping attacks intensify in the Gulf during a stalemate in the Iran war.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
+      "link": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/",
+      "pubDate": "Thu, 24 Dec 2026 13:12:07 +0000",
+      "source": "gCaptain",
+      "category": "S&P",
+      "summary": "The US expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported.",
+      "tag": "S&P",
+      "tagClass": "tag-sp",
+      "hoursAgo": 13,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/02/2024-02-06T153205Z_598254420_RC22X5AG8GYD_RTRMADP_3_USA-LNG-CONGRESS.jpg",
+      "en": {
+        "headline": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
+        "summary": "The US expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported.",
+        "source": "gCaptain"
       }
     },
     {
@@ -298,7 +400,7 @@
       "summary": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment, publi",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 17,
+      "hoursAgo": 29,
       "imageUrl": "https://splash247.com/wp-content/uploads/2024/02/Sovcomflot-tanker.jpg",
       "en": {
         "headline": "Sanctions now cover a fifth of global crude tanker capacity",
@@ -315,7 +417,7 @@
       "summary": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the w",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 17,
+      "hoursAgo": 30,
       "imageUrl": "https://splash247.com/wp-content/uploads/2023/04/Mariel-Container-Terminal-TCM-Cuba.jpg",
       "en": {
         "headline": "Cuba-bound shipping faces mounting US enforcement risks",
@@ -332,7 +434,7 @@
       "summary": "Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker sp",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 17,
+      "hoursAgo": 30,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Gulf-Energy-Maritime.jpg",
       "en": {
         "headline": "Abu Dhabi investor swoops for control of Gulf Energy Maritime",
@@ -349,7 +451,7 @@
       "summary": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an un",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 18,
+      "hoursAgo": 30,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping.jpg",
       "en": {
         "headline": "Great Eastern steps up tanker expansion with MR newbuild pair",
@@ -366,7 +468,7 @@
       "summary": "South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800 dwt vessel had lift",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 18,
+      "hoursAgo": 30,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Seong-Ho-Shipping-chemical-tanker.jpg",
       "en": {
         "headline": "Seong Ho ups chemical tanker order at SK Oceanplant",
@@ -383,7 +485,7 @@
       "summary": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region, with only a limited pool of aging carriers available to keep shipments flowing.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 19,
+      "hoursAgo": 32,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/06/shutterstock_38556556.jpg",
       "en": {
         "headline": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
@@ -400,7 +502,7 @@
       "summary": "From war in the Strait of Hormuz to the political impasse over shipping&#8217;s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 21,
+      "hoursAgo": 33,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/01/G-EH9LGXUAA3k85-800x533.png",
       "en": {
         "headline": "Five Stories That Shook the Maritime World in 2026",
@@ -417,7 +519,7 @@
       "summary": "Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 21,
+      "hoursAgo": 34,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-800x467.jpg",
       "en": {
         "headline": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
@@ -434,114 +536,12 @@
       "summary": "Australia’s Woodside Energy has shipped the first liquefied natural gas (LNG) cargo from its $12.5 billion Scarborough Energy Project, bringing a major new source of LNG supply online as disruptions...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 21,
+      "hoursAgo": 34,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/woodside_home_banner_scarborough-first-cargo-1_3840x1520_1_0.tmb-hero.jpg",
       "en": {
         "headline": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
         "summary": "Australia’s Woodside Energy has shipped the first liquefied natural gas (LNG) cargo from its $12.5 billion Scarborough Energy Project, bringing a major new source of LNG supply online as disruptions...",
         "source": "gCaptain"
-      }
-    },
-    {
-      "title": "India Advances Five Mega Shipbuilding Clusters in $10 Billion Industrial Push",
-      "link": "https://gcaptain.com/india-advances-five-mega-shipbuilding-clusters-in-10-billion-industrial-push/",
-      "pubDate": "Wed, 23 Dec 2026 16:28:08 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "India is moving ahead with plans to develop five major shipbuilding clusters along its coastline as the country seeks to emerge as a global shipbuilding power and an alternative to...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 22,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2025/07/Cochin-Shipyard-India-800x450.jpg",
-      "en": {
-        "headline": "India Advances Five Mega Shipbuilding Clusters in $10 Billion Industrial Push",
-        "summary": "India is moving ahead with plans to develop five major shipbuilding clusters along its coastline as the country seeks to emerge as a global shipbuilding power and an alternative to...",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
-      "link": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market/",
-      "pubDate": "Wed, 23 Dec 2026 09:00:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the 9,800 dwt chemical a",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 29,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/11/City-Island-Stainless-Tankers.jpg",
-      "en": {
-        "headline": "Jiangsu Zhiyuan breaks into chemical tanker market",
-        "summary": "China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the 9,800 dwt chemical a",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "US slashes offshore decom guarantees by $6.2bn",
-      "link": "https://splash247.com/us-slashes-offshore-decom-guarantees-by-6-2bn/",
-      "pubDate": "Wed, 23 Dec 2026 08:57:14 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "The Trump administration has finalised a rollback of US offshore oil and gas bonding rules that it estimates will cut the financial guarantees required from the industry by $6.2bn. The Marine Minerals Administration said on Tuesday that operators would remain responsible for plug",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 29,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2025/01/Donald-Trump-signing.jpg",
-      "en": {
-        "headline": "US slashes offshore decom guarantees by $6.2bn",
-        "summary": "The Trump administration has finalised a rollback of US offshore oil and gas bonding rules that it estimates will cut the financial guarantees required from the industry by $6.2bn. The Marine Minerals Administration said on Tuesday that operators would remain responsible for plug",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
-      "link": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/",
-      "pubDate": "Wed, 23 Dec 2026 08:55:01 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 29,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x467.jpg",
-      "en": {
-        "headline": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
-        "summary": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Hanwha Ocean denies receiving Samsung FLNG designs after raids",
-      "link": "https://splash247.com/hanwha-ocean-denies-receiving-samsung-flng-designs-after-raids/",
-      "pubDate": "Wed, 23 Dec 2026 08:49:30 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "South Korean shipbuilder Hanwha Ocean has denied receiving confidential floating LNG designs from rival Samsung Heavy Industries after investigators searched its offices on Tuesday. Investigators from Seoul searched the shipbuilder’s Geoje headquarters and an office in the capita",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 29,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Hanwha-Ocean-FLNG.jpg",
-      "en": {
-        "headline": "Hanwha Ocean denies receiving Samsung FLNG designs after raids",
-        "summary": "South Korean shipbuilder Hanwha Ocean has denied receiving confidential floating LNG designs from rival Samsung Heavy Industries after investigators searched its offices on Tuesday. Investigators from Seoul searched the shipbuilder’s Geoje headquarters and an office in the capita",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Nigeria gives go-ahead for $2.5bn FLNG project",
-      "link": "https://splash247.com/nigeria-gives-go-ahead-for-2-5bn-flng-project/",
-      "pubDate": "Wed, 23 Dec 2026 08:39:43 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Nigeria’s state oil company, NNPC, and its partners have made a final investment decision on the country’s first floating LNG project, a $2.5bn development off Akwa Ibom State. NNPC, UTM FLNG, and the Delta State government signed off on the project in Abuja on Tuesday. The unit ",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 29,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/FLNG-AI-generated.jpg",
-      "en": {
-        "headline": "Nigeria gives go-ahead for $2.5bn FLNG project",
-        "summary": "Nigeria’s state oil company, NNPC, and its partners have made a final investment decision on the country’s first floating LNG project, a $2.5bn development off Akwa Ibom State. NNPC, UTM FLNG, and the Delta State government signed off on the project in Abuja on Tuesday. The unit ",
-        "source": "Splash247"
       }
     }
   ]
