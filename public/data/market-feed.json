@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T02:52:06.107Z",
-    "updatedAt": "2026-12-25T02:52:06.086Z",
+    "generatedAt": "2026-12-25T14:28:22.179Z",
+    "updatedAt": "2026-12-25T14:28:22.165Z",
     "benchmarkAsOf": "2026-12-24",
     "fetchStatus": "partial",
     "rssErrors": [
@@ -243,21 +243,21 @@
   "indices": {
     "bdi": {
       "value": 3248,
-      "deltaPct": -0.34,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-24T16:06:18.846Z"
     },
     "capesizeTc": {
       "value": 5398,
-      "deltaPct": -0.24,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-24T19:45:11.895Z"
     },
     "panamaxTc": {
       "value": 2246,
-      "deltaPct": -0.22,
+      "deltaPct": 0,
       "unit": "pts",
       "source": "market_reporting",
       "asOf": "2026-12-24T19:45:12.186Z"
@@ -281,7 +281,7 @@
       "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos ",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 11,
+      "hoursAgo": 22,
       "imageUrl": "https://splash247.com/wp-content/uploads/2025/04/FPSO-Almirante-Barroso-Petrobras.jpg",
       "en": {
         "headline": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
@@ -298,7 +298,7 @@
       "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subjec",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 11,
+      "hoursAgo": 22,
       "imageUrl": "https://splash247.com/wp-content/uploads/2022/05/west-hercules.jpg",
       "en": {
         "headline": "Eldorado Drilling strikes deal for SFL semisub",
@@ -315,7 +315,7 @@
       "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signe",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 11,
+      "hoursAgo": 22,
       "imageUrl": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker.jpg",
       "en": {
         "headline": "Saipem and Subsea 7 backers extend merger pact into 2027",
@@ -332,7 +332,7 @@
       "summary": "Norwegian seismic player Shearwater GeoServices has struck a deal to sell two cold-stacked vessels for conversion out of the seismic market. The Bergen-based company said the pair would undergo extensive modifications before taking up work in another sector. It did not name the s",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 11,
+      "hoursAgo": 22,
       "imageUrl": "https://splash247.com/wp-content/uploads/2024/12/Shearwater.jpg",
       "en": {
         "headline": "Shearwater finds buyer for two idle seismic vessels",
@@ -349,7 +349,7 @@
       "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on December 3, when Finder g",
       "tag": "Bunker",
       "tagClass": "",
-      "hoursAgo": 11,
+      "hoursAgo": 23,
       "imageUrl": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker.jpg",
       "en": {
         "headline": "Finder hands SLB OneSubsea full Timor-Leste contract",
@@ -366,7 +366,7 @@
       "summary": "Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Thursday, as shipping attacks intensify in the Gulf during a stalemate in the Iran war.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 13,
+      "hoursAgo": 25,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070638Z_338547315_RC2HZOA5BTXG_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x453.jpg",
       "en": {
         "headline": "Two Tankers Attacked Off Oman, UKMTO Says",
@@ -383,7 +383,7 @@
       "summary": "The US expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported.",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 13,
+      "hoursAgo": 25,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/02/2024-02-06T153205Z_598254420_RC22X5AG8GYD_RTRMADP_3_USA-LNG-CONGRESS.jpg",
       "en": {
         "headline": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
@@ -400,7 +400,7 @@
       "summary": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment, publi",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 29,
+      "hoursAgo": 41,
       "imageUrl": "https://splash247.com/wp-content/uploads/2024/02/Sovcomflot-tanker.jpg",
       "en": {
         "headline": "Sanctions now cover a fifth of global crude tanker capacity",
@@ -417,7 +417,7 @@
       "summary": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the w",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 30,
+      "hoursAgo": 41,
       "imageUrl": "https://splash247.com/wp-content/uploads/2023/04/Mariel-Container-Terminal-TCM-Cuba.jpg",
       "en": {
         "headline": "Cuba-bound shipping faces mounting US enforcement risks",
@@ -434,7 +434,7 @@
       "summary": "Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker sp",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 30,
+      "hoursAgo": 41,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Gulf-Energy-Maritime.jpg",
       "en": {
         "headline": "Abu Dhabi investor swoops for control of Gulf Energy Maritime",
@@ -451,7 +451,7 @@
       "summary": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an un",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 30,
+      "hoursAgo": 41,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping.jpg",
       "en": {
         "headline": "Great Eastern steps up tanker expansion with MR newbuild pair",
@@ -468,7 +468,7 @@
       "summary": "South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800 dwt vessel had lift",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 30,
+      "hoursAgo": 41,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Seong-Ho-Shipping-chemical-tanker.jpg",
       "en": {
         "headline": "Seong Ho ups chemical tanker order at SK Oceanplant",
@@ -485,7 +485,7 @@
       "summary": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region, with only a limited pool of aging carriers available to keep shipments flowing.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 32,
+      "hoursAgo": 43,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/06/shutterstock_38556556.jpg",
       "en": {
         "headline": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
@@ -502,7 +502,7 @@
       "summary": "From war in the Strait of Hormuz to the political impasse over shipping&#8217;s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 33,
+      "hoursAgo": 45,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/01/G-EH9LGXUAA3k85-800x533.png",
       "en": {
         "headline": "Five Stories That Shook the Maritime World in 2026",
@@ -519,7 +519,7 @@
       "summary": "Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 34,
+      "hoursAgo": 45,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-800x467.jpg",
       "en": {
         "headline": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
@@ -536,7 +536,7 @@
       "summary": "Australia’s Woodside Energy has shipped the first liquefied natural gas (LNG) cargo from its $12.5 billion Scarborough Energy Project, bringing a major new source of LNG supply online as disruptions...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 34,
+      "hoursAgo": 45,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/woodside_home_banner_scarborough-first-cargo-1_3840x1520_1_0.tmb-hero.jpg",
       "en": {
         "headline": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
