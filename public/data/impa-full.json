@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:02:59.432Z",
+  "generated_at": "2026-12-28T17:23:28.412Z",
   "chapters": [
     "00",
     "10",
@@ -38,9 +38,9 @@
     "87",
     "99"
   ],
-  "count": 53927,
+  "count": 53925,
   "merge_stats": {
-    "space_marine_baseline": 25462,
+    "space_marine_baseline": 25460,
     "berth_rows_ingested": 28639,
     "berth_added": 28465,
     "berth_enriched": 174,
@@ -709698,32 +709698,6 @@
         "Catalog Section": "Paints & Coatings",
         "Description": "Globular Pilot Lamp, Clear, BA-9S, 11 x 23.5 mm, 24V 2W",
         "Reference": "Globular Pilot Lamp, Clear, BA-9S, 11 x 23.5 mm, 24V 2W"
-      }
-    },
-    {
-      "c": "790795",
-      "n": "Globular Pilot Lamp, Clear, BA-9S, 11 x 23.5 mm, 24V 3W",
-      "u": "PCS",
-      "g": "79",
-      "p": "79-120-01.jpg",
-      "category": "Paints & Coatings",
-      "specs": {
-        "Catalog Section": "Paints & Coatings",
-        "Description": "Globular Pilot Lamp, Clear, BA-9S, 11 x 23.5 mm, 24V 3W",
-        "Reference": "Globular Pilot Lamp, Clear, BA-9S, 11 x 23.5 mm, 24V 3W"
-      }
-    },
-    {
-      "c": "790796",
-      "n": "Globular Pilot Lamp, Clear, BA-9S, 11 x 23.5 mm, 30V 2W",
-      "u": "PCS",
-      "g": "79",
-      "p": "79-120-01.jpg",
-      "category": "Paints & Coatings",
-      "specs": {
-        "Catalog Section": "Paints & Coatings",
-        "Description": "Globular Pilot Lamp, Clear, BA-9S, 11 x 23.5 mm, 30V 2W",
-        "Reference": "Globular Pilot Lamp, Clear, BA-9S, 11 x 23.5 mm, 30V 2W"
       }
     },
     {
