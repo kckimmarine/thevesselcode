@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T14:10:14.493Z",
-    "updatedAt": "2026-12-27T14:10:14.479Z",
+    "generatedAt": "2026-12-28T02:34:34.602Z",
+    "updatedAt": "2026-12-28T02:34:34.589Z",
     "benchmarkAsOf": "2026-12-24",
     "fetchStatus": "partial",
     "rssErrors": [
@@ -17,8 +17,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 27",
-    "updatedLabelKo": "12월 27일"
+    "updatedLabelEn": "Dec 28",
+    "updatedLabelKo": "12월 28일"
   },
   "bunker": {
     "hubs": [
@@ -273,6 +273,57 @@
   },
   "news": [
     {
+      "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+      "link": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
+      "pubDate": "Sun, 27 Dec 2026 18:21:24 +0000",
+      "source": "gCaptain",
+      "category": "Carbon",
+      "summary": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...",
+      "tag": "Carbon",
+      "tagClass": "tag-carbon",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/08/2026-08-03T073334Z_269669342_RC2RQMA1TKMQ_RTRMADP_3_IRAN-CRISIS-SHIPPING-800x518.jpg",
+      "en": {
+        "headline": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+        "summary": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+      "link": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+      "pubDate": "Sun, 27 Dec 2026 18:17:16 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Attacks on commercial shipping continued unabated over the Christmas holiday, leaving two seafarers dead and three injured aboard a tanker off Oman as fresh strikes across the Persian Gulf and...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 8,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-17T181208Z_959225504_RC237PANVP6E_RTRMADP_3_IRAN-CRISIS-HORMUZ.jpg",
+      "en": {
+        "headline": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+        "summary": "Attacks on commercial shipping continued unabated over the Christmas holiday, leaving two seafarers dead and three injured aboard a tanker off Oman as fresh strikes across the Persian Gulf and...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Russia Struggles To Restore Heating And Water In Key Arctic Port",
+      "link": "https://gcaptain.com/russia-struggles-to-restore-heating-and-water-in-key-arctic-port/",
+      "pubDate": "Sun, 27 Dec 2026 16:20:20 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "By&#160;Bloomberg News Dec 27, 2026 (Bloomberg) &#8211;Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 10,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2017/03/2017-03-30T170310Z_363371746_LR1ED3U1BCZD8_RTRMADP_3_NOVATEK-LNG-PUTIN.jpg",
+      "en": {
+        "headline": "Russia Struggles To Restore Heating And Water In Key Arctic Port",
+        "summary": "By&#160;Bloomberg News Dec 27, 2026 (Bloomberg) &#8211;Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power...",
+        "source": "gCaptain"
+      }
+    },
+    {
       "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
       "link": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
       "pubDate": "Sun, 27 Dec 2026 01:25:47 +0000",
@@ -281,7 +332,7 @@
       "summary": "By&#160;Manuela Tobias Dec 26, 2026 (Bloomberg) &#8211;The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 12,
+      "hoursAgo": 25,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-21T110059Z_1426004351_RC24VMA3IP9U_RTRMADP_3_VENEZUELA-OIL-EXPORTS-800x541.jpg",
       "en": {
         "headline": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
@@ -298,7 +349,7 @@
       "summary": "By Elena Mazneva Dec 26, 2026 (Bloomberg) &#8211;Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 15,
+      "hoursAgo": 28,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-07T104945Z_1473890526_RC2LL6AHDMCO_RTRMADP_3_NORWAY-GOVERNMENT-800x533.jpg",
       "en": {
         "headline": "Russian LNG Rushes To Make It To EU Before Looming Import Ban",
@@ -315,7 +366,7 @@
       "summary": "Dec 25 (Reuters)&#160;&#8211;&#160;Iran has designated the Australian&#160;navy&#160;as a &#8220;terrorist organization&#8221; in response to Australia&#8217;s listing of the Islamic Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism, the Iranian...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 16,
+      "hoursAgo": 28,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2022/01/4511065-800x533.jpg",
       "en": {
         "headline": "Iran Designates Australian Navy As &#8216;Terrorist Organization&#8217;",
@@ -332,7 +383,7 @@
       "summary": "By Alejandro Gael Montiel and Leila Miller BUENOS AIRES, Dec 25 (Reuters) &#8211; The US navy warship Hershel &#8220;Woody&#8221; Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 16,
+      "hoursAgo": 28,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-26T055813Z_1807321151_RC2BFPACF8Z6_RTRMADP_3_USA-DEFENCE-CUBA.jpg",
       "en": {
         "headline": "US Warship Spotted Off Cuba As Fears Of Military Strike Mount",
@@ -349,7 +400,7 @@
       "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos ",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 70,
+      "hoursAgo": 82,
       "imageUrl": "https://splash247.com/wp-content/uploads/2025/04/FPSO-Almirante-Barroso-Petrobras.jpg",
       "en": {
         "headline": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
@@ -366,7 +417,7 @@
       "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subjec",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 70,
+      "hoursAgo": 82,
       "imageUrl": "https://splash247.com/wp-content/uploads/2022/05/west-hercules.jpg",
       "en": {
         "headline": "Eldorado Drilling strikes deal for SFL semisub",
@@ -383,7 +434,7 @@
       "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signe",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 70,
+      "hoursAgo": 82,
       "imageUrl": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker.jpg",
       "en": {
         "headline": "Saipem and Subsea 7 backers extend merger pact into 2027",
@@ -400,7 +451,7 @@
       "summary": "Norwegian seismic player Shearwater GeoServices has struck a deal to sell two cold-stacked vessels for conversion out of the seismic market. The Bergen-based company said the pair would undergo extensive modifications before taking up work in another sector. It did not name the s",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 70,
+      "hoursAgo": 83,
       "imageUrl": "https://splash247.com/wp-content/uploads/2024/12/Shearwater.jpg",
       "en": {
         "headline": "Shearwater finds buyer for two idle seismic vessels",
@@ -417,7 +468,7 @@
       "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on December 3, when Finder g",
       "tag": "Bunker",
       "tagClass": "",
-      "hoursAgo": 70,
+      "hoursAgo": 83,
       "imageUrl": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker.jpg",
       "en": {
         "headline": "Finder hands SLB OneSubsea full Timor-Leste contract",
@@ -434,7 +485,7 @@
       "summary": "Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Thursday, as shipping attacks intensify in the Gulf during a stalemate in the Iran war.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 72,
+      "hoursAgo": 85,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070638Z_338547315_RC2HZOA5BTXG_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x453.jpg",
       "en": {
         "headline": "Two Tankers Attacked Off Oman, UKMTO Says",
@@ -451,7 +502,7 @@
       "summary": "The US expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported.",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 72,
+      "hoursAgo": 85,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/02/2024-02-06T153205Z_598254420_RC22X5AG8GYD_RTRMADP_3_USA-LNG-CONGRESS.jpg",
       "en": {
         "headline": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
@@ -468,7 +519,7 @@
       "summary": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment, publi",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 89,
+      "hoursAgo": 101,
       "imageUrl": "https://splash247.com/wp-content/uploads/2024/02/Sovcomflot-tanker.jpg",
       "en": {
         "headline": "Sanctions now cover a fifth of global crude tanker capacity",
@@ -485,62 +536,11 @@
       "summary": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the w",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 89,
+      "hoursAgo": 101,
       "imageUrl": "https://splash247.com/wp-content/uploads/2023/04/Mariel-Container-Terminal-TCM-Cuba.jpg",
       "en": {
         "headline": "Cuba-bound shipping faces mounting US enforcement risks",
         "summary": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the w",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Abu Dhabi investor swoops for control of Gulf Energy Maritime",
-      "link": "https://splash247.com/abu-dhabi-investor-swoops-for-control-of-gulf-energy-maritime/",
-      "pubDate": "Wed, 23 Dec 2026 20:37:31 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker sp",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 89,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Gulf-Energy-Maritime.jpg",
-      "en": {
-        "headline": "Abu Dhabi investor swoops for control of Gulf Energy Maritime",
-        "summary": "Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker sp",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Great Eastern steps up tanker expansion with MR newbuild pair",
-      "link": "https://splash247.com/great-eastern-steps-up-tanker-expansion-with-mr-newbuild-pair/",
-      "pubDate": "Wed, 23 Dec 2026 20:31:18 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an un",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 89,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping.jpg",
-      "en": {
-        "headline": "Great Eastern steps up tanker expansion with MR newbuild pair",
-        "summary": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an un",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Seong Ho ups chemical tanker order at SK Oceanplant",
-      "link": "https://splash247.com/seong-ho-ups-chemical-tanker-order-at-sk-oceanplant/",
-      "pubDate": "Wed, 23 Dec 2026 20:28:21 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800 dwt vessel had lift",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 89,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Seong-Ho-Shipping-chemical-tanker.jpg",
-      "en": {
-        "headline": "Seong Ho ups chemical tanker order at SK Oceanplant",
-        "summary": "South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800 dwt vessel had lift",
         "source": "Splash247"
       }
     }
