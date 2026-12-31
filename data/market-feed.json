@@ -1,11 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T14:50:39.452Z",
-    "updatedAt": "2026-12-30T14:50:39.441Z",
-    "benchmarkAsOf": "2026-12-29",
+    "generatedAt": "2026-12-31T03:18:08.568Z",
+    "updatedAt": "2026-12-31T03:18:08.559Z",
+    "benchmarkAsOf": "2026-12-30",
     "fetchStatus": "partial",
     "rssErrors": [
-      "Maritime Executive: HTTP 404"
+      "Maritime Executive: HTTP 404",
+      "Splash247: HTTP 415"
     ],
     "marketErrors": [
       "bunker-marine: Missing or invalid API key. Include header: Authorization: Token YOUR_API_KEY",
@@ -17,8 +18,8 @@
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 30",
-    "updatedLabelKo": "12월 30일"
+    "updatedLabelEn": "Dec 31",
+    "updatedLabelKo": "12월 31일"
   },
   "bunker": {
     "hubs": [
@@ -76,13 +77,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 778,
-        "deltaPct": 1.04,
-        "asOf": "2026-12-29T21:38:24.695Z",
+        "priceUsdMt": 768,
+        "deltaPct": -1.29,
+        "asOf": "2026-12-30T21:38:18.972Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 770,
-        "comparisonAsOf": "2026-12-28T21:38:06.471Z"
+        "previousPriceUsdMt": 778,
+        "comparisonAsOf": "2026-12-29T21:38:24.695Z"
       },
       {
         "port": "Busan",
@@ -90,13 +91,13 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 945,
-        "deltaPct": 1.61,
-        "asOf": "2026-12-29T21:38:24.988Z",
+        "priceUsdMt": 940,
+        "deltaPct": -0.53,
+        "asOf": "2026-12-30T21:38:20.286Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 930,
-        "comparisonAsOf": "2026-12-28T21:38:07.044Z"
+        "previousPriceUsdMt": 945,
+        "comparisonAsOf": "2026-12-29T21:38:24.988Z"
       },
       {
         "port": "Busan",
@@ -104,13 +105,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 622,
-        "deltaPct": 2.3,
-        "asOf": "2026-12-29T21:38:24.835Z",
+        "priceUsdMt": 617,
+        "deltaPct": -0.8,
+        "asOf": "2026-12-30T21:38:19.660Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 608,
-        "comparisonAsOf": "2026-12-28T21:38:06.788Z"
+        "previousPriceUsdMt": 622,
+        "comparisonAsOf": "2026-12-29T21:38:24.835Z"
       },
       {
         "port": "Singapore",
@@ -273,54 +274,105 @@
   },
   "news": [
     {
-      "title": "Evergreen promotes company veteran to president",
-      "link": "https://splash247.com/evergreen-promotes-company-veteran-to-president/",
-      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
-      "source": "Splash247",
+      "title": "10 Things We&#8217;re Watching in Maritime Heading Into 2027",
+      "link": "https://gcaptain.com/10-things-were-watching-in-maritime-heading-into-2027/",
+      "pubDate": "Wed, 30 Dec 2026 20:16:30 +0000",
+      "source": "gCaptain",
       "category": "Trade",
-      "summary": "Taiwanese liner giant Evergreen Marine has named company veteran Lin Wen-kuei as its next president, succeeding the retiring Wu Kuang-hui. Lin, currently chief executive vice president, will take over at the world’s seventh-largest containerline on February 1 next year, following",
+      "summary": "If 2026 was the year geopolitics reshaped global shipping, 2027 could be the year the industry confronts the longer-term consequences. From the ongoing war with Iran and emerging tensions in...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 3,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2024/09/Evergreen-1.jpg",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-800x467.jpg",
       "en": {
-        "headline": "Evergreen promotes company veteran to president",
-        "summary": "Taiwanese liner giant Evergreen Marine has named company veteran Lin Wen-kuei as its next president, succeeding the retiring Wu Kuang-hui. Lin, currently chief executive vice president, will take over at the world’s seventh-largest containerline on February 1 next year, following",
-        "source": "Splash247"
+        "headline": "10 Things We&#8217;re Watching in Maritime Heading Into 2027",
+        "summary": "If 2026 was the year geopolitics reshaped global shipping, 2027 could be the year the industry confronts the longer-term consequences. From the ongoing war with Iran and emerging tensions in...",
+        "source": "gCaptain"
       }
     },
     {
-      "title": "CDB Leasing puts GasLog LNG carrier up for auction",
-      "link": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction/",
-      "pubDate": "Wed, 30 Dec 2026 10:30:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has been put up for sale through the Guangzhou Shipping Exchange ",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 4,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/GasLog-Skagen.jpg",
+      "title": "China Deploys World&#8217;s First Methanol Dual-Fuel Car Carrier Equipped With Wind Sails",
+      "link": "https://gcaptain.com/china-deploys-worlds-first-methanol-dual-fuel-car-carrier-equipped-with-wind-sails/",
+      "pubDate": "Wed, 30 Dec 2026 19:52:36 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "China Merchants Energy Shipping (CMES) has deployed what it describes as the world&#8217;s first car carrier combining methanol dual-fuel propulsion with wind-assisted technology, marking another milestone in China&#8217;s rapidly expanding...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2130869103840866305.jpeg",
       "en": {
-        "headline": "CDB Leasing puts GasLog LNG carrier up for auction",
-        "summary": "China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has been put up for sale through the Guangzhou Shipping Exchange ",
-        "source": "Splash247"
+        "headline": "China Deploys World&#8217;s First Methanol Dual-Fuel Car Carrier Equipped With Wind Sails",
+        "summary": "China Merchants Energy Shipping (CMES) has deployed what it describes as the world&#8217;s first car carrier combining methanol dual-fuel propulsion with wind-assisted technology, marking another milestone in China&#8217;s rapidly expanding...",
+        "source": "gCaptain"
       }
     },
     {
-      "title": "Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal",
-      "link": "https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal/",
-      "pubDate": "Wed, 30 Dec 2026 10:08:00 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Singapore’s Seatrium has secured its first floating LNG newbuilding contract, landing a deal worth more than S$3bn ($2.3bn) to build a pair of processing barges for Mexico’s Amigo LNG export project. The Singapore-listed yard group has been brought in by compatriot developer LNG ",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 4,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Seatrium-Amigo-FLNG.jpg",
+      "title": "Cadeler Lands Major Offshore Wind Contract as Scotland’s Inch Cape Delivers First Power",
+      "link": "https://gcaptain.com/cadeler-lands-major-offshore-wind-contract-as-scotlands-inch-cape-delivers-first-power/",
+      "pubDate": "Wed, 30 Dec 2026 19:46:38 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Offshore wind installation giant Cadeler has secured a major foundation transport and installation contract in Europe worth an estimated €200 million to €300 million, further expanding its business beyond its...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 7,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/20261121-Inch-Cape-058-2-800x526.jpg",
       "en": {
-        "headline": "Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal",
-        "summary": "Singapore’s Seatrium has secured its first floating LNG newbuilding contract, landing a deal worth more than S$3bn ($2.3bn) to build a pair of processing barges for Mexico’s Amigo LNG export project. The Singapore-listed yard group has been brought in by compatriot developer LNG ",
-        "source": "Splash247"
+        "headline": "Cadeler Lands Major Offshore Wind Contract as Scotland’s Inch Cape Delivers First Power",
+        "summary": "Offshore wind installation giant Cadeler has secured a major foundation transport and installation contract in Europe worth an estimated €200 million to €300 million, further expanding its business beyond its...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
+      "link": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/",
+      "pubDate": "Wed, 30 Dec 2026 17:47:13 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month.",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 9,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/2026-06-16T083335Z_191715910_RC2LSLATOOSW_RTRMADP_3_IRAN-CRISIS-OIL-TRANSFERS.jpg",
+      "en": {
+        "headline": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
+        "summary": "Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month.",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
+      "link": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/",
+      "pubDate": "Wed, 30 Dec 2026 17:24:00 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 9,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-29T162259Z_803365438_RC2SHPA3HANG_RTRMADP_3_CUBA-CRISIS-USA-UN-800x533.jpg",
+      "en": {
+        "headline": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
+        "summary": "The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime...",
+        "source": "gCaptain"
+      }
+    },
+    {
+      "title": "Vehicle Carrier Ablaze After Attack Off UAE Coast",
+      "link": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/",
+      "pubDate": "Wed, 30 Dec 2026 15:41:39 +0000",
+      "source": "gCaptain",
+      "category": "Trade",
+      "summary": "A vehicle carrier has reportedly been struck by an unidentified projectile in the Gulf of Oman, sparking an onboard fire in the latest attack on commercial shipping amid the ongoing...",
+      "tag": "Trade",
+      "tagClass": "tag-trade",
+      "hoursAgo": 11,
+      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-30T120404Z_586293219_RC2BIPAH2T70_RTRMADP_3_IRAN-CRISIS-SHIPPING.jpg",
+      "en": {
+        "headline": "Vehicle Carrier Ablaze After Attack Off UAE Coast",
+        "summary": "A vehicle carrier has reportedly been struck by an unidentified projectile in the Gulf of Oman, sparking an onboard fire in the latest attack on commercial shipping amid the ongoing...",
+        "source": "gCaptain"
       }
     },
     {
@@ -332,7 +384,7 @@
       "summary": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions take effect.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 17,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/11/ARc7-LNG-Carrier-STS-800x533.jpg",
       "en": {
         "headline": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow&#8217;s Arctic Gas Exports",
@@ -349,46 +401,12 @@
       "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 4,
+      "hoursAgo": 17,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/08/2026-08-17T090005Z_1613291998_RC2O7T9GRYMB_RTRMADP_3_SYRIA-IRAQ-PIPELINE-800x533.jpg",
       "en": {
         "headline": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
         "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
         "source": "gCaptain"
-      }
-    },
-    {
-      "title": "Houthis demand evacuation of Saudi Red Sea ports",
-      "link": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
-      "pubDate": "Wed, 30 Dec 2026 09:44:25 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a notice circulated to the shipping industry on Wednesday, the Hout",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2022/06/Jeddah-Islamic-Port-Saudi-Arabia.jpg",
-      "en": {
-        "headline": "Houthis demand evacuation of Saudi Red Sea ports",
-        "summary": "Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a notice circulated to the shipping industry on Wednesday, the Hout",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Shipping Corp of India locks in five-year boxship charter",
-      "link": "https://splash247.com/shipping-corp-of-india-locks-in-five-year-boxship-charter/",
-      "pubDate": "Wed, 30 Dec 2026 09:30:00 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "State-owned Shipping Corporation of India (SCI) has turned to the charter market to secure containership capacity amid a broader multibillion-dollar fleet expansion drive. The Mumbai-listed owner has fixed a 1,800 teu boxship on a time charter of around five years, with the vesse",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 5,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/08/Shipping-Corp-of-India-boxship.jpg",
-      "en": {
-        "headline": "Shipping Corp of India locks in five-year boxship charter",
-        "summary": "State-owned Shipping Corporation of India (SCI) has turned to the charter market to secure containership capacity amid a broader multibillion-dollar fleet expansion drive. The Mumbai-listed owner has fixed a 1,800 teu boxship on a time charter of around five years, with the vesse",
-        "source": "Splash247"
       }
     },
     {
@@ -400,7 +418,7 @@
       "summary": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 14,
+      "hoursAgo": 27,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-29T162259Z_803365438_RC2SHPA3HANG_RTRMADP_3_CUBA-CRISIS-USA-UN-800x533.jpg",
       "en": {
         "headline": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
@@ -417,7 +435,7 @@
       "summary": "Two LNG tankers have changed course away from the Florida Straits and towards the Yucatan Channel, ship tracking data showed on Tuesday, in a possible sign of rising concerns about maritime security in the region after US forces struck military facilities in Cuba early on Monday.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 18,
+      "hoursAgo": 30,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2023/02/Asia-Energy-LNG-carrier.jpg",
       "en": {
         "headline": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba",
@@ -434,8 +452,8 @@
       "summary": "Seatrium said on Tuesday it had secured a contract worth more than S$3 billion ($2.31 billion) from LNG Alliance for engineering, procurement, construction, installation and commissioning (EPCIC) work on the Amigo LNG project in Mexico.\n\nSeatrium will carry out the EPCIC work for",
       "tag": "Carbon",
       "tagClass": "tag-carbon",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2018/06/shutterstock_38556556.jpg",
+      "hoursAgo": 30,
+      "imageUrl": "https://images.unsplash.com/photo-1569263979104-8659937a0c8c?auto=format&fit=crop&w=800&q=80",
       "en": {
         "headline": "Singapore&#8217;s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project",
         "summary": "Seatrium said on Tuesday it had secured a contract worth more than S$3 billion ($2.31 billion) from LNG Alliance for engineering, procurement, construction, installation and commissioning (EPCIC) work on the Amigo LNG project in Mexico.\n\nSeatrium will carry out the EPCIC work for",
@@ -451,96 +469,11 @@
       "summary": "A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday, as tensions continue to escalate in the Middle East.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 18,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-800x467.jpg",
+      "hoursAgo": 30,
+      "imageUrl": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&q=80",
       "en": {
         "headline": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
         "summary": "A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday, as tensions continue to escalate in the Middle East.",
-        "source": "gCaptain"
-      }
-    },
-    {
-      "title": "PIL adds to Hudong-Zhonghua newbuild series",
-      "link": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/",
-      "pubDate": "Tue, 29 Dec 2026 16:40:28 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Singapore&#8217;s Pacific International Lines (PIL) has reportedly extended its newbuilding drive in China with an order for two more 13,000 teu LNG dual-fuel containerships at Hudong-Zhonghua Shipbuilding. Chinese shipbuilding sources identified this week&#8217;s agreement invol",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 22,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2024/11/PIL-LNG-boxship.jpg",
-      "en": {
-        "headline": "PIL adds to Hudong-Zhonghua newbuild series",
-        "summary": "Singapore&#8217;s Pacific International Lines (PIL) has reportedly extended its newbuilding drive in China with an order for two more 13,000 teu LNG dual-fuel containerships at Hudong-Zhonghua Shipbuilding. Chinese shipbuilding sources identified this week&#8217;s agreement invol",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Samudera extends newbuild push with Japanese boxship deal",
-      "link": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal/",
-      "pubDate": "Tue, 29 Dec 2026 16:35:35 +0000",
-      "source": "Splash247",
-      "category": "S&P",
-      "summary": "Singapore-listed Samudera Shipping Line has returned to Japanese shipbuilding, ordering two containerships less than two months after contracting a similar-sized pair in China. The Indonesian-controlled carrier has signed contracts with Naikai Zosen for two 2,900 teu vessels, wit",
-      "tag": "S&P",
-      "tagClass": "tag-sp",
-      "hoursAgo": 22,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2023/06/Samudera-Shipping-Line.jpg",
-      "en": {
-        "headline": "Samudera extends newbuild push with Japanese boxship deal",
-        "summary": "Singapore-listed Samudera Shipping Line has returned to Japanese shipbuilding, ordering two containerships less than two months after contracting a similar-sized pair in China. The Indonesian-controlled carrier has signed contracts with Naikai Zosen for two 2,900 teu vessels, wit",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "Aker Solutions scores Equinor platform revamp work",
-      "link": "https://splash247.com/aker-solutions-scores-equinor-platform-revamp-work/",
-      "pubDate": "Tue, 29 Dec 2026 16:32:44 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Norwegian offshore engineering contractor Aker Solutions has secured work from Equinor to prepare the Åsgard B platform for production from two gas discoveries in the Norwegian Sea. The front-end engineering and design (FEED) contract covers modifications to the platform’s proces",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 22,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Asgard-B-Aker-Solutions.jpg",
-      "en": {
-        "headline": "Aker Solutions scores Equinor platform revamp work",
-        "summary": "Norwegian offshore engineering contractor Aker Solutions has secured work from Equinor to prepare the Åsgard B platform for production from two gas discoveries in the Norwegian Sea. The front-end engineering and design (FEED) contract covers modifications to the platform’s proces",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "TGS bags fresh West African seismic work",
-      "link": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/",
-      "pubDate": "Tue, 29 Dec 2026 16:30:11 +0000",
-      "source": "Splash247",
-      "category": "Trade",
-      "summary": "Norwegian seismic specialist TGS has secured another contract offshore West Africa, adding nearly four months of deepwater survey work to its 2027 programme. The Oslo-listed company has been contracted by an unnamed independent oil and gas producer to carry out an ocean bottom no",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 22,
-      "imageUrl": "https://splash247.com/wp-content/uploads/2024/07/TGS-OBN-1.jpg",
-      "en": {
-        "headline": "TGS bags fresh West African seismic work",
-        "summary": "Norwegian seismic specialist TGS has secured another contract offshore West Africa, adding nearly four months of deepwater survey work to its 2027 programme. The Oslo-listed company has been contracted by an unnamed independent oil and gas producer to carry out an ocean bottom no",
-        "source": "Splash247"
-      }
-    },
-    {
-      "title": "FMC Launches Investigation Into $317 Million-a-Year Southern California Port Fee Program",
-      "link": "https://gcaptain.com/fmc-launches-investigation-into-317-million-a-year-southern-california-port-fee-program/",
-      "pubDate": "Tue, 29 Dec 2026 16:19:50 +0000",
-      "source": "gCaptain",
-      "category": "Trade",
-      "summary": "The Federal Maritime Commission (FMC) has launched an investigation into the fees and truck congestion mitigation policies established by container terminal operators at the ports of Los Angeles and Long...",
-      "tag": "Trade",
-      "tagClass": "tag-trade",
-      "hoursAgo": 22,
-      "imageUrl": "https://gcaptain.com/wp-content/uploads/2021/09/port-of-long-beach-truck-gates.jpeg",
-      "en": {
-        "headline": "FMC Launches Investigation Into $317 Million-a-Year Southern California Port Fee Program",
-        "summary": "The Federal Maritime Commission (FMC) has launched an investigation into the fees and truck congestion mitigation policies established by container terminal operators at the ports of Los Angeles and Long...",
         "source": "gCaptain"
       }
     }
