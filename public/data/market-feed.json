@@ -1,24 +1,22 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T15:00:33.151Z",
-    "updatedAt": "2026-12-31T15:00:33.141Z",
-    "benchmarkAsOf": "2026-12-30",
+    "generatedAt": "2027-01-01T03:27:04.237Z",
+    "updatedAt": "2027-01-01T03:27:04.226Z",
+    "benchmarkAsOf": "2026-12-31",
     "fetchStatus": "partial",
     "rssErrors": [
       "Maritime Executive: HTTP 404"
     ],
     "marketErrors": [
-      "bunker-marine: Missing or invalid API key. Include header: Authorization: Token YOUR_API_KEY",
-      "BALTIC_DIRTY_TANKER_INDEX: HTTP 400",
-      "BALTIC_CLEAN_TANKER_INDEX: HTTP 400"
+      "bunker-marine: Missing or invalid API key. Include header: Authorization: Token YOUR_API_KEY"
     ],
     "source": "TVC Market Desk · RSS aggregation",
     "dataSources": {
       "bunker": "OilPriceAPI · market_reporting; Yahoo Finance proxies where indicated",
       "indices": "OilPriceAPI · Baltic Exchange"
     },
-    "updatedLabelEn": "Dec 31",
-    "updatedLabelKo": "12월 31일"
+    "updatedLabelEn": "Jan 1",
+    "updatedLabelKo": "1월 1일"
   },
   "bunker": {
     "hubs": [
@@ -76,13 +74,13 @@
         "gradeLabel": "VLSFO",
         "fuel": "VLSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 768,
-        "deltaPct": -1.29,
-        "asOf": "2026-12-30T21:38:18.972Z",
+        "priceUsdMt": 785,
+        "deltaPct": 2.21,
+        "asOf": "2026-12-31T22:41:10.344Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 778,
-        "comparisonAsOf": "2026-12-29T21:38:24.695Z"
+        "previousPriceUsdMt": 768,
+        "comparisonAsOf": "2026-12-30T21:38:18.972Z"
       },
       {
         "port": "Busan",
@@ -90,13 +88,13 @@
         "gradeLabel": "LSMGO",
         "fuel": "LSMGO",
         "defaultDensity": 850,
-        "priceUsdMt": 940,
+        "priceUsdMt": 935,
         "deltaPct": -0.53,
-        "asOf": "2026-12-30T21:38:20.286Z",
+        "asOf": "2026-12-31T21:38:12.246Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 945,
-        "comparisonAsOf": "2026-12-29T21:38:24.988Z"
+        "previousPriceUsdMt": 940,
+        "comparisonAsOf": "2026-12-30T21:38:20.286Z"
       },
       {
         "port": "Busan",
@@ -104,13 +102,13 @@
         "gradeLabel": "HSFO 380",
         "fuel": "HSFO",
         "defaultDensity": 991,
-        "priceUsdMt": 617,
-        "deltaPct": -0.8,
-        "asOf": "2026-12-30T21:38:19.660Z",
+        "priceUsdMt": 622,
+        "deltaPct": 0.81,
+        "asOf": "2026-12-31T21:38:11.864Z",
         "source": "market_reporting",
         "provider": "OilPriceAPI",
-        "previousPriceUsdMt": 622,
-        "comparisonAsOf": "2026-12-29T21:38:24.835Z"
+        "previousPriceUsdMt": 617,
+        "comparisonAsOf": "2026-12-30T21:38:19.660Z"
       },
       {
         "port": "Singapore",
@@ -263,12 +261,18 @@
       "asOf": "2026-12-24T19:45:12.186Z"
     },
     "bdti": {
-      "value": 1185,
-      "deltaPct": -0.4
+      "value": 4394,
+      "deltaPct": 0,
+      "unit": "pts",
+      "source": "market_reporting",
+      "asOf": "2026-12-31T16:49:17.994Z"
     },
     "bcti": {
-      "value": 892,
-      "deltaPct": 0.2
+      "value": 2581,
+      "deltaPct": 0,
+      "unit": "pts",
+      "source": "market_reporting",
+      "asOf": "2026-12-31T16:49:18.462Z"
     }
   },
   "news": [
@@ -281,7 +285,7 @@
       "summary": "A Russian Arctic icebreaking LNG tanker is preparing for an apparent ship-to-ship cargo transfer off the coast of Morocco, opening a potential new chapter in Moscow’s global liquefied natural gas trade just hours before a European Union import ban takes full effect.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 1,
+      "hoursAgo": 14,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/09/Pskov-transfer.jpeg",
       "en": {
         "headline": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
@@ -298,7 +302,7 @@
       "summary": "Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 2,
+      "hoursAgo": 14,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/11/US-Destroys-Iranian-mine-laying-drone.jpg",
       "en": {
         "headline": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
@@ -315,7 +319,7 @@
       "summary": "Chinese liquefied natural gas imports are poised to fall to the lowest in eight years, after elevated prices triggered by the US-Iran war curbed demand from one of the world’s biggest buyers.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 2,
+      "hoursAgo": 14,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2022/10/2022-10-26T122312Z_1541320408_RC2Z8X9P92JA_RTRMADP_3_PETROCHINA-LNG-VESSEL-800x572.jpg",
       "en": {
         "headline": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
@@ -332,7 +336,7 @@
       "summary": "China&#8217;s COSCO Shipping is closing out a bumper year of containership contracting with a $1bn order for 12 newbuilds at compatriot Huangpu Wenchong Shipbuilding. The Shanghai- and Hong Kong-listed liner heavyweight has approved the construction of a dozen 6,000 teu vessels t",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 4,
+      "hoursAgo": 17,
       "imageUrl": "https://splash247.com/wp-content/uploads/2019/11/Cosco-Shipping.jpg",
       "en": {
         "headline": "COSCO rounds off year with $1bn boxship order",
@@ -349,7 +353,7 @@
       "summary": "Italian offshore engineering and construction giant Saipem has landed a contract worth around $3bn in Sub-Saharan Africa from a company jointly controlled by compatriot energy major Eni. The Milan-listed contractor has received a limited notice to proceed covering up to $600m of ",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 5,
+      "hoursAgo": 17,
       "imageUrl": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker.jpg",
       "en": {
         "headline": "Saipem lands $3bn offshore deal in Africa",
@@ -366,7 +370,7 @@
       "summary": "If 2026 was the year geopolitics reshaped global shipping, 2027 could be the year the industry confronts the longer-term consequences. From the ongoing war with Iran and emerging tensions in...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 18,
+      "hoursAgo": 31,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-800x467.jpg",
       "en": {
         "headline": "10 Things We&#8217;re Watching in Maritime Heading Into 2027",
@@ -383,7 +387,7 @@
       "summary": "China Merchants Energy Shipping (CMES) has deployed what it describes as the world&#8217;s first car carrier combining methanol dual-fuel propulsion with wind-assisted technology, marking another milestone in China&#8217;s rapidly expanding...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 19,
+      "hoursAgo": 31,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2130869103840866305.jpeg",
       "en": {
         "headline": "China Deploys World&#8217;s First Methanol Dual-Fuel Car Carrier Equipped With Wind Sails",
@@ -400,7 +404,7 @@
       "summary": "Offshore wind installation giant Cadeler has secured a major foundation transport and installation contract in Europe worth an estimated €200 million to €300 million, further expanding its business beyond its...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 19,
+      "hoursAgo": 31,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/20261121-Inch-Cape-058-2-800x526.jpg",
       "en": {
         "headline": "Cadeler Lands Major Offshore Wind Contract as Scotland’s Inch Cape Delivers First Power",
@@ -417,7 +421,7 @@
       "summary": "Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 21,
+      "hoursAgo": 33,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/06/2026-06-16T083335Z_191715910_RC2LSLATOOSW_RTRMADP_3_IRAN-CRISIS-OIL-TRANSFERS.jpg",
       "en": {
         "headline": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
@@ -434,7 +438,7 @@
       "summary": "The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 21,
+      "hoursAgo": 34,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-29T162259Z_803365438_RC2SHPA3HANG_RTRMADP_3_CUBA-CRISIS-USA-UN-800x533.jpg",
       "en": {
         "headline": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
@@ -451,7 +455,7 @@
       "summary": "A vehicle carrier has reportedly been struck by an unidentified projectile in the Gulf of Oman, sparking an onboard fire in the latest attack on commercial shipping amid the ongoing...",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 23,
+      "hoursAgo": 35,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-30T120404Z_586293219_RC2BIPAH2T70_RTRMADP_3_IRAN-CRISIS-SHIPPING.jpg",
       "en": {
         "headline": "Vehicle Carrier Ablaze After Attack Off UAE Coast",
@@ -468,7 +472,7 @@
       "summary": "Taiwanese liner giant Evergreen Marine has named company veteran Lin Wen-kuei as its next president, succeeding the retiring Wu Kuang-hui. Lin, currently chief executive vice president, will take over at the world’s seventh-largest containerline on February 1 next year, following",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 28,
+      "hoursAgo": 40,
       "imageUrl": "https://splash247.com/wp-content/uploads/2024/09/Evergreen-1.jpg",
       "en": {
         "headline": "Evergreen promotes company veteran to president",
@@ -485,7 +489,7 @@
       "summary": "China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has been put up for sale through the Guangzhou Shipping Exchange ",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 28,
+      "hoursAgo": 40,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/GasLog-Skagen.jpg",
       "en": {
         "headline": "CDB Leasing puts GasLog LNG carrier up for auction",
@@ -502,7 +506,7 @@
       "summary": "Singapore’s Seatrium has secured its first floating LNG newbuilding contract, landing a deal worth more than S$3bn ($2.3bn) to build a pair of processing barges for Mexico’s Amigo LNG export project. The Singapore-listed yard group has been brought in by compatriot developer LNG ",
       "tag": "S&P",
       "tagClass": "tag-sp",
-      "hoursAgo": 28,
+      "hoursAgo": 41,
       "imageUrl": "https://splash247.com/wp-content/uploads/2026/12/Seatrium-Amigo-FLNG.jpg",
       "en": {
         "headline": "Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal",
@@ -519,7 +523,7 @@
       "summary": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions take effect.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 28,
+      "hoursAgo": 41,
       "imageUrl": "https://gcaptain.com/wp-content/uploads/2024/11/ARc7-LNG-Carrier-STS-800x533.jpg",
       "en": {
         "headline": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow&#8217;s Arctic Gas Exports",
@@ -536,7 +540,7 @@
       "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
       "tag": "Trade",
       "tagClass": "tag-trade",
-      "hoursAgo": 29,
+      "hoursAgo": 41,
       "imageUrl": "https://images.unsplash.com/photo-1569263979104-8659937a0c8c?auto=format&fit=crop&w=800&q=80",
       "en": {
         "headline": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
